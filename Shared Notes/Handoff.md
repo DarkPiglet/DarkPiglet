@@ -1,3 +1,13 @@
+# December 1, 2026 — CRM 22.1 UPDATED DATABASE TEST ZIP REFRESH PASS; STOP
+
+Executed only the authorized refresh assignment. CRM result and project handoff were published at project commit `059fe9d0df924ed4898283bb8a5a4cc25475f088`: [result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/master/docs/investigations/2026-12-01-crm221-updated-database-test-zip-refresh-result.md). Protected `Z:\CRM.sqlite` remained immutable/sidecar-free at 2,752,512 bytes / `5BBE8C0E...93FD`. Its isolated schema-24 backup passed integrity/FK checks; the approved migration `17F62536...B32F` was applied once only to a working copy. Migrated result is 2,760,704 bytes / `FE1558E6...3A53`, schema/history 25, integrity `ok`, zero FK, expected intent-ledger objects, zero initial intent rows, and preserved pre-existing table counts/logical hashes.
+
+Exact approved CRM 22.1 binaries were reused without rebuild. Eight actual contained/offline UI portions passed: startup/provenance, per-contact rendering, A02 null-date persistence, A03 email-clear intent, A12 view-only behavior, order/UPS menu safety, and GoGreen contained read. Four live/external portions remain explicitly NOT RUN / MANUAL: Graph draft creation, order submission, UPS label/pickup, and GoGreen recipient validation/Graph draft. No failures or packaging blockers.
+
+Published `Z:\CRM-22.1-Updated-Database-Test-20261201-B.zip`, 5,574,026 bytes / `F3D2FE0D...D9BA`, plus checksum; prior ZIP preserved. The 30-file archive replaces the Markdown plan with a six-page visually inspected Word plan/results. Destination CRC, 29/29 manifest, clean extraction, exact DB/DOCX/binary identities, schema/integrity/FK, and final visible contained startup/normal-close with unchanged DB all pass. No live email/Graph/order/carrier action, production write, source/build change, release, deployment, cleanup, or cutover occurred. Rob independently verifies any thumb-drive copy. **STOP for Rob's review; later work requires explicit authorization.**
+
+---
+
 # December 1, 2026 — CRM 22.1 UPDATED DATABASE TEST ZIP REFRESH — AUTHORIZED HANDOFF (NOT EXECUTED)
 
 Rob authorizes local Codex to prepare tomorrow's CRM 22.1 test ZIP, using the latest Z:\CRM.sqlite copied from the working CRM 22.0 database today. This is a new bounded assignment; prior STOP records remain historical. Read applicable governance and current authoritative requirements first. Do not assume this handoff is evidence of execution.
