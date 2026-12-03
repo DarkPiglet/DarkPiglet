@@ -1,3 +1,17 @@
+# December 3, 2026 — CONTACT-METHOD LEGACY SNAPSHOT + FUTURE WRITE-PATH INVESTIGATION COMPLETE; NO IMPLEMENTATION; STOP
+
+Executed only the authorized bounded read-only investigation. Sanitized result and project handoff are published on `codex/crm-22-1-case-only-persistence-20261202` at project commit `6498148f76df45d480cc82f9c40e0a2000983947`: [investigation result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/codex/crm-22-1-case-only-persistence-20261202/docs/investigations/2026-12-03-crm221-legacy-snapshot-future-write-path-investigation-result.md).
+
+The matching gate passed for the untouched schema-24 backup (`5BBE8C0E...93FD`) and sidecar-free schema-25 packaged baseline (`FE1558E6...3A53`). All 1,154 ContactMethod rows match by stable ID with zero added, missing, value, ContactId, type, active, valid or primary changes; all 2,096 Activity rows also match. On the same snapshot, CRM 22.0 displays 797 groups CRM 22.1 leaves unknown; all 291 CRM-22.1-displayable groups select the same row under both predicates. Both selected database hashes remained exact and no sidecars were created.
+
+Latest exact type-specific Activity evidence reclassifies two singleton groups on one contact—one OfficePhone and one MobilePhone—as historical explicit clears. The remaining complete accounting is 791 unknown singleton groups/rows across 409 contacts plus four ambiguous OfficePhone groups containing nine rows across four contacts; three multi-conflict contacts also have an unknown singleton of another type, so the cross-category union remains 411 contacts. No candidate is demonstrably current but suppressed and no exact replacement evidence was found.
+
+Static future-path result: ordinary CRM create/edit/replace/clear/reopen uses the schema-25 ledger and transactions consistently. Contact merge preserves keeper intent and copies archive methods non-primary, but has no explicit choice when the keeper lacks a current decision. RCLog import is a static FAIL: it inserts non-primary methods without intent, so even new-contact imported values remain unknown; matching ignores active/valid state, can use inactive contacts/sites/links, crosses OfficePhone/MobilePhone types and does not reject multiple matches. Existing test source does not cover the actual importer with schema-25 resolution. Runtime behavior is NOT VERIFIED; no build, test or UI ran.
+
+No source/test/database/package/Z: artifact changed; no migration, repair, import, merge, live action, release, deployment, cleanup or cutover occurred. A separately approved fictional-only implementation phase must first establish a reproducible exact source baseline and receive Rob's decisions on confirmation authority, the two clear-evidence groups, and whether one valid method on a newly created import contact is authoritative. Real-data reconciliation remains unauthorized. **STOP for Rob's review.**
+
+---
+
 # December 3, 2026 — NEXT AUTHORIZED CODEX TASK: CONTACT-METHOD LEGACY SNAPSHOT + FUTURE WRITE-PATH INVESTIGATION ONLY (PENDING EXECUTION)
 
 **Authority and scope.** Rob approves publication of these instructions and a subsequent normal Codex launch for a bounded **read-only investigation**, not a repair. CRM 22.0 remains daily use. This supersedes the preceding investigation STOP only for the work below. Preserve the December 2 completed contact-method investigation and all earlier PASS/BLOCKED/NOT RUN evidence. No unrelated defects, broad audit, redesign, or test expansion.
