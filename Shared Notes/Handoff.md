@@ -1,3 +1,9 @@
+# December 3, 2026 — NEXT CODEX LAUNCH: MANUAL TEST ALLOCATION + DPI AUDIT (ROB APPROVED; NOT YET EXECUTED)
+
+Rob requests an evidence-based explanation for why five CRM 22.1 acceptance cases were reserved for him despite Codex having the isolated database, and why earlier 125%/150% scaling methods were not reused. **Controlling assignment:** [December 3 audit instructions](CRM-22.1-Dec03-Manual-Test-Allocation-DPI-Audit-Authorized.md). At the next normal launch, investigate the exact Word plan, each test step, historical DPI methods, automation feasibility, instructions/authorization/tooling causes and standardized review-loop failure; prepare a separately approvable execution handoff. **This assignment is investigation/planning only; do not run tests or change settings/data/ZIPs.** Preserve the verified 6:15 AM packaging result and STOP for Rob/Priya review after sanitized reporting and verified publication.
+
+---
+
 # December 3, 2026 — CRM 22.1 ISOLATED REAL-DATA ACCEPTANCE TEST ZIP VERIFIED; STOP
 
 Executed only the approved packaging assignment. The sanitized [project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/6b6151eba862b87259720b3bd36e63789c409980/docs/investigations/2026-12-03-crm221-phase1-isolated-real-data-test-package-result.md) and project handoff are published on `codex/crm-22-1-contact-method-phase1-20261203` at verified commit `6b6151eba862b87259720b3bd36e63789c409980`.
