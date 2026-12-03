@@ -1,3 +1,9 @@
+# December 3, 2026 — PERMANENT REVIEW-LOOP EFFICIENCY CHECK (ROB APPROVED)
+
+In EVERY iteration of the standardized handoff review, evaluate **efficiency as well as logical correctness**. Compare the proposed steps with the actual objective, verified existing assets/results, and required safety gates. Ask: (1) Is this action necessary, or has equivalent valid work already been completed? (2) Can an existing verified, authorized isolated database, build, package, test result, or artifact be reused instead of recreated, recopied, remigrated, or retested? (3) Are any steps duplicated, ordered inefficiently, or creating avoidable Codex launches, waiting, packaging, or approval cycles? (4) Is there a simpler, faster path that preserves the same evidence, data integrity, auditability, approvals and stop conditions? (5) What is the concrete reason for every repetition or new copy? Remove unjustified work; retain any repeat/copy required because evidence is stale, environment or source changed, isolation is needed, or safety cannot otherwise be established. Never sacrifice verification, authorization or user acceptance for speed. Document meaningful tradeoffs and blockers. Re-run the complete logic **and efficiency** review after each substantive edit until a full pass identifies zero necessary corrections; no fixed pass count. This is a permanent governance rule for future assignments, not a new task or permission to change the Codex job currently running.
+
+---
+
 # December 3, 2026 — NEXT CODEX LAUNCH: ISOLATED REAL-DATA TEST ZIP (ROB APPROVED)
 
 **Scope:** On Rob's next normal launch, prepare a CRM 22.1 *test* ZIP using the already-corrected Phase 1 application and the **same previously used isolated schema-25 copy of actual CRM data** associated with the December 2 package, if verified. This is not the December 3 synthetic database and not the operational/master database. Rob will test later, not today. CRM 22.0 remains daily use.
