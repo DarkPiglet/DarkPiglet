@@ -1,3 +1,15 @@
+# December 3, 2026 — CRM 22.1 ISOLATED REAL-DATA ACCEPTANCE TEST ZIP VERIFIED; STOP
+
+Executed only the approved packaging assignment. The sanitized [project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/6b6151eba862b87259720b3bd36e63789c409980/docs/investigations/2026-12-03-crm221-phase1-isolated-real-data-test-package-result.md) and project handoff are published on `codex/crm-22-1-contact-method-phase1-20261203` at verified commit `6b6151eba862b87259720b3bd36e63789c409980`.
+
+Created local-only `Z:\CRM-22.1-Phase1-Real-Data-Acceptance-Test-20261203-A.zip`, 5,261,556 bytes / `DA22F304178C66E79D86A357E64E777BCD067C8D7D7121FC0E15F00A7BDF27CC`, plus adjacent checksum. Destination size/hash and streaming byte-for-byte comparison passed. Archive CRC (31 files / 9 folders), fresh extraction, 30/30 manifest, source/build provenance, exact Phase 1 binaries and zero forbidden sidecar/PDB/TRX members passed. December 2 C and December 3 synthetic A remain unchanged. No existing ZIP was overwritten.
+
+The packaged database is a byte-for-byte copy of the previously authorized December 1/2 isolated schema-25 baseline: 2,760,704 bytes / `FE1558E65F3091577EBCD1B4A9D2F4F2312693C85195F0B40F2F583DFB253A53`; integrity `ok`, zero FK rows, 1,154 ContactMethods, 2,096 Activities, zero intent events and no sidecars. It is not operational/master data. One read-only SQLite CLI check created a zero-byte WAL and 32-KB SHM beside the unchanged baseline; both were preserved in separate local evidence and moved out without deletion/checkpoint. The main hash remained exact, the baseline directory returned to its recorded sidecar-free state and later immutable checks created none. No customer data or package content was uploaded to GitHub or external/shared storage.
+
+The 11-page blank-result Word plan passed internal CRC, structural checks and full-page visual inspection: 10 cases and 30 blank result cells. Prior valid 19/19, 1/1, 2/2, M-P1-01 and M-P1-02 results were not rerun because no application change invalidated them. No product test failed. M-UI-01 125%/150% and Rob's personal acceptance remain pending without blocking this test ZIP; all manual plan cases remain unexecuted. M-LIVE-01 through M-LIVE-04 and M-IMPORT-01 remain BLOCKED / NOT APPROVED. RCLog importer, Phase 2, merge, live integrations, full regression, deployment, release and cutover were not run. CRM 22.0 remains daily use. **STOP for Rob/Priya review.**
+
+---
+
 # December 3, 2026 — META-REVIEW: APPLY THE STANDARD LOOP TO THE LOOP ITSELF (ROB REQUESTED)
 
 **Scope and effective date.** Review and improve the *review procedure itself* for clarity, logical consistency, efficiency, evidence, safety and actual usefulness. This governance-only review does NOT modify, restart, or expand the CRM Codex assignment already running. The revised procedure governs the next assignment.
