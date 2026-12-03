@@ -1,0 +1,43 @@
+CODEX HANDOFF REVIEW LOOP — ONE-TIME PRO META-REVIEW
+Issued: December 3, 2026
+Requested by Rob
+Instructions for: ChatGPT after Rob switches to Pro and explicitly says to run this GitHub file.
+Location: DarkPiglet/DarkPiglet, branch main, Shared Notes/Codex-Review-Loop-Pro-Self-Audit-Instructions-20261203.txt
+
+PURPOSE
+Perform a thorough independent review of the existing standardized Codex handoff review loop. Improve the procedure only where the change materially increases correctness, efficiency, reliability, clarity or safety. Then apply the revised loop to itself, correct any further substantive defects, and repeat full reviews until one complete pass identifies zero necessary corrections. Do not use a fixed number of passes. This is a governance/process assignment, not permission to run Codex or change CRM software.
+
+AUTHORITATIVE MATERIAL TO RETRIEVE
+- DarkPiglet/DarkPiglet:main/Shared Notes/Handoff.md, particularly the December 3, 2026 "META-REVIEW", "PERMANENT REVIEW-LOOP EFFICIENCY CHECK" and "STANDARD REVIEW-LOOP RULE: INTENT / EXECUTION LOGIC CHECK" sections. Read the relevant authoritative text in full, not just excerpts.
+- Applicable current governance documents or AGENTS.md only as needed to establish which procedure is authoritative and where governance changes belong. Treat historical/archived notes as evidence, not executable instructions.
+- For a practical stress test, inspect the December 3 manual-test-allocation/DPI audit assignment and the preceding test evidence, but do not change that assignment or execute its actions.
+- Verify the current branch, file identity and contents before making changes. If newer instructions supersede these references, reconcile them rather than silently reverting them.
+
+REVIEW CRITERIA
+1. Objective and intent: Does the loop force the reviewer to check that a handoff actually accomplishes Rob's intended result, rather than merely sounding coherent?
+2. Completeness: Does every required outcome have prerequisites, an authorized action path, observable evidence, PASS/FAIL/BLOCKED/NOT RUN/NOT VERIFIED classification, and a correct stop or next-action rule?
+3. Efficiency and reuse: Does it challenge unnecessary manual steps, duplicate tests, repeated environment setup, database copying/migration, packaging, launches, approval cycles and paperwork? Preserve genuinely necessary evidence, data isolation and user acceptance.
+4. Evidence integrity: Does it distinguish an observed result from an assumption, a historical PASS from current applicability, synthetic from real-data results, and objective automation from human judgment? Does it verify chronology, provenance, exact source/version and validity of reused work?
+5. Permissions and safety: Does it prohibit assuming consent to write to databases, affect Windows-wide settings, use operational data, perform live email/carrier actions, modify other files or begin further Codex tasks? Does it distinguish technical feasibility from authorization?
+6. Sequencing and failure recovery: Are gates ordered so independent safe work can continue appropriately, while genuine blockers STOP the affected action without erasing prior evidence? Are the rollback, preservation and bounded-retry rules proportionate?
+7. Review termination: Is the instruction to repeat the COMPLETE review after each substantive edit clear, with termination only on zero necessary changes and explicit escalation for missing evidence, incompatible choices or non-convergence? Avoid empty extra passes performed solely to increase the count.
+8. Publication: Is there a single authoritative current procedure, with safe minimal edits, independent readback and verification? Avoid multiplying competing versions or rewriting historical records.
+9. Practical usability: Is the loop concise enough to use repeatedly? Remove redundancy and rules that create work without improving outcomes. Do not add a separate checklist, mandatory iteration log or complex framework unless it solves an identified problem.
+
+METHOD
+A. Establish the authoritative current loop and baseline. Review the entire procedure end to end, including how its components interact. Identify demonstrable defects and their consequences. Challenge the loop using the recent CRM case: why were automatable checks potentially left manual, and how could the loop have detected the incorrect assumption that earlier 125%/150% scaling had passed?
+B. Propose the smallest justified changes; avoid stylistic rewrites and scope creep. Apply only changes within the review-loop governance scope that Rob has authorized. Preserve all existing CRM execution instructions, current assignment status, customer-data safeguards, approved test results and historical/archive content. Do not silently change an approval or authorization.
+C. After every substantive change, repeat a complete intent -> logic -> efficiency -> evidence -> safety -> sequencing -> stop -> publication-readiness review of the REVISED procedure. Correct any further necessary defect. Stop only when a full pass identifies zero necessary corrections; if evidence, permissions or convergence prevents completion, state the specific blocker rather than claiming perfection.
+D. Keep only a concise final account of material improvements and the final zero-change check. Rob does not require an iteration-by-iteration log.
+E. Publish justified improvements in the appropriate authoritative GitHub governance location. If the procedure lives inside the large shared Handoff.md, preserve unrelated entries exactly and make the smallest safe scoped edit; do not reorganize or rotate the handoff. Verify the published file(s) by independently fetching them and comparing the intended change with the remote content. If publication fails, report it accurately; do not claim completion.
+F. Provide Rob a brief final summary: what was improved and why, whether the final full review found zero further necessary changes, which GitHub path/commit was verified, and any unresolved limitations. If no changes were justified, say so and do not create a cosmetic commit.
+
+STRICT BOUNDARIES
+- Do not execute Codex, resume the CRM 22.1 assignment, test/launch CRM, alter a database, change operating-system settings, run external integrations, build/repackage, deploy, merge, or change customer records.
+- Do not modify the current CRM test-allocation/DPI audit handoff or its priority. Do not mistake this meta-review instruction file for the next Codex execution handoff.
+- Do not move, truncate or rewrite historical handoff material. Do not duplicate the canonical loop into competing authoritative documents.
+- Changes that would add new permissions or materially alter Rob's approval boundaries must be proposed for his decision rather than silently enacted.
+- Never claim a step was performed without evidence. Where source evidence conflicts, identify the conflict and the minimum necessary resolution.
+
+ACTIVATION
+The act of publishing this file does not start the review. Rob will switch to Pro and send a new short message such as: "Run the Pro loop review file on GitHub." That new message authorizes processing this document and the scoped governance review. Stop after reporting and verification; no further automatic task.
