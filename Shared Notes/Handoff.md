@@ -28,6 +28,8 @@ On Rob’s next standard three-paragraph launch, prepare a proposal and a fictio
 
 **Deferred notes.** Historical full-name and role reconciliation includes validation of report output. Future Settings work covers the salesperson directory, territories, selection lists and controlled reassignment, with separate company agreement and site territory salespeople.
 
+**Future Settings idea from Rob, December 3 (deferred).** If the shared CRM moves forward, consider an administrator-maintained list of DT Associates alongside the salesperson list. Store each approved full name once, trim leading and trailing spaces, and let the administrator choose the person by name using a stable ID when deliberately assigning or correcting a site’s DT Associate. Use the signed-in user to identify who performed an activity or saved a correction. A site assignment changes only through an explicit assignment action. Revisit this idea when planning Settings.
+
 ---
 
 # December 3, 2026 — READ-ONLY DT ASSOCIATE / SALESPERSON INVESTIGATION COMPLETE; STOP
