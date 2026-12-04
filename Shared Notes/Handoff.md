@@ -1,3 +1,11 @@
+# December 3, 2026 — Next Codex launch: CRM 22.1 Restore acceptance on disposable fictional data
+
+On Rob’s normal Codex launch, execute the [reviewed CRM Restore assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/40ed56d99bb727f67feccd33a10cea30153d8f5e/HANDOFF.md) at the top of the designated CRM branch’s handoff. The assignment includes the backup verification criteria. The prior standalone restore matched all 35 tables and its source-to-backup physical checksum failure was traced to two header bytes.
+
+Use the actual Maintenance → Restore Database command on isolated fictional inputs. Verify the selected schema-24 backup replaces the distinguishable disposable target, upgrades to schema 25 and reopens with the expected records and audit history. Reuse the successful contact and database-level results. Publish the application result to both handoffs and stop for Rob’s decision on formal adoption. This is a test assignment only. At publication, the application Restore test has not run.
+
+---
+
 # December 3, 2026 — M-RD-01 PASSED; STRICT BACKUP HASH FAILED; DATABASE RESTORE PASSED; STOP
 
 Stage A used Rob's one-time logical-backup exception with the exact verified artifacts and the independent byte-identical recovery copy. The pinned CRM 22.0 and Phase 1 applications each launched once and exited 0. All **12/12** expected field states per build matched across four contacts at three sites. The original email and office line appeared in both builds and matched again on returning to the original site. The sample also verified same-site contact isolation, absent mobile, two expected clear suppressions and one expected office conflict suppression. Populated Phase 1 mobile and visual readability were outside the observed scope. All 35/36 canonical tables, schema objects, both working hashes, integrity, FKs and sidecar checks passed. Both weekly backups stayed contained. [Sanitized combined result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/00fc84c97da83429de2f3067513b85f7399bce86/docs/investigations/2026-12-03-crm221-mrd01-and-strict-backup-restore-result.md)
