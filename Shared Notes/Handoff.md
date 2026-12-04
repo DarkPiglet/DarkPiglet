@@ -1,3 +1,11 @@
+# December 3, 2026 — Next CRM 22.1 launch | Investigate safe current name and assignment corrections
+
+On Rob’s next standard three-paragraph launch, prepare a proposal and a fictional-data test plan for Rob’s decision. Implementation and test execution require a later, separate approval. Follow the [controlling project handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/b902c98ef93b7ad7507483cfd974dc4898a78a97/HANDOFF.md). Reuse the completed source investigation. Propose how to prevent unintended DT Associate writes, preserve activity attribution, and make an explicit current correction effective at successful save with traceable before/after history. For Salesperson, identify the smallest safe path across existing fields and flag ambiguous legacy values. Only read-only source analysis and documentation are authorized. All new tests are NOT RUN. Publish the findings to both handoffs, verify and stop for Rob’s review.
+
+**Deferred notes.** Historical full-name and role reconciliation includes validation of report output. Future Settings work covers the salesperson directory, territories, selection lists and controlled reassignment, with separate company agreement and site territory salespeople.
+
+---
+
 # December 3, 2026 — READ-ONLY DT ASSOCIATE / SALESPERSON INVESTIGATION COMPLETE; STOP
 
 Rob’s adopted CRM backup verification criteria are acknowledged. The scoped contact and both Restore PASS results and original strict physical FAIL were reused without changing their scope. The current exact Phase 1 binary pins and published source were confirmed. The designated project handoff and report were independently fetched and verified at `1ccb6217dca8de93ff58759738122403e47d8539`. [Sanitized project investigation](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/1ccb6217dca8de93ff58759738122403e47d8539/docs/investigations/2026-12-03-crm221-dt-associate-salesperson-readonly-result.md)
