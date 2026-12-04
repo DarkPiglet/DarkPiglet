@@ -1,3 +1,11 @@
+# December 4, 2026 — CRM 22.1 AT-WORK TEST ZIP VERIFIED · STOP
+
+Delivered `Z:\CRM-22.1-At-Work-Test-20261204-A.zip` and its adjacent `.zip.sha256`. Size **5,493,026 bytes**, SHA-256 `0A4DED042CC0EDE96240E1B5B9FD32BE136770C7BE6FEDD57C9997E15765D411`. Destination byte comparison, checksum, CRC, fresh extraction and **26/26** manifest hashes passed. The exact schema-25 database matched the verified derivative of Rob’s designated snapshot. Integrity was `ok`, with zero foreign-key violations and no sidecars. **Configured operator mapping PASS**, with one matching active Associate and one active configured AppUser linked to the same ID. Previous packages and source data were preserved. [Verified CRM handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/9cff23ad8a81e819b373136c126157eba527551b/HANDOFF.md)
+
+The destination launcher passed no-launch verification of binary and initial database hashes, containment and offline settings. The extracted Word plan opened and retains blank results. The one remaining manual procedure is Rob’s **M-UI-01** workplace readability and usability judgment. Workplace testing, CRM launch, save and actual reopen were **NOT RUN** in this packaging assignment. The earlier 150% layout FAIL and deferred retest remain recorded. CRM 22.0 remains in daily use. Salesperson is deferred. The package, database, Word plan and raw evidence stay local. **STOP for Rob’s review.**
+
+---
+
 # December 4, 2026 — Next Codex launch | Build the CRM 22.1 at-work test ZIP
 
 Rob accepted the December 4 configured-operator candidate for at-work testing and approved the [controlling CRM packaging assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/b57a4b4ad36eb28420b69a38eeafcc95a485dd0c/HANDOFF.md). On his normal launch, verify the tested local binaries and the isolated database derived from his designated snapshot. Check Robert’s unique active Associate and linked active AppUser read-only in the exact data to be packaged. A failed mapping blocks the affected saves. Continue independent tests and report the limitation.
