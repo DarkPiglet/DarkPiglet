@@ -1,3 +1,13 @@
+# December 3, 2026 — NEXT CODEX LAUNCH: REAL-DATA COMPARISON PREREQUISITES AND BOUNDED RETEST
+
+Rob is replacing the disposable Z:\CRM.sqlite with today's CRM 22.0 work database copy. On his next explicit normal Codex launch, resume M-RD-01 only, using the previous two-test assignment's comparison coverage and containment requirements except for the replacement snapshot. Do not assume the copy has completed or that its schema is 24. Verify stable identity, quiescence, sidecar status, copy equality, schema, integrity and foreign keys using isolated copies; never open the Z source in SQLite or modify it. Identify and pin the actual CRM 22.0 executable and exact verified Phase 1 22.1 executable. If either identity is missing, report the smallest prerequisite.
+
+Use equivalent schema-compatible copies from the new snapshot. If a new protected-data migration is necessary, report the exact proposed isolated schema-24-to-25 migration, safeguards and verification and obtain Rob's explicit approval before executing it; do not downgrade schema 25 or substitute unrelated snapshots. If prerequisites are satisfied, execute M-RD-01 as previously specified, with local-only customer evidence, no record saves or external actions, and verify source preservation and working-copy logical integrity. Report coverage, legitimate differences, mismatches and blockers separately.
+
+Preserve the 125% PASS and 150% FAIL; do not repeat scaling or change code in this assignment. A separate bounded 150% correction/retest remains pending Rob's authorization. Preserve prior applicable results and the deferred historical Last Interaction case. No new package, live workflows, importer, release, deployment or unrelated investigation. Apply the complete current review loop, publish sanitized documentation results to the designated handoffs, independently refetch and verify, and STOP for Rob review. This is direction for the next launch, not execution evidence.
+
+---
+
 # December 3, 2026 — TWO OBJECTIVE ACCEPTANCE TESTS EXECUTED; 125% PASS, 150% FAIL, REAL-DATA COMPARISON BLOCKED; STOP
 
 Executed only the current two-test assignment. The sanitized [project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/5522cad22daae88aed2d55bc4796b032b6126c08/docs/investigations/2026-12-03-crm221-two-objective-acceptance-tests-result.md) and project handoff are published on `codex/crm-22-1-contact-method-phase1-20261203` at independently fetched and verified commit `5522cad22daae88aed2d55bc4796b032b6126c08`.
