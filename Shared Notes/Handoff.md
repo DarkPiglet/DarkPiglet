@@ -1,3 +1,13 @@
+# December 3, 2026 — CRM 22.1 MAINTENANCE RESTORE APPLICATION ACCEPTANCE PASS; STOP
+
+The pinned Phase 1 build executed one Maintenance → Restore Database operation on disposable fictional inputs. **PASS** for selection/replacement, automatic schema-24-to-25 migration, normal reopen and final readback. The restored source site/contact appeared, and an exact search for the former target-only site returned no matches after both refresh and reopen. Both CRM processes exited 0. All 34 pre-existing business/audit tables including six Activity rows matched, pre-existing version history matched with one expected v25 addition, and the new ledger was empty with all six expected schema objects. Integrity was `ok`, with zero FK violations. [Sanitized Restore acceptance report](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/ca008e3c693081e8ea8f0eb033e71133e81dba5b/docs/investigations/2026-12-03-crm221-maintenance-restore-acceptance-result.md)
+
+The selected backup, independent recovery copy and pre-migration backup matched `52E7152C…1EF`. The weekly and old-target safety backups matched `44C084E1…76D` and retained the original schema-25 target’s complete logical contents and definitions. Their two source-to-backup byte differences were confined to SQLite’s writer-version header field. The restored target retained `EAFA530F…7DE` through reopen. The selected disposable copy’s empty WAL and 32-KB SHM stayed contained and were preserved. Its main hash and the independent recovery hash stayed unchanged.
+
+The project handoff and report were independently fetched and verified at `ca008e3c693081e8ea8f0eb033e71133e81dba5b` on the designated CRM branch. Reused the prior contact and standalone restore PASS results. The earlier strict physical FAIL remains recorded for its separate artifact. The complete review converged. No product or general policy change occurred. **STOP for Rob’s review and formal adoption decision.**
+
+---
+
 # December 3, 2026 — Next Codex launch: CRM 22.1 Restore acceptance on disposable fictional data
 
 On Rob’s normal Codex launch, execute the [reviewed CRM Restore assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/40ed56d99bb727f67feccd33a10cea30153d8f5e/HANDOFF.md) at the top of the designated CRM branch’s handoff. The assignment includes the backup verification criteria. The prior standalone restore matched all 35 tables and its source-to-backup physical checksum failure was traced to two header bytes.
