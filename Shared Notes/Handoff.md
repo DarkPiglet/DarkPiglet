@@ -1,3 +1,11 @@
+# December 3, 2026 — CRM 22.1 DT ASSOCIATE GUARDS VERIFIED LOCALLY · STOP
+
+The isolated Phase 1 candidate now preserves the exact Site DT value during ordinary Site saves and six direct Activity types. Direct activities retain normal actor attribution, Activity fields and earlier History. Baseline DT-01 reproduced 3/3 overwrites after correction of the test harness’s fictional source path. Baseline DT-02 reproduced 18/18 overwrites. The candidate built and passed **DT-01 3/3** and **DT-02 18/18** on newly generated fictional records, with SQLite, History and local RCLog readback. No manual portion of either case remains. [CRM handoff and candidate evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/c73a46bc710365066286e27deec1feee986ec12a/HANDOFF.md)
+
+The project handoff and scoped Word results were independently fetched and matched the reviewed local files. The original eight-case plan was preserved. Candidate source, build and test evidence remain local. Salesperson, deliberate corrections, historical reconciliation, Settings and the other six cases remain deferred. No protected data or live workflows were used. **STOP for Rob’s review.** [Scoped Word test and results](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/c73a46bc710365066286e27deec1feee986ec12a/docs/investigations/2026-12-03-crm221-dt-associate-guard-results.docx)
+
+---
+
 # December 3, 2026 — Next Codex launch | CRM 22.1 DT Associate overwrite fix
 
 On Rob’s next standard three-paragraph launch, execute the [controlling CRM handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aa89647260c09891c0ef4b9fa65cd774d979e81a/HANDOFF.md). Fix the hidden DT Associate write on ordinary Site saves and the Site assignment overwrite from six direct activities. Preserve Activity attribution and History. Build and test in isolation on disposable fictional records. Reuse DT-01 (three stale-save variants) and DT-02 (18 activity/state combinations) from the existing plan. Return a scoped Word test plan with actual automated results and identify any genuinely manual remainder. All implementation and testing for this assignment are pending Rob’s normal Codex launch.
