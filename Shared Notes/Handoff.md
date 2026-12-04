@@ -1,3 +1,11 @@
+# December 3, 2026 — Next Codex launch | CRM 22.1 DT Associate overwrite fix
+
+On Rob’s next standard three-paragraph launch, execute the [controlling CRM handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aa89647260c09891c0ef4b9fa65cd774d979e81a/HANDOFF.md). Fix the hidden DT Associate write on ordinary Site saves and the Site assignment overwrite from six direct activities. Preserve Activity attribution and History. Build and test in isolation on disposable fictional records. Reuse DT-01 (three stale-save variants) and DT-02 (18 activity/state combinations) from the existing plan. Return a scoped Word test plan with actual automated results and identify any genuinely manual remainder. All implementation and testing for this assignment are pending Rob’s normal Codex launch.
+
+Salesperson and the deliberate-correction proposal remain deferred. The scope excludes protected data, external actions, packaging and deployment. Publish the sanitized results to both handoffs, independently verify them and stop for Rob’s review.
+
+---
+
 # December 3, 2026 — CRM 22.1 CURRENT NAME AND ASSIGNMENT PROPOSAL COMPLETE · STOP
 
 The authorized read-only proposal and fictional test design are complete. The proposed independent DT Associate protection prevents an ordinary save from replaying the stale hidden value and prevents six direct activities from replacing the Site DT assignment. It preserves Activity actor and revision history. The proposed deliberate correction records the selected role, stable person identities, exact old/new labels, the correcting person and the successful-save UTC. Older names and roles without recorded evidence remain unknown. The independently fetched project commit and its three documentation files matched the reviewed local version. [CRM project handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/0583ffc5fd75159f68726db7076d7e36f411e0f0/HANDOFF.md) · [Proposal and source evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/0583ffc5fd75159f68726db7076d7e36f411e0f0/docs/investigations/2026-12-03-crm221-current-attribution-proposal.md)
