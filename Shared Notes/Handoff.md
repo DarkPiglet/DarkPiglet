@@ -1,3 +1,9 @@
+# December 3, 2026 — ROB APPROVES ISOLATED MIGRATION AND M-RD-01 COMPARISON
+
+Rob explicitly approved the exact isolated schema 24→25 migration and conditional M-RD-01 comparison proposed in the [verified prerequisite report](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/198cf90d55a1b20fc877b33346e1eacb0bb38417/docs/investigations/2026-12-03-crm221-mrd01-prerequisite-and-migration-approval-gate-result.md). On his next normal Codex launch, execute that exact seven-step proposal only, including all identity, backup, containment, migration, row-parity, integrity and stop gates. Reuse applicable verified evidence; recheck current prerequisites as specified. Preserve Z:\CRM.sqlite and the schema-24 comparison and backup copies unchanged; migrate only the isolated CRM 22.1 working copy. Proceed directly to the no-save paired comparison only if every migration gate passes; otherwise stop as specified. Keep customer evidence local. Preserve all previous results, including 125% PASS and 150% FAIL; no scaling correction, code change, packaging, live workflows or other phase authorized. Apply the complete current review loop, publish sanitized results to both designated handoffs, independently refetch and verify, then STOP for Rob review. This records approval, not execution evidence.
+
+---
+
 # December 3, 2026 — M-RD-01 PREREQUISITES PASS; ISOLATED SCHEMA-25 MIGRATION NEEDS ROB APPROVAL; STOP
 
 Executed only the current real-data comparison prerequisite assignment. The sanitized [project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/198cf90d55a1b20fc877b33346e1eacb0bb38417/docs/investigations/2026-12-03-crm221-mrd01-prerequisite-and-migration-approval-gate-result.md) and project handoff are published on `codex/crm-22-1-contact-method-phase1-20261203` at independently fetched and verified commit `198cf90d55a1b20fc877b33346e1eacb0bb38417`.
