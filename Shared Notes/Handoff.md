@@ -1,3 +1,11 @@
+# December 3, 2026 — Next Codex launch | Implement and test a same-person Site DT Associate name correction
+
+Rob accepted DT-01 (3/3) and DT-02 (18/18) on the verified local candidate. On his next standard three-paragraph launch, follow the [controlling CRM assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/327c41b2ab97906f2aa76bf50678e89bc46a1bdf/HANDOFF.md). Implement one deliberate name correction at one site for the same verified DT Associate. Attribute the save to the verified CRM user. Commit the label and its audit entry together, using UTC captured immediately before commit. Test with fictional records, including History, RCLog and failed or stale saves. Reuse valid guard results. Publish and verify the sanitized results, then **STOP for Rob’s review**. Implementation and new tests are pending his launch.
+
+Rob plans to stop for the night after this DT run. The salesperson work comes in a later assignment. After that work is completed and reviewed, the intended deliverables are the test ZIP and a Word plan for at-work testing, with completed automated results distinguished from Rob’s remaining manual checks. The future Settings idea remains deferred.
+
+---
+
 # December 3, 2026 — CRM 22.1 DT ASSOCIATE GUARDS VERIFIED LOCALLY · STOP
 
 The isolated Phase 1 candidate now preserves the exact Site DT value during ordinary Site saves and six direct Activity types. Direct activities retain normal actor attribution, Activity fields and earlier History. Baseline DT-01 reproduced 3/3 overwrites after correction of the test harness’s fictional source path. Baseline DT-02 reproduced 18/18 overwrites. The candidate built and passed **DT-01 3/3** and **DT-02 18/18** on newly generated fictional records, with SQLite, History and local RCLog readback. No manual portion of either case remains. [CRM handoff and candidate evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/c73a46bc710365066286e27deec1feee986ec12a/HANDOFF.md)
