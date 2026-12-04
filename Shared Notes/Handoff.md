@@ -1,3 +1,13 @@
+# December 4, 2026 — Next Codex launch | Stage CRM 22.1 for daily use
+
+Rob reports that the workplace checks he performed passed, including M-UI-01 on his usual display. **Send One Test Email — NOT RUN** and reserved for Rob at work. Prior deferred findings retain their recorded scope. CRM 22.0 is the current daily version.
+
+On Rob’s normal three-paragraph launch, follow the [controlling CRM handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/7894f1a46cd20ecab0514f1b8d8c680c9f69222c/HANDOFF.md). Stage the exact tested December 4 application as a daily deployment ZIP on `Z:\`. Verify a separate migrated database companion against the current closed end-of-day 22.0 snapshot designated by Rob. Preserve the 22.0 rollback pair and work-profile settings. Verify normal save and reopen on a disposable fictional copy, then report both destination paths and hashes. If the latest snapshot is unavailable, continue independent application preparation. All operational files stay local.
+
+This is a staging assignment. Codex publishes sanitized results to both handoffs, verifies them and stops for Rob’s review. Rob controls workplace cutover and the later one-message check before outreach. Execution is pending his normal launch.
+
+---
+
 # December 4, 2026 — CRM 22.1 AT-WORK TEST ZIP VERIFIED · STOP
 
 Delivered `Z:\CRM-22.1-At-Work-Test-20261204-A.zip` and its adjacent `.zip.sha256`. Size **5,493,026 bytes**, SHA-256 `0A4DED042CC0EDE96240E1B5B9FD32BE136770C7BE6FEDD57C9997E15765D411`. Destination byte comparison, checksum, CRC, fresh extraction and **26/26** manifest hashes passed. The exact schema-25 database matched the verified derivative of Rob’s designated snapshot. Integrity was `ok`, with zero foreign-key violations and no sidecars. **Configured operator mapping PASS**, with one matching active Associate and one active configured AppUser linked to the same ID. Previous packages and source data were preserved. [Verified CRM handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/9cff23ad8a81e819b373136c126157eba527551b/HANDOFF.md)
