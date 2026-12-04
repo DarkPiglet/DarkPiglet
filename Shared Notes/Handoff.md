@@ -1,3 +1,11 @@
+# December 4, 2026 — Next Codex launch | Build the CRM 22.1 at-work test ZIP
+
+Rob accepted the December 4 configured-operator candidate for at-work testing and approved the [controlling CRM packaging assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/f488b4ac427d9c091f4e385c42b1f2827ca29e37/HANDOFF.md). On his normal launch, verify the tested local binaries and the isolated database derived from his designated snapshot. Check Robert’s unique active Associate and linked active AppUser read-only in the exact data to be packaged. A failed mapping blocks the affected saves. Continue independent tests and report the limitation.
+
+Deliver a uniquely named portable test ZIP and adjacent SHA-256 on `Z:\`, with a Word plan containing only the checks Rob still needs to perform at work. Verify the archive by fresh extraction from Z: and report its path, size, hash and mapping result. Salesperson stays deferred. CRM 22.0 remains in daily use. Packaging and database verification are pending Rob’s normal Codex launch.
+
+---
+
 # December 4, 2026 — CONFIGURED OPERATOR AND SITE DEFAULT VERIFIED ON FICTIONAL DATA · STOP
 
 The isolated candidate passed **49/49** fictional checks: 17 corrections, 11 site and actor checks, and 21 affected guard checks. The normal Maintenance Save recorded the configured operator separately from the Site DT Associate. Both new-Site insert paths persisted the default. Existing-site reuse preserved another person’s label, empty text and SQL NULL. Invalid identity, unverified aliases, cancellation, stale edits and write failures preserved committed data. The previous candidate and evidence remain intact. [CRM handoff and evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/e81c1188c46f549ed8da245fd0f3545587906776/HANDOFF.md)
