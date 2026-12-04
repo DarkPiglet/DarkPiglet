@@ -1,3 +1,11 @@
+# December 3, 2026 — SAME-PERSON SITE DT NAME CORRECTION TESTED LOCALLY · STOP
+
+The isolated candidate adds a selected-Site Maintenance preview and an atomic same-person name correction with stable subject identity, exact old/new labels and a pre-commit UTC audit. The candidate passed **14/14 fictional correction checks** plus **21/21 guard checks** rerun for the changed History coverage. History distinguishes a linked original RCLog actor from an unknown historical actor name and labels directory names as current. Cancellation, rejected identity, stale data, audit rejection and a real SQLite commit failure preserved the committed state. [CRM handoff and candidate evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/09e125243a68cd5e2593fd239b5c237baeb8ec50/HANDOFF.md)
+
+**Signed-in save BLOCKED.** Maintenance receives no verified CRM user session, so Save remains disabled. The fictional transaction establishes save and rollback behavior only. The project handoff and Word results were independently fetched and matched the reviewed local files. Candidate source, build and raw evidence remain local. Salesperson, reassignment, historical reconciliation, Settings and packaging remain deferred. **STOP for Rob’s review.** [Scoped Word results](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/09e125243a68cd5e2593fd239b5c237baeb8ec50/docs/investigations/2026-12-03-crm221-site-dt-name-correction-results.docx)
+
+---
+
 # December 3, 2026 — Next Codex launch | Implement and test a same-person Site DT Associate name correction
 
 Rob accepted DT-01 (3/3) and DT-02 (18/18) on the verified local candidate. On his next standard three-paragraph launch, follow the [controlling CRM assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/327c41b2ab97906f2aa76bf50678e89bc46a1bdf/HANDOFF.md). Implement one deliberate name correction at one site for the same verified DT Associate. Attribute the save to the verified CRM user. Commit the label and its audit entry together, using UTC captured immediately before commit. Test with fictional records, including History, RCLog and failed or stale saves. Reuse valid guard results. Publish and verify the sanitized results, then **STOP for Rob’s review**. Implementation and new tests are pending his launch.
