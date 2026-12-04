@@ -1,3 +1,11 @@
+# December 4, 2026 — CONFIGURED OPERATOR AND SITE DEFAULT VERIFIED ON FICTIONAL DATA · STOP
+
+The isolated candidate passed **49/49** fictional checks: 17 corrections, 11 site and actor checks, and 21 affected guard checks. The normal Maintenance Save recorded the configured operator separately from the Site DT Associate. Both new-Site insert paths persisted the default. Existing-site reuse preserved another person’s label, empty text and SQL NULL. Invalid identity, unverified aliases, cancellation, stale edits and write failures preserved committed data. The previous candidate and evidence remain intact. [CRM handoff and evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/e81c1188c46f549ed8da245fd0f3545587906776/HANDOFF.md)
+
+**Operational mapping NOT VERIFIED.** The database Rob will use still requires authorized verification of one active matching Associate and an active configured AppUser linked to the same ID. The project handoff and Word results were independently fetched and matched the reviewed local files. Candidate source, builds and raw evidence stay local. Rob’s December 4 decision defers Salesperson. Packaging is a separate assignment after candidate acceptance. **STOP for Rob’s review.** [Scoped Word results](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/e81c1188c46f549ed8da245fd0f3545587906776/docs/investigations/2026-12-04-crm221-configured-operator-results.docx)
+
+---
+
 # December 4, 2026 — Next Codex launch | Temporary single-user identity
 
 Rob has launched the [reviewed CRM assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/36093d2f363b1f9ac7dcee7d63f45b9e14dfa95c/HANDOFF.md). Robert Nevins is the configured operator pending authentication. Verify his unique existing mapping using authorized evidence. Missing or ambiguous evidence blocks writes requiring that identity. Independent fictional implementation and testing can proceed.
