@@ -1,3 +1,9 @@
+# December 4, 2026 — Next Codex launch | Temporary single-user identity
+
+Rob approved Robert Nevins as the configured single-user identity until authentication is implemented. Follow the [controlling CRM assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/3ac977d33321d0c693f98b2307c8d211855ac5ec/HANDOFF.md) on his next normal launch. Verify the unique existing identity mapping without guessing or unauthorized protected-data access; centralize the replaceable identity source, enable normal deliberate correction with valid actor and subject evidence, default new sites to Robert and preserve existing assignments and historical attribution. Configured identity is not authentication. Test on fictional records, report any remaining actual mapping prerequisite, publish verified results and STOP. No login, salesperson, Settings or packaging work. Implementation and tests NOT RUN. Salesperson remains next separate assignment, then test ZIP and manual-only Word plan.
+
+---
+
 # December 3, 2026 — SAME-PERSON SITE DT NAME CORRECTION TESTED LOCALLY · STOP
 
 The isolated candidate adds a selected-Site Maintenance preview and an atomic same-person name correction with stable subject identity, exact old/new labels and a pre-commit UTC audit. The candidate passed **14/14 fictional correction checks** plus **21/21 guard checks** rerun for the changed History coverage. History distinguishes a linked original RCLog actor from an unknown historical actor name and labels directory names as current. Cancellation, rejected identity, stale data, audit rejection and a real SQLite commit failure preserved the committed state. [CRM handoff and candidate evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/09e125243a68cd5e2593fd239b5c237baeb8ec50/HANDOFF.md)
