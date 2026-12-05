@@ -1,3 +1,17 @@
+## December 5, 2026 — CRM 22.1 ISOLATED LAYOUT PROTOTYPE REVISION 5 COMPLETE · STOP FOR ROB REVIEW
+
+The one authorized R5 standalone fictional-data WinForms prototype is complete in a new non-Git folder copied from hash-verified R4. R1–R4 remain unchanged. No operational CRM source/build/branch, database/schema/settings/audit, protected data, integration, USB/Z: asset, frozen Monday staging package, deployment or cutover changed.
+
+R5 moves Company/Customer Number/Agreement labels left of controls, retains Agreement Documents, stacks 104×28 New/Edit/Delete at far right, and extends multiline Notes to the action gutter with four complete lines. Site retains its two-column × four-row grid and matches Receiving/Preferred Carrier to the 142-pixel dates with exact choices; Site Notes is left-aligned. The Site outer border encloses inset Contacts without scrolling. Only the Contact list scrolls vertically; Site controls remain fixed and no horizontal scrollbar appears. Contact Notes edges align to Name/Office left and Email right.
+
+Final Release build passed with 0 warnings/errors after one corrected prototype-only measurement-name collision. Exact launch, responsiveness, maximize and normal close passed. At the 1680×979 maximized client and actual 100%/96 DPI, objective instrumentation, changed alignment, Site containment, Contact-only scrolling, exact choices, nullable dates, action containment, tab order and splitter resize passed. Manual Contact scrolling exposed the third card without moving Site controls. The bounded independent pre-review completed with no conflict. [Controlling CRM completion and sanitized result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/6fd15a6976b612052f8d87e3beb7076d6138c441/HANDOFF.md)
+
+Reference/narrow views and actual 125%/150% DPI are **NOT RUN** by explicit R5 scope; Windows scaling was unchanged. The real CRM 150% Contact-card defect remains **OPEN**.
+
+**STOP for Rob's visual/aesthetic/readability review.** No R6, DPI acceptance, CRM integration, release, packaging, staging or deployment is authorized.
+
+---
+
 ## December 5, 2026 — NEXT CODEX START: CRM 22.1 ISOLATED LAYOUT PROTOTYPE REVISION 5 · ROB APPROVED; NOT EXECUTED
 
 Rob visually reviewed the fictional-data Revision 4 main-form prototype and authorized exactly ONE further non-Git R5 prototype **after** his usual Codex launch instruction. R4 remains unchanged and is **not yet visually accepted**. [Controlling CRM R5 handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/codex/crm-22-1-contact-method-phase1-20261203/HANDOFF.md). Preserve R1–R4 and their hashes; do not touch live CRM 22.0/22.1 source, real data/schema/settings/audit, integrations, USB/Z:, Monday staging B, deployment or cutover.
