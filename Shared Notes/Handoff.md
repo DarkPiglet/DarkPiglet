@@ -1,3 +1,17 @@
+## December 5, 2026 — CRM 22.1 ISOLATED LAYOUT PROTOTYPE REVISION 4 COMPLETE · STOP FOR ROB REVIEW
+
+The one authorized R4 standalone fictional-data WinForms prototype is complete in a new non-Git folder copied from verified R3. R1–R3 and their published hashes remain unchanged. No operational CRM source/build or branch, database, settings, protected data, integration, USB/Z: asset, frozen Monday staging package, deployment or cutover changed.
+
+R4 keeps Company structure/actions essentially unchanged and uses the exact multiline label **Notes**. Site retains upper identity/address, Sales Person, Territory Number and actions; its six nullable dates plus exact Receiving `Boxes|Labels` and carrier `FedEx|UPS` choices form a two-column by four-row grid, with horizontal multiline Notes below. Contact cards are subordinate to the selected Site and place Name/Title/Email first, Office/Mobile/Last Interaction/Salesforce Entry second, horizontal multiline Notes third, and Delete/Actions in a slim far-right column. Long/blank fictional values remain editable; the Contact viewport scrolls vertically without a horizontal scrollbar.
+
+Final Release build passed with 0 warnings/errors. Exact launch, responsiveness, maximize and normal close passed. At the 1680×979 maximized client and 96 DPI / actual 100%, focused objective, action-containment, Site grid/date/choice, exact-label, tab-order, Contact structure/scrolling and splitter checks passed; two complete Contact cards were visible. The bounded independent pre-review completed; its suggestion to retain `Company Notes` was rejected because it conflicted with the controlling exact-label requirement. A prototype-only Contact row-layout defect was found and corrected before final build/capture. [Controlling CRM completion and sanitized result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/c2888235b8e414d3c83b343e53518662cf21b955/HANDOFF.md)
+
+Reference/narrow views and actual 125%/150% DPI are **NOT RUN** by explicit R4 scope; Windows scaling was unchanged. The real CRM 150% Contact-card defect remains **OPEN**.
+
+**STOP for Rob's visual/aesthetic/readability review.** No R5, CRM integration, release, packaging, staging or deployment is authorized.
+
+---
+
 ## December 5, 2026 — NEXT CODEX START: CRM 22.1 ISOLATED LAYOUT PROTOTYPE REVISION 4 · ROB APPROVED; NOT EXECUTED
 
 Rob visually reviewed R3 and authorized exactly ONE new non-Git, fictional-data standalone VB.NET WinForms R4 prototype, only after his normal three-paragraph Codex launch. [Controlling project R4 handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/codex/crm-22-1-contact-method-phase1-20261203/HANDOFF.md). R3 remains preserved, not visually accepted. No live CRM source/branch/build, databases, settings, Graph/carrier/network integration, USB/Z:, frozen Monday staging B, deployment, package or cutover change. Stop after one R4 for Rob's visual review.
