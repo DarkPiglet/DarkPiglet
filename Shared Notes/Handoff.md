@@ -1,3 +1,17 @@
+## December 5, 2026 — NEXT CODEX START: CRM 22.1 ISOLATED LAYOUT PROTOTYPE REVISION 5 · ROB APPROVED; NOT EXECUTED
+
+Rob visually reviewed the fictional-data Revision 4 main-form prototype and authorized exactly ONE further non-Git R5 prototype **after** his usual Codex launch instruction. R4 remains unchanged and is **not yet visually accepted**. [Controlling CRM R5 handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/codex/crm-22-1-contact-method-phase1-20261203/HANDOFF.md). Preserve R1–R4 and their hashes; do not touch live CRM 22.0/22.1 source, real data/schema/settings/audit, integrations, USB/Z:, Monday staging B, deployment or cutover.
+
+**R5 cosmetic scope:** In Company, stack original-size New/Edit/Delete on far right; align Company/Customer Number/Agreement labels to LEFT of controls while preserving long Company dropdown values and Agreement Documents; Notes caption left of its multiline textbox, which extends to immediately before the action column. In Site, keep the two-column × four-row eight-control grid, with all eight captions ABOVE controls; align Receiving/Preferred Carrier widths with dates where choices remain readable; move Site Notes caption LEFT of its bottom textbox. Contact fields/action arrangement stays; align Contact Notes textbox left edge to Name/Office controls and right edge to Email. Normalize related control heights, gaps and baselines without forcing identical widths.
+
+**Rob's explicit scrolling clarification:** Extend the Site outer visual border around Contacts, with a small inset. **Only the Contact list has a vertical scrollbar**, and only when it overflows; the Site upper-information region must remain stationary and visible during Contact scrolling. The outer Site border/container gets **NO scrollbar or AutoScroll**; no horizontal scroll and no replacement main-form/Site scroll. Preserve existing Contact viewport/behavior and unchanged data model.
+
+**Efficient acceptance gate:** Work maximized at actual 100%; one comparable screenshot, focused build/launch/close, readable labels/values/actions, alignment, and explicit Contact-only scrolling check. No repeated reference/narrow/resolution or actual 125%/150% DPI suites; these are **NOT RUN**, deferred until Rob accepts the layout and authorizes final scaling acceptance. Real CRM 150% defect remains OPEN. One bounded read-only specialist review if existing Codex delegation supports it (otherwise disclose NOT INDEPENDENT); apply intent/logic/efficiency/safety/review-of-review without redundant testing. Chronological timestamped Notes remain future backlog, not R5.
+
+Deliver one isolated fictional R5, sanitized focused evidence, update and verify both handoffs, **STOP for Rob's visual review**. Publication is instruction preparation only; Codex has NOT yet executed R5.
+
+---
+
 ## December 5, 2026 — CRM 22.1 ISOLATED LAYOUT PROTOTYPE REVISION 4 COMPLETE · STOP FOR ROB REVIEW
 
 The one authorized R4 standalone fictional-data WinForms prototype is complete in a new non-Git folder copied from verified R3. R1–R3 and their published hashes remain unchanged. No operational CRM source/build or branch, database, settings, protected data, integration, USB/Z: asset, frozen Monday staging package, deployment or cutover changed.
