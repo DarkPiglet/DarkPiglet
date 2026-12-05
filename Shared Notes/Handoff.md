@@ -1,3 +1,15 @@
+## December 5, 2026 — CRM 22.1 ISOLATED PROTOTYPE REVISION 3 COMPLETE · STOP FOR ROB REVIEW
+
+The one authorized R3 fictional-data standalone WinForms prototype is complete in a new non-Git folder. Verified R2 was copied before editing; accepted CRM source was read-only and R1/R2 hashes remain unchanged. No CRM source/build, database, settings, integrations, staging, deployment or real data changed.
+
+R3 places Company/Customer/Agreement/Documents and original-size actions on one row at reference/maximized widths with three complete Notes lines. The lower Site group is fixed 4+4 with six 142-pixel dates and two 150-pixel choices (R2 reference: 253 pixels each). Contact cards are 135 pixels high with two inline-label rows, separate right Notes, Salesforce after Last Interaction and raised actions. Reference/maximized show exactly two full cards plus part of a third; narrow scrolls vertically in 104 pixels without a horizontal scrollbar. Navigation remains adjustable at 30%.
+
+Final Release build passed with 0 warnings/errors. All three final reports record `ObjectiveChecks=PASS`, `SplitterResizeVerification=PASS`, exact choices, eight Site fields, three Company Notes lines, contained actions and no Contact horizontal scrollbar. Actual 96-DPI/100% passed; 125%/150% are **NOT RUN** and the real CRM 150% issue remains **OPEN**. The required specialist pre-review completed. Its first post-review rejected an initial narrow defect (two Notes lines and 95-pixel Last Interaction); both were corrected to three lines and 106 pixels, all views were recaptured, and the same specialist's final visual/package review passed with no blocker. [Controlling CRM completion and sanitized result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/5830d37391181acffdeb6bcce14eac8178b28b1e/HANDOFF.md)
+
+**STOP for Rob's visual/aesthetic/readability review.** No R4, CRM integration, release, packaging, staging or deployment is authorized.
+
+---
+
 ## December 5, 2026 — NEXT CODEX START: CRM 22.1 ISOLATED PROTOTYPE REVISION 3 · ROB APPROVED; NOT EXECUTED
 
 Rob has authorized **one more fictional-only standalone WinForms prototype**, after Revision 2 failed his visual review. [Project HANDOFF.md — controlling Revision 3 assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/codex/crm-22-1-contact-method-phase1-20261203/HANDOFF.md). Begin only when Rob sends his usual three-paragraph instruction; this publication is NOT execution or production approval. Preserve v1/v2 (measure v2 read-only, then copy to a new v3 folder before edits), accepted original CRM source, CRM 22.0, frozen CRM 22.1 Monday staging B, and all real DB/settings/USB/Z: assets unchanged. Keep the narrower manually resizable left navigation; original Company/Site navigation cards must not be replaced in the real CRM.
