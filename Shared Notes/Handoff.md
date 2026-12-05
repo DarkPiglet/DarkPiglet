@@ -1,3 +1,15 @@
+## December 5, 2026 — CRM 22.1 ISOLATED MAIN-FORM PROTOTYPE REVISION 2 COMPLETE · STOP FOR ROB REVIEW
+
+The single authorized revision is complete in a new non-Git folder with embedded fictional records only. Accepted CRM source was inspected read-only at `f162aa09e78e4700ab80823f439a0e2a4e086909`. CRM source/branch/application build, databases, settings, Z: assets, integrations, staging/deployment, cutover and prototype v1 were unchanged; v1's published hashes still match.
+
+At reference 1601×861, navigation is 480 pixels / 30.0%, Company/Site are 175/305 pixels, and Contacts is 229 pixels with one full card. Narrow 1200×721 keeps complete upper controls and all eight Site fields; Contacts intentionally scrolls vertically with zero full cards. Maximized 1680×979 has a 347-pixel Contact viewport and one full card. Objective reports pass at all three sizes: five complete Company Notes lines, exact Receiving `Boxes|Labels`, carrier `FedEx|UPS`, no nested Site scrolling and complete action containment. A manual maximized splitter drag from 504 to 650 pixels retained one full card without a Contact horizontal scrollbar.
+
+Final Release build passed with 0 warnings/errors. Final exact binary launch/normal close, three-size visual inspection, selector/dropdown interaction, keyboard/focus, scrolling and splitter checks passed. Actual app DPI was 96 / 100%; actual 125% and 150% are **NOT RUN**. The real CRM 150% Contact-card issue remains **OPEN**. [Controlling CRM handoff and sanitized result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/595292e97e69d7cd81c00333c22db9d582e53daf/HANDOFF.md)
+
+**STOP for Rob's visual/aesthetic/readability review.** This was the one authorized revision. CRM integration, another prototype revision and every later phase require explicit new authorization. Monday deployment verification remains independent.
+
+---
+
 ## December 5, 2026 — NEXT CODEX START: CRM 22.1 ISOLATED MAIN-FORM PROTOTYPE REVISION 2 (ROB APPROVED; NOT EXECUTED)
 
 Rob reviewed the first fictional-only WinForms prototype beside the original CRM form and requested **one focused revision**, preserving the original form's organization instead of maximizing control density. The first prototype's build/geometry PASS does **not** mean visual acceptance. Current user-observed issues include clipped Company Notes third line, clipped Site/Contact action buttons, hidden Site Notes, unnecessary nested Site scrollbars, misalignment and overcrowding; the prototype also showed an unsupported **Receiving: Both** option.
