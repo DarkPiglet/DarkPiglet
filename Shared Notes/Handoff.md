@@ -1,3 +1,15 @@
+# December 4, 2026 — CRM 22.1 DAILY STAGING B VERIFIED · STOP
+
+CRM 22.1 retry B is **staged for Rob's review; not cut over**. Application: `Z:\CRM-22.1-Daily-Staging-20261204-B\CRM-22.1-Daily-Application-20261204-B.zip`, 5,510,983 bytes, SHA-256 `36E9F8BC29821BA70B90EE3DCE35702A41AB822D9D2B301401F85AB893C677E5`. Separate database companion: `Z:\CRM-22.1-Daily-Staging-20261204-B\Database-Companion\CRM.sqlite`, 2,764,800 bytes, SHA-256 `9F738C03B71803CEE062009EFA83830147A39F377C70FA0B98BF396F418F37AE`. Short instructions are in `START-HERE-CRM-22.1.txt` beside the delivery. Retry A failed before CRM startup because of an incompatible runtime composition, wrote no database or settings, and is preserved with a `NOT-READY` marker.
+
+Retry B passed destination hash and CRC, fresh extraction, exact 47/47 file comparison, prohibited-content checks, and accepted runtime pins. The source/recovery SHA-256 is `55CA59484B70766C80794F4FF6622E126BACCDBB83BF432C596E88D04739243E`. The exact approved migration ran once on a working copy. The derivative passed schema/history 25, integrity `ok`, zero foreign-key violations, expected additive schema, preservation of all original table counts and type-aware values, and the unique active configured-operator mapping. The destination companion is byte-identical. Protected values and IDs remain local.
+
+The exact destination ZIP was started through normal `CRM.exe` with contained settings, inert routes and fictional schema-25 data. A distinguishable UI edit saved, survived normal close and appeared after reopening the same entry point. Database, routing, contained backup, process and sidecar checks passed; the real companion stayed pristine. Actual workplace Local AppData settings were unavailable here. Rob must retain them, verify backup routing and rule out a stale `CRM_DATABASE_PATH` before launch. [Controlling CRM result and sanitized evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/2240ca03fd93e8484f5e71600011f23e0028e19e/HANDOFF.md)
+
+CRM 22.0 and rollback assets remain preserved. Production cutover and live actions were not run. **Send One Test Email — NOT RUN; Rob at work.** M-DATA-02 and the 150% layout retest retain their unresolved scopes. If 22.0 changes again, refresh the companion before switching; after any 22.1 entries, preserve both states and reconcile before rollback. Salesperson and version declaration remain outside scope. **STOP for Rob's review.**
+
+---
+
 # December 4, 2026 — Next Codex launch | Stage CRM 22.1 for daily use
 
 Rob reports that the workplace checks he performed passed, including M-UI-01 on his usual display. **Send One Test Email — NOT RUN** and reserved for Rob at work. Prior deferred findings retain their recorded scope. CRM 22.0 is the current daily version.
