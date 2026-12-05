@@ -1,3 +1,17 @@
+## December 5, 2026 — NEXT CODEX START: CRM 22.1 ISOLATED LAYOUT PROTOTYPE REVISION 4 · ROB APPROVED; NOT EXECUTED
+
+Rob visually reviewed R3 and authorized exactly ONE new non-Git, fictional-data standalone VB.NET WinForms R4 prototype, only after his normal three-paragraph Codex launch. [Controlling project R4 handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/codex/crm-22-1-contact-method-phase1-20261203/HANDOFF.md). R3 remains preserved, not visually accepted. No live CRM source/branch/build, databases, settings, Graph/carrier/network integration, USB/Z:, frozen Monday staging B, deployment, package or cutover change. Stop after one R4 for Rob's visual review.
+
+**R4 layout:** Keep Company structure/action sizes mostly unchanged; rename all Company/Site/Contact note labels to **Notes**. In Site, move the six dates and Receiving/Preferred Carrier into the existing right-hand Notes footprint as **two columns x four rows**; relocate multiline Site Notes across the bottom starting near the former Last Follow Up area. Keep all eight site fields and original choices/native calendar/date parts, no nested Site scrollbar. Visually subgroup Contacts under the selected Site without changing any database relationship. Move contact Name/Title/Email to card top, Office/Mobile/Last Interaction/Salesforce directly beneath, horizontal Notes BELOW both rows, and vertically stacked Delete/Actions at the far right. Preserve editability, controls, original behavior, readability and left splitter.
+
+**Rob's efficiency decision:** Iterate only in MAXIMIZED window at existing 100% scale. Require quick visual clipping/overlap/basic interaction and one screenshot plus focused build/launch checks. Do NOT repeat reference/narrow/full resolution or 100/125/150% scaling suites during each revision; unrun tests are NOT RUN, not PASS. Full DPI/resolution acceptance happens only when Rob settles and separately approves final layout; real CRM 150% problem remains OPEN. Preserve sound WinForms anchoring. Use a bounded independent read-only UI/UX specialist review if supported, otherwise disclose not independent; apply intent/logic/efficiency/safety/review-of-review without expensive redundant tests.
+
+**Deferred idea, not R4:** Future scope-specific chronological Company/Site/Contact note entries with timestamps and eventual author; Notes deletion removes visible entry, but authoritative History keeps original content, actor and deletion time. Do not implement now.
+
+Deliver exactly one isolated R4 runnable fictional prototype and truthful focused results; update/verify BOTH remote handoffs then STOP. Publication alone is not execution.
+
+---
+
 ## December 5, 2026 — CRM 22.1 ISOLATED PROTOTYPE REVISION 3 COMPLETE · STOP FOR ROB REVIEW
 
 The one authorized R3 fictional-data standalone WinForms prototype is complete in a new non-Git folder. Verified R2 was copied before editing; accepted CRM source was read-only and R1/R2 hashes remain unchanged. No CRM source/build, database, settings, integrations, staging, deployment or real data changed.
