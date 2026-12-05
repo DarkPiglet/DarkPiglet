@@ -1,3 +1,13 @@
+## December 5, 2026 — NEXT CODEX START: CRM 22.1 ISOLATED PROTOTYPE REVISION 3 · ROB APPROVED; NOT EXECUTED
+
+Rob has authorized **one more fictional-only standalone WinForms prototype**, after Revision 2 failed his visual review. [Project HANDOFF.md — controlling Revision 3 assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/codex/crm-22-1-contact-method-phase1-20261203/HANDOFF.md). Begin only when Rob sends his usual three-paragraph instruction; this publication is NOT execution or production approval. Preserve v1/v2, accepted original CRM source, CRM 22.0, frozen CRM 22.1 Monday staging B, and all real DB/settings/USB/Z: assets unchanged.
+
+Corrections: return **Agreement, Agreement Documents and normal-sized four Company action buttons** to the Company/Customer Number row where they fit; Notes below with three complete lines. Preserve upper Site layout, but **measure and actually reduce six date-picker widths plus Receiving/Carrier widths**, diagnosing any Dock/Anchor/layout stretching and reclaiming safe height. Contact cards: labels left and vertically aligned in BOTH rows; Notes right aligned with the top row; **Salesforce Entry on lower field row**; reduce excess row gap, safely shorten phone/date controls, move Delete/Actions up, use available card width with breathing room and no horizontal scrollbar. Aim for two complete cards plus part of third maximized only when genuinely readable.
+
+**New acceptance gate:** measured R2-to-R3 pixel widths, Company/Site/card heights, Contact viewport/full-card counts, before/after deltas and comparable client-size screenshots; checks must verify widths and alignment, not merely visibility/containment. Test reference/narrow/maximized, resize/tab/scroll/long values and state PASS/FAIL/BLOCKED/NOT RUN/NOT VERIFIED truthfully. Run iterative intent/logic/efficiency/safety and **review-of-review** until clean; reserve Rob's visual acceptance. Real 125/150% DPI not tested unless separately approved; real CRM 150% issue OPEN. Capture Evidence is prototype-only. Build exactly ONE separate non-Git fictional prototype, publish sanitized results and verify both handoffs, **STOP**. No real CRM code, database, integrations, branch, release, Monday package or cutover work.
+
+---
+
 ## December 5, 2026 — CRM 22.1 ISOLATED MAIN-FORM PROTOTYPE REVISION 2 COMPLETE · STOP FOR ROB REVIEW
 
 The single authorized revision is complete in a new non-Git folder with embedded fictional records only. Accepted CRM source was inspected read-only at `f162aa09e78e4700ab80823f439a0e2a4e086909`. CRM source/branch/application build, databases, settings, Z: assets, integrations, staging/deployment, cutover and prototype v1 were unchanged; v1's published hashes still match.
