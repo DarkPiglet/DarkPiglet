@@ -1,3 +1,11 @@
+## December 4, 2026 — NEXT CODEX START: STANDALONE CRM MAIN-FORM LAYOUT PROTOTYPE; NOT EXECUTED
+
+Rob approved a small, **non-Git, fictional-data VB.NET WinForms prototype** of the existing CRM 22.1 General tab to refine Company, Site and Contact layouts. Read the [controlling CRM assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/codex/crm-22-1-contact-method-phase1-20261203/HANDOFF.md) before work. Reduce left navigation default width about 25%; shorten Company Notes and group its buttons on the right; compact Site label/field spacing and remove its redundant inner border; use three/four field groups where feasible; place Contact heading/count together and compact Contact controls/cards to show at least one full card, preferably two. Preserve all visible functions and long values in the prototype; keep Contact Notes redesign separate.
+
+**No CRM source/branch/build modifications, database access, Z: writes, integrations, deployment or cutover.** Deliver a runnable isolated prototype using only fictional data, measured layout evidence and honest actual-versus-simulated 100/125/150% scaling status. Existing real-CRM 150% issue remains open. Iterate to Rob's visual approval; integrate into CRM only under later separate authorization after Monday's unchanged deployment verification. Codex begins only after Rob's normal three-paragraph instruction and stops for review. CRM 22.0 remains daily; daily staging B stays preserved.
+
+---
+
 # December 4, 2026 — CRM 22.1 DAILY STAGING B VERIFIED · STOP
 
 CRM 22.1 retry B is **staged for Rob's review; not cut over**. Application: `Z:\CRM-22.1-Daily-Staging-20261204-B\CRM-22.1-Daily-Application-20261204-B.zip`, 5,510,983 bytes, SHA-256 `36E9F8BC29821BA70B90EE3DCE35702A41AB822D9D2B301401F85AB893C677E5`. Separate database companion: `Z:\CRM-22.1-Daily-Staging-20261204-B\Database-Companion\CRM.sqlite`, 2,764,800 bytes, SHA-256 `9F738C03B71803CEE062009EFA83830147A39F377C70FA0B98BF396F418F37AE`. Short instructions are in `START-HERE-CRM-22.1.txt` beside the delivery. Retry A failed before CRM startup because of an incompatible runtime composition, wrote no database or settings, and is preserved with a `NOT-READY` marker.
