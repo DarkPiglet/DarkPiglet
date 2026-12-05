@@ -1,3 +1,15 @@
+## December 4, 2026 — STANDALONE CRM MAIN-FORM LAYOUT PROTOTYPE COMPLETE · STOP FOR ROB REVIEW
+
+The authorized standalone, non-Git VB.NET WinForms prototype is complete with embedded fictional records only. Accepted CRM source was inspected read-only. No CRM source/branch/build, database, settings, Z: asset, integration, deployment or cutover changed.
+
+At the 1601×861 reference client, navigation is 480 pixels / 30.0%, 159 pixels / 24.9% narrower than the accepted-source 639-pixel reference. Company and Site sections are 130 and 230 pixels; Contacts receives 349 pixels and shows two complete 164-pixel cards. The 1200×721 narrow view retains all eight Site fields and one full card; maximized retains all eight fields and two full cards. Manual splitter resizing recalculated wrapping, retained all eight fields and one full card. Complete Company captions, roughly half-width Notes, the outer-only Site grouping, same-line Contact count, long phone/extensions, blank optional values and scrolling Contact Notes remain.
+
+Release build, launch/normal close, reference/narrow/maximized/manual-splitter UI checks, accessibility inspection and final screenshot inspection passed for the authorized objective. Actual app context was 96 DPI / 100%; Windows scaling was not changed. Actual 125% and 150% remain **NOT RUN**. The real CRM 150% Contact-card failure remains **OPEN**. Initial prototype-only compile/start and responsive-layout failures were corrected before final capture; no product source was involved. [Controlling CRM handoff and sanitized result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/cf6ea7c9bc562061b5b72609883a99545bc38d40/HANDOFF.md)
+
+**STOP for Rob's visual/aesthetic/readability review.** CRM-source integration and any later phase require separate explicit authorization. Monday deployment verification remains independent.
+
+---
+
 ## December 4, 2026 — NEXT CODEX START: STANDALONE CRM MAIN-FORM LAYOUT PROTOTYPE; NOT EXECUTED
 
 Rob approved a small, **non-Git, fictional-data VB.NET WinForms prototype** of the existing CRM 22.1 General tab to refine Company, Site and Contact layouts. Read the [controlling CRM assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/codex/crm-22-1-contact-method-phase1-20261203/HANDOFF.md) before work. Reduce left navigation default width about 25%; shorten Company Notes and group its buttons on the right; compact Site label/field spacing and remove its redundant inner border; use three/four field groups where feasible; place Contact heading/count together and compact Contact controls/cards to show at least one full card, preferably two. Preserve all visible functions and long values in the prototype; keep Contact Notes redesign separate.
