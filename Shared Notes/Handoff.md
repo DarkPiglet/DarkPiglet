@@ -1,3 +1,15 @@
+## December 5, 2026 — ACCEPTED R5 MAIN-FORM SCALING TESTS COMPLETE · STOP FOR ROB REVIEW
+
+The exact hash-verified fictional-data R5 Main-Form Correction passed `R5-DPI-125` and `R5-DPI-150` at actual Windows 125% and 150% on the test VM with physical resolution held at 1680×1050. [**Controlling CRM completion and sanitized result, commit `3a410bf743bb`**](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/3a410bf743bbbff3992a838ad2df5bc8d1fec777/HANDOFF.md). No operational CRM source/build, database, settings, integration, package, staging asset, or earlier prototype changed.
+
+At each scale the normally launched maximized prototype initially showed two complete Contact cards; the third and all fields/Delete/Actions were reachable through Contact-only vertical scrolling. Company/Site controls and the fixed Cancel/Save footer stayed visible, with no Contact horizontal scrollbar. Native dropdown/date pointer and keyboard operation, focused/unfocused four-sided borders, long/blank fictional values, and real Enter/blank-line/last-visible-`gyp` behavior passed for Company, Site, and all three Contact Notes. Window captures were 1344×792 logical pixels at 125% and 1120×652 at 150%; native client size and application DPI were not separately available, so nominal 120/144 DPI are not reported as direct measurements.
+
+The prototype closed normally after each case. Windows Display settings were restored and visually verified at the starting 100% and 1680×1050, and no matching prototype window remained. The final review loop identified and completed one initially missing scale-specific keyboard-control check before closeout.
+
+The operational CRM 150% Contact-card defect remains **OPEN**; this fictional prototype PASS does not close it. Rob retains visual/aesthetic/readability approval. GoGreen, cross-form confirmation, operational CRM correction/integration, release, packaging, staging, deployment, and later phases remain unauthorized. **STOP for Rob's review.**
+
+---
+
 ## December 5, 2026 — Next Codex start | Accepted R5 main-form scaling tests
 
 **Ready for Rob’s normal launch. Tests pending.** Rob accepted the R5 Main-Form Correction layout at 100%. The [controlling CRM scaling-test assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/ab3f75f6ed4155e5fa79bf9a8eeace0de6d1eddd/HANDOFF.md) specifies two tests on that exact fictional-data build in the Windows test VM, at actual 125% and 150%, using the existing 100% result as the baseline.
