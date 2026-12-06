@@ -1,3 +1,13 @@
+# December 6, 2026 — PANTY DESIGN APP HANDOFF / REVIEW-LOOP SETUP PREPARED · STOP FOR ROB
+
+Rob authorized preparing Panty Design App to use the established multi-project handoff, canonical December 3 review loop, and his normal Codex launch method. The **project-specific** [controlling Panty Design HANDOFF.md](https://github.com/DarkPiglet/PantyDesignApp/blob/codex/pantydesign-test-handoff-20261206/HANDOFF.md) and [AGENTS.md alignment](https://github.com/DarkPiglet/PantyDesignApp/blob/codex/pantydesign-test-handoff-20261206/AGENTS.md) have been published on isolated feature branch `codex/pantydesign-test-handoff-20261206`. [Draft PR #28](https://github.com/DarkPiglet/PantyDesignApp/pull/28) is open for review against `main`. **Not merged; main remains unchanged.**
+
+The prepared **next** assignment (NOT EXECUTED) will reconcile actual Panty Design App automated CI/test evidence and the six manual acceptance areas, safely run any genuinely outstanding objective tests with only disposable data and existing permitted tooling, and deliver a sanitized evidence report plus a short Word (.docx) manual-only plan. Reuse the September 13 verified Windows/Linux CI evidence where applicable; preserve human gates for native usability, actual display scale, printing and garment/fit expertise. Project-specific requirements remain: Python/PySide6, isolated SQLite tests, no production database or attachments, no dependencies/schema modifications without separate permission, feature branches/PRs rather than direct main pushes, and no photorealistic-garment expansion in this testing assignment.
+
+**STOP for Rob's review.** The universal one-sentence replacement in Rob's usual three-paragraph launch instruction remains to be reviewed together before Codex execution. No Panty Design source, databases, tests, package, deployment or application behavior changed for this setup. No CRM scope or Monday's CRM 22.1 package changed. Publication of a handoff/PR is not execution authorization.
+
+---
+
 # December 6, 2026 — ROB'S DATED NOTES DECISIONS FINALIZED · DESIGN BACKLOG ONLY
 
 **Decision / boundary.** Rob approved retaining the completed source-only Notes/History provenance investigation as the planning basis for a future CRM release (tentatively 22.2). No additional investigation or implementation is authorized today. CRM 22.0 daily use, the frozen December 7 CRM 22.1 acceptance package, and the accepted fictional UI prototype remain unchanged.
