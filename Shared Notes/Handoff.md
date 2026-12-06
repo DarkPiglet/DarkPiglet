@@ -1,3 +1,11 @@
+## December 5, 2026 — Next Codex start | Accepted R5 main-form scaling tests
+
+**Ready for Rob’s normal launch. Tests pending.** Rob accepted the R5 Main-Form Correction layout at 100%. The [controlling CRM scaling-test assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/ab3f75f6ed4155e5fa79bf9a8eeace0de6d1eddd/HANDOFF.md) specifies two tests on that exact fictional-data build in the Windows test VM, at actual 125% and 150%, using the existing 100% result as the baseline.
+
+The normal launch authorizes temporary Windows Display Scale changes on the designated VM display. Keep resolution constant, relaunch maximized at each scale, and restore and verify the starting display settings at the end. Check that all three Contact cards and their Actions remain reachable by scrolling, upper Site controls and the footer stay fixed, and fields and Notes stay readable. Report each scale separately with its screenshot, actual observations and any blocker. Publish and verify sanitized results in both handoffs, then stop for Rob’s review. The operational CRM 150% issue remains open. GoGreen follows as a separate assignment.
+
+---
+
 ## December 5, 2026 — CRM 22.1 R5 MAIN-FORM CORRECTION COMPLETE · STOP FOR ROB REVIEW
 
 The one authorized fictional-data correction prototype is complete. [**Controlling CRM completion and sanitized result, commit `26c27f28e2a9`**](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/26c27f28e2a9c8e22e35f262de5dcd17090b9e6d/HANDOFF.md). Earlier prototypes and the operational CRM were unchanged.
