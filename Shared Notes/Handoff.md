@@ -1,3 +1,15 @@
+## December 5, 2026 — CRM 22.1 R5 FINAL POLISH COMPLETE · STOP FOR ROB REVIEW
+
+The one authorized R5 final-polish pass is complete in a new separate non-Git fictional-data copy made from the hash-verified accepted R5. R1–R5 remain unchanged. No operational CRM source/build/branch, database/schema/settings/audit, protected data, integration, USB/Z:, Monday staging, release, deployment or cutover changed. [**Controlling CRM completion and sanitized result, commit `4e7b59d99928`**](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/4e7b59d9992819438a47ca017f861f7dba5ed9a5/HANDOFF.md).
+
+At the actual maximized 1680×979 client and 96 DPI, all six authorized outcomes passed: Office widened 142→188 px and shows the full `+41 44 555 01 23 ext. 408`; Last Interaction reduced 250→143 px with checkbox/date/calendar intact; Documents reduced 190→176 px with full caption/count; Company and Site Notes end at their specified right-edge targets; and all editable TextBoxes, native Standard ComboBoxes and five multiline Notes editors have complete solid/native original-CRM-style borders. Company/Site Notes use solid outer panels; Contact Notes use reliable native solid borders; native dropdown arrows were preserved without unsafe custom rendering.
+
+Final Release build passed with 0 warnings/errors. Exact launch, maximize, splitter check, normal close and no remaining prototype process passed. Objective instrumentation, all polish geometry, border configuration, preserved 160-pixel Contact cards, fixed Company/Site content, Contact-only scroll from 0 to 100 and back, and no Contact horizontal scroll passed. One compile-only evidence expression and two pre-evidence missing-editor iterations were corrected before final capture. The required independent read-only specialist review and the complete final review-of-review loop found zero necessary corrections.
+
+Reference/narrow and actual 125%/150% DPI are **NOT RUN** by explicit scope; the real CRM 150% Contact-card issue remains **OPEN**. **STOP for Rob's visual/aesthetic/readability review.** No R6, DPI acceptance, CRM integration, next form, release, packaging, staging or deployment is authorized.
+
+---
+
 ## December 5, 2026 — NEXT CODEX START: CRM 22.1 R5 FINAL POLISH · ROB APPROVED; NOT EXECUTED
 
 Rob has reviewed the completed fictional-data R5 prototype and authorized **one final, six-item cosmetic polish pass** only after his usual three-paragraph Codex launch. This expressly supersedes R5's historical STOP only for one **new, separate non-Git fictional R5-final-polish copy** after verifying the completed R5 source/hash; leave R1–R5 and their evidence unchanged. [**Controlling CRM R5-final-polish handoff, commit 6b403b966ab5**](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/6b403b966ab52c80f515c968d6091305fe6ca292/HANDOFF.md). Publication is instruction preparation, NOT Codex execution or Rob's visual acceptance.
