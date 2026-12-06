@@ -1,3 +1,9 @@
+## December 6, 2026 — NEXT CODEX START | DATED NOTES / HISTORY PROVENANCE · READ-ONLY INVESTIGATION
+
+**Prepared, reviewed, not executed.** Rob's next normal Codex launch authorizes only the bounded read-only Notes/History investigation in the [controlling CRM assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/codex/crm-22-1-contact-method-phase1-20261203/HANDOFF.md). Determine whether original creation dates for legacy Company/Site/Contact Notes can be recovered uniquely from History. Preserve separate scope-specific lists, original text and immutable audit; if original date is not reliably established, display **Date Unknown**, never a later edit/import date. Report evidence, confidence/unknowns and a minimal future proposal; no changes to CRM source, Notes, schema, customer data, Monday 22.1 package, prototype, Graph/email, or release. Use source-only evidence if a customer-data copy cannot be safely inspected; publish sanitized results to both handoffs and STOP for Rob review. Prelaunch intent/logic/evidence/safety/review-of-review loop completed without further correction.
+
+---
+
 ## December 6, 2026 — CRM MONTHLY DRAFTS PROTOTYPE SIZING COMPLETE · STOP FOR ROB REVIEW
 
 The one authorized in-place update of the accepted fictional-data R5 prototype is complete. Only Monthly Drafts, its Tools > Settings dialog, and minimal launch/return wiring changed; the accepted main-form geometry and operational CRM remained unchanged. Monthly Drafts now opens at a 940 x 600 client size versus the 1264 x 860 production-reference design, and one resizable Draft Settings dialog opens at 860 x 570 versus 1084 x 763 across Application, CRM Recipients, and Microsoft Graph Draft Access. Required captions, full fictional identifiers, populated long-value CRM grid, distinct Graph/test-email controls, scrollable activity, and fixed Save/Cancel footer are present. All new actions are fictional, in-memory, and visual only.
