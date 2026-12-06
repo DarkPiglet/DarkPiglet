@@ -1,3 +1,15 @@
+## December 5, 2026 — CRM 22.1 R5 MAIN-FORM CORRECTION COMPLETE · STOP FOR ROB REVIEW
+
+The one authorized fictional-data correction prototype is complete. [**Controlling CRM completion and sanitized result, commit `26c27f28e2a9`**](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/26c27f28e2a9c8e22e35f262de5dcd17090b9e6d/HANDOFF.md). Earlier prototypes and the operational CRM were unchanged.
+
+The eight named Site identity fields are restored from 28 to 23 pixels with 0 section pixels released from fixed rows. Five ComboBoxes and nine DateTimePickers have complete rendered four-sided borders with dropdown, checkbox, full-date, calendar, keyboard, and focus behavior intact. Contact Notes/cards are reduced from four lines/160 pixels to three lines/145 pixels. A fixed 48-pixel bottom-right visual-only Cancel/Save footer is present; Company and Site Notes each retain four complete lines. At the maximized 1680×979 client and 96 DPI, the 328-pixel Contact viewport shows two complete cards plus 26 pixels of the third, versus the 20-pixel Final Polish baseline.
+
+Final Release build passed with 0 warnings/errors. Exact launch, maximize, splitter check, last-line `gyp` plus one-extra-line typing for all five Notes editors, focused/unfocused borders, dropdown/date affordances, Contact-only scrolling with fixed Site/footer, evidence capture, normal close, and no remaining process passed. The final report records `ObjectiveChecks=PASS`. One pre-evidence Contact Notes Enter/Save defect was corrected locally and all three Contact Notes were retested successfully. The bounded independent read-only specialist review and final review loop completed.
+
+Reference/narrow and actual 125%/150% DPI are **NOT RUN** by explicit scope; the real CRM 150% Contact-card issue remains **OPEN**. **STOP for Rob's visual/aesthetic/readability review.** No R6, DPI acceptance, CRM integration, next form, release, packaging, staging, deployment, or other phase is authorized.
+
+---
+
 ## December 5, 2026 — Next Codex start | R5 main-form layout correction
 
 **Rob approved one fictional-data prototype run on his normal Codex launch instruction. Implementation is pending.** Read the [controlling CRM handoff at commit 430e7d12dd26](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/430e7d12dd263de7192fc06a0ecfcdeeb742ac7a/HANDOFF.md). Its opening entry supersedes the earlier visual-review stop only for the specified correction in a new copy of R5 Final Polish.
