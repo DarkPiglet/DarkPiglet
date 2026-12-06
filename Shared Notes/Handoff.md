@@ -1,3 +1,9 @@
+## December 6, 2026 — Next Codex start | Monthly Drafts prototype sizing
+
+Rob’s normal Codex launch will start the assignment. Implementation and new scaling results are pending. Use the [controlling CRM handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/d47f48b3352ea5cc41a8c6d78571bd2267c1c33d/HANDOFF.md). Update the accepted R5 Main-Form Correction prototype at its existing review path. Resize Monthly Drafts and its three Settings tabs, use fictional sample data, and check clipping at actual Windows 100%, 125%, and 150%. Return one executable path, publish the observed results to both handoffs, and stop for Rob’s visual review. The approved main-form evidence and Monday’s operational acceptance test are separate.
+
+---
+
 ## December 5, 2026 — ACCEPTED R5 MAIN-FORM SCALING TESTS COMPLETE · STOP FOR ROB REVIEW
 
 The exact hash-verified fictional-data R5 Main-Form Correction passed `R5-DPI-125` and `R5-DPI-150` at actual Windows 125% and 150% on the test VM with physical resolution held at 1680×1050. [**Controlling CRM completion and sanitized result, commit `3a410bf743bb`**](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/3a410bf743bbbff3992a838ad2df5bc8d1fec777/HANDOFF.md). No operational CRM source/build, database, settings, integration, package, staging asset, or earlier prototype changed.
