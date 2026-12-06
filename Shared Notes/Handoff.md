@@ -1,3 +1,13 @@
+## December 6, 2026 — CRM DATED NOTES / HISTORY PROVENANCE INVESTIGATION COMPLETE · STOP
+
+Executed only the authorized source-only Notes/History investigation. [Controlling CRM result, commit `3e20daf66815`](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/3e20daf66815bb3630a73e818284e95ef03ee987/docs/investigations/2026-12-06-crm221-dated-notes-history-provenance-result.md). Company, Site and Contact Notes are each one nullable overwritten text field. Primary normal paths can conditionally prove an entire field's first value through a matching creation snapshot plus a continuous Activity chain, but current History cannot support universal or per-paragraph recovery: combined creation, import/migration, merge/reparent, normalization and actor gaps remain. A later edit time is not an original creation time.
+
+Safe rule: preserve each legacy field as one entry; assign a creation time only when the exact whole-field chain passes the documented proof; otherwise display **Date Unknown**. Customer-population counts are NOT VERIFIED because no customer database copy was opened. Normal Notes events do not prove authenticated authorship. Minimal future design is documented only; no implementation or migration is authorized.
+
+No source/schema/application/Notes/database/package/prototype/build/test/integration/release/deployment/merge changed. Documentation only; permanent review loop completed. **STOP for Rob/Priya review.**
+
+---
+
 ## December 6, 2026 — NEXT CODEX START | DATED NOTES / HISTORY PROVENANCE · READ-ONLY INVESTIGATION
 
 **Prepared, reviewed, not executed.** Rob's next normal Codex launch authorizes only the bounded read-only Notes/History investigation in the [controlling CRM assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/codex/crm-22-1-contact-method-phase1-20261203/HANDOFF.md). Determine whether original creation dates for legacy Company/Site/Contact Notes can be recovered uniquely from History. Preserve separate scope-specific lists, original text and immutable audit; if original date is not reliably established, display **Date Unknown**, never a later edit/import date. Report evidence, confidence/unknowns and a minimal future proposal; no changes to CRM source, Notes, schema, customer data, Monday 22.1 package, prototype, Graph/email, or release. Use source-only evidence if a customer-data copy cannot be safely inspected; publish sanitized results to both handoffs and STOP for Rob review. Prelaunch intent/logic/evidence/safety/review-of-review loop completed without further correction.
