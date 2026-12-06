@@ -1,3 +1,13 @@
+## December 5, 2026 — Next Codex start | R5 main-form layout correction
+
+**Rob approved one fictional-data prototype run on his normal Codex launch instruction. Implementation is pending.** Read the [controlling CRM handoff at commit 430e7d12dd26](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/430e7d12dd263de7192fc06a0ecfcdeeb742ac7a/HANDOFF.md). Its opening entry supersedes the earlier visual-review stop only for the specified correction in a new copy of R5 Final Polish.
+
+In one execution, restore the affected Site fields to their measured original R5 heights, verify textbox-matching borders on the rendered dropdowns and date controls, and fit the original-style visual Save/Cancel footer at bottom right. Shorten Contact Notes by one whole visible line and shorten the cards so more of the third is visible. Use the measured footer shortfall to decide whether Company or Site Notes need to shrink. Every Notes editor must show a fully readable final line during typing and scroll correctly. Return the exact Windows paths to the new EXE and screenshot and stop for Rob’s visual approval.
+
+After approval, plan the separate actual 125%/150% main-form scaling check before beginning the next form, with a shorter cross-form confirmation at the end. The real CRM 150% Contact-card issue remains open. Direct editing, unified Save/Cancel, and Undo/Revert are future discussion items.
+
+---
+
 ## December 5, 2026 — CRM 22.1 R5 FINAL POLISH COMPLETE · STOP FOR ROB REVIEW
 
 The one authorized R5 final-polish pass is complete in a new separate non-Git fictional-data copy made from the hash-verified accepted R5. R1–R5 remain unchanged. No operational CRM source/build/branch, database/schema/settings/audit, protected data, integration, USB/Z:, Monday staging, release, deployment or cutover changed. [**Controlling CRM completion and sanitized result, commit `4e7b59d99928`**](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/4e7b59d9992819438a47ca017f861f7dba5ed9a5/HANDOFF.md).
