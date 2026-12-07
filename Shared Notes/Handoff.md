@@ -1,3 +1,15 @@
+# December 7, 2026 — CRM 22.1 SELF-TERMINATION INVESTIGATION COMPLETE · CAUSE NOT VERIFIED · RELEASE BLOCKED · STOP
+
+Executed only the December 7 shutdown release-blocker assignment. [Controlling CRM result and evidence, commit `6bc6d5fa88ee`](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/6bc6d5fa88eed79fe367bf683bd828dec4f46aab/docs/investigations/2026-12-07-crm221-intermittent-self-termination-result.md). The isolated synthetic sequence—close Go Green without email, return to CRM, open/cancel CRM Settings, verify process survival, close normally, restart, and close normally—passed. No CRM/Go Green product log existed in the current profile, and the permitted Windows Application event query found no matching December 6–7 CRM/.NET crash event.
+
+The mechanism and root cause remain **NOT VERIFIED**. No explicit application/process exit call was found. The post-Go-Green CRM data refresh runs outside the dialog exception boundary and is a plausible data-specific unhandled-exception location, but no actual exception proves it. No evidence links the controlled Graph email, launcher, or Settings to the termination. Under the no-speculative-fix rule, the isolated candidate received privacy-safe fixed lifecycle markers only; no exception was swallowed and no behavior correction was claimed.
+
+Focused verification passed: related UI **3/3**, existing startup diagnostics **2/2**, and existing diagnostic privacy **1/1**. The source/build/raw evidence remain local. Only the CRM handoff and sanitized result were published; no source commit, package, live email/Graph action, customer database, `Z:`/USB access, deployment, merge, release, or CRM 22.0 change occurred.
+
+CRM 22.1 promotion remains **BLOCKED**; CRM 22.0 remains daily use. A later actual-candidate run requires separate authorization; if the symptom recurs, the last fixed lifecycle marker can narrow the failure without recording CRM content. The older Panty, Notes/prototype, December 2, and other queued assignments remain parked and are not follow-on work. **STOP for Rob/Priya review.**
+
+---
+
 # December 7, 2026 — NEXT CODEX ASSIGNMENT: CRM 22.1 INTERMITTENT SELF-TERMINATION · RELEASE BLOCKER
 
 **Status: PREPARED / NOT EXECUTED.** Rob authorized publication of this handoff for his **next normal Codex launch instruction when home**. Publication alone does NOT authorize execution. For that next launch, this CRM 22.1 shutdown investigation takes priority over earlier queued Panty Design App, Notes/History, cosmetic UI, and remote-Codex-interface work; those assignments remain parked, not cancelled.
