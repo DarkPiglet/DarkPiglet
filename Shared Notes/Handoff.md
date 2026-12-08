@@ -1,3 +1,13 @@
+# December 7, 2026 — CRM 22.1 CONTROLLED RELEASE VALIDATION PASS; STOP FOR RELEASE-GATE DECISION
+
+Executed only the launched validation on CRM branch `codex/crm-22-1-contact-method-phase1-20261203`. Independent review found no runtime-source change after accepted correction commit `a152c2d`: the fix remains only the two redundant unfiltered contact reloads removed while `LoadSitesGrid` preserves the selected-site filtered reload. The current revision-stamped Release build passed with 0 errors. [Detailed sanitized result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/codex/crm-22-1-contact-method-phase1-20261203/docs/investigations/2026-12-07-crm221-controlled-release-validation-result.md)
+
+The schema-25 protected `Z:\CRM.sqlite` source passed process/hash/integrity/foreign-key/sidecar checks and stayed SHA-256 `5A3A7332...E722`. A fresh contained disposable derivative was used. The two corrected Go Green trials were reused without repetition because product source/configuration semantics were unchanged. One justified current-build Maintenance trial closed the directly shared-path gap: only Maintenance open and explicit Close were clicked; PID 10356 returned responsive with its selected one-card display intact, USER objects stayed 143 before/immediate/delayed, and it survived about 50 seconds before deliberate exit 0. Source/working database hashes stayed unchanged; no sidecars/logs or Maintenance-triggered backup appeared. One contained automatic startup backup existed before Maintenance and remained unchanged.
+
+The narrow controlled release-validation gate is **PASS for Rob/Priya's decision**. Historical passes remain limited to their recorded builds/conditions. No broad retest, synthetic data, Graph/email/mailbox, carrier/order, export, migration, CRM 22.0 change, merge, package, release, deployment or promotion occurred. **CRM 22.1 remains BLOCKED and the defect OPEN pending Rob/Priya's explicit release-gate decision. STOP; no next phase is authorized.**
+
+---
+
 # December 7, 2026 — CRM 22.1 CONTROLLED RELEASE VALIDATION HANDOFF PREPARED; AWAIT ROB'S LAUNCH
 
 Rob/Priya reviewed and accepted the narrow `Form1.vb` GoGreen return/contact-card correction as a **local correction**. Focused real-data acceptance passed twice (42.4s and 41.0s responsive after return; USER objects 143–144). This does **not** authorize CRM 22.1 deployment or close the defect. The next controlling assignment is the [CRM project HANDOFF](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/codex/crm-22-1-contact-method-phase1-20261203/HANDOFF.md), first section. It is **prepared but NOT executed**; Codex must wait for Rob's normal launch instruction.
