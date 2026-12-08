@@ -1,3 +1,15 @@
+# December 7, 2026 — CRM 22.1 FINAL-R5 EQUIVALENCE BLOCKED BY ARTIFACT-ID CONFLICT; STOP
+
+Rob's normal launch activated the narrow final-R5 equivalence assignment, but the mandatory prototype-identity gate failed before source edits, builds or new UI tests. The exact controlling current path has the required EXE SHA-256 `488C96859D9FE5D4217F6B129048C39B2C93FBDB577F44D24AAF52F7A1825E1E`, but its DLL is `0AFB17A935D5D8294D28DECA0EFD204DFF9DD324CF8A24B41066FD14191B15CD`, not the newly required `641D283B181A2E4094FA36BDC30DBA6398CB71DD08ED0CD74806DEBCA54B3DF5`. Current `Program.vb` is `813D91CA98B6A6363FDFDE36E028CCB6C2F8F064909F6F38B2B7903BBE42B73F`. Those values exactly match the accepted December 6 Monthly Drafts/Settings sizing result, which explains that the apphost EXE stayed unchanged while the managed DLL changed.
+
+The preserved sibling `...-pre-monthly-drafts-sizing-20261206` has the same EXE plus DLL `641D283B...DF5` and `Program.vb` `3C858C58...EB4`, exactly matching the December 5 main-form-correction report. It may be the intended main-form source while the current path remains the separate Monthly reference, but the controlling instruction names the current path and expressly forbids substituting another artifact after a hash mismatch. Codex therefore did not choose an interpretation.
+
+The designated CRM worktree was verified and fast-forwarded through documentation-only commit `af90b9ceddc8dd8407d86b81b18d121ca55f4352`. Its six preserved source changes remain uncommitted and unchanged at 363 insertions / 177 deletions; `git diff --check` passes. No code correction, build, database access, display-scale change, test, ZIP/DOCX, merge, deployment or promotion ran. Existing checkpoint evidence, validation-report containment exception and interrupted testhost result remain as recorded.
+
+Rob/Priya must publish one unambiguous artifact identity: authorize the current `813D91...B73F` / `0AFB17...15CD` artifact and define the pre-Monthly main-form reference, or explicitly name the pre-Monthly `3C858C...EB4` / `641D28...DF5` artifact and define how it combines with the accepted current Monthly layout. **STOP for Rob/Priya review; no source work or later phase is authorized.**
+
+---
+
 # December 7, 2026 — NEXT CODEX: VERIFY FINAL ACCEPTED R5 AND CORRECT UI INTEGRATION ONLY — PREPARED, AWAIT ROB'S LAUNCH
 
 **Authority and stop boundary.** Rob/Priya reviewed the interrupted December 7 integration checkpoint and authorized preparation of this narrow follow-up, not autonomous execution. Rob's separate normal Codex launch instruction is required. This entry supersedes the previous STOP only when launched and only for the tasks below. Preserve the six locally modified, uncommitted operational source files, completed tests, pristine schema-25 seed, protected source/cold copy, and all evidence. Do not discard/reset edits, commit customer data, merge, deploy, create ZIP/DOCX, resume broad tests, or promote CRM 22.1. CRM 22.0 remains daily. The six uncommitted source changes may exist only in Codex's local detached worktree: verify actual worktree identity before editing, and STOP if they cannot be recovered exactly.
