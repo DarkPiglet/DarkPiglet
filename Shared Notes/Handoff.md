@@ -1,3 +1,13 @@
+# December 8, 2026 — NEXT CODEX: DEVELOPMENT GOVERNANCE REMOTE CODEX FEASIBILITY (READ-ONLY; AWAIT ROB LAUNCH)
+
+**Current separate assignment:** Rob authorized a thorough read-only reassessment of starting and reviewing Codex from his Android phone while away from his Windows VM. The **controlling project handoff** is [Development Governance remote Codex investigation](https://github.com/DarkPiglet/Test/blob/codex/development-governance-handoff/Development_Governance_Handoff.md), repository `DarkPiglet/Test`, branch `codex/development-governance-handoff`, first December 8 section of `Development_Governance_Handoff.md`. Follow [Approved Development Governance Rules](https://github.com/DarkPiglet/DarkPiglet/blob/main/Development%20Governance/Approved-Rules.md) and applicable `AGENTS.md`.
+
+**Launch-compatibility rule:** This is **not** the CRM project. Rob's normal Codex launch wording must target **Development Governance** and its exact handoff above, not the CRM project's `HANDOFF.md`. The normal instruction to publish handoffs applies only where an assignment expressly authorizes publication; **here Codex reports findings in its conversation only**. No pairing, new Codex task, setup, settings, credentials, repo modifications, report commits/pushes, pilot, or unrelated Linux LLM assignment. The existing CRM 22.1 R5 review package and its December 9 manual acceptance remain unchanged and protected.
+
+**Status:** Instructions published and ready for Rob's separate normal launch after he uses the correctly scoped Development Governance wording. **Codex has not been launched by this publication.** On completion, report evidence, recommendation, uncertainties and the future pilot plan; STOP for Rob/Priya review.
+
+---
+
 # December 8, 2026 — CRM 22.1 R5 CONTAINMENT RECOVERY + DECEMBER 9 REVIEW PACKAGE PASS; STOP
 
 **Disposition:** **READY FOR ROB'S DECEMBER 9 AT-WORK REVIEW; NOT APPROVED FOR DAILY PRODUCTION USE.** On designated CRM branch `codex/crm-22-1-contact-method-phase1-20261203`, operational source commit `88543fc603090eae77acea94dc4875fb0dca11c7` preserves and commits the exact six reviewed R5 UI files and adds only the authorized ReportWriter test-injection seam, direct harness/guard changes and focused tests. The exact production Local AppData reports default remains; an isolated session now requires an existing, strict-child, non-reparse, writable Reports directory and fails closed without fallback.
