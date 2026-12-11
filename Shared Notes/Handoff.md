@@ -1,3 +1,9 @@
+# December 11, 2026 — CONTROLLING NEXT CRM 22.1 R5 ASSIGNMENT: CONTROLLED FORM1 DESIGNER ACCEPTANCE (AUTHORIZED; AWAIT ROB LAUNCH)
+
+**Next Codex assignment:** [CRM221-R5-FORM1-DESIGNER-ACCEPTANCE-20261211](2026-12-11-CRM221-R5-controlled-Form1-Designer-acceptance-handoff.md). Rob may launch his **unchanged normal three-paragraph instruction** in the existing CRM-22.1-R5-Layout-Fixes Codex project. Read the linked handoff as the only new executable assignment. One isolated disposable recovered-Form1 Designer save/close/reopen acceptance attempt, with a strict first-failure stop; no protected worktree or application changes, no Option B implementation, no rebuild, no broad diagnostic matrix, no database access, no merge/deployment. CRM 22.0 remains daily-use. **Publication is not execution; STOP for Rob/Priya review after the result.**
+
+---
+
 # December 11, 2026 — CRM 22.1 R5 SITECARDGRID DESIGNER LOADER DIAGNOSTIC COMPLETE; TRIGGER NOT REPRODUCED; STOP
 
 **Assignment complete:** `CRM221-R5-SITECARDGRID-DESIGNER-CAUSE-20261211` on `DarkPiglet/Weekly-Logger-Search-Application` branch `crm-22.1-r5-manual-layout-fixes`. The authorized clean-scratch D1-D4 matrix and one permitted fresh-process follow-up are complete. None reproduced the previously preserved `BasicDesignerLoader.DependentLoadComplete - _loadDependencyCount is 0` / ProjectWatcher `InvalidOperationException`; that earlier Stage B failure remains valid first-failure evidence, but its smallest deterministic trigger is **not established**.
