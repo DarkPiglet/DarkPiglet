@@ -1,3 +1,11 @@
+# December 10, 2026 — CRM 22.1 R5 CONTROLLED DESIGNER RECOVERY — PREPARED; AWAIT ROB'S SEPARATE CODEX LAUNCH
+
+**CRM-only routing:** For a new Codex session Rob explicitly launches under the CRM-22.1-R5-Layout-Fixes project, the controlling next assignment is [CRM221-R5-DESIGNER-RECOVERY-20261210](https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-10-CRM221-R5-designer-controlled-recovery-handoff.md). Read that full assignment, the [December 10 worktree/Designer investigation](https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-10-CRM221-R5-read-only-worktree-designer-investigation.md), the CRM repository HANDOFF.md and applicable AGENTS.md. Do not continue the December 9 completed/STOPPED work as a separate assignment. Verify project/repository/commit and worktree status; the clean 4047011 baseline is the only approved source for **one new isolated recovery worktree**. Preserve the damaged detached Designer worktree and all other uncommitted work. Recovery source remains local/uncommitted; documentation-only publication is separately gated. No app source push, cleanup, protected database access, live integrations, package, deployment or release promotion.
+
+**Status:** This entry routes the next authorized launch; it does not launch Codex or claim recovery has run. December 9 findings remain historical evidence. STOP for Rob/Priya review after the bounded recovery outcome.
+
+---
+
 # December 9, 2026 — CRM 22.1 R5 DESIGNER RECOVERY COMPLETE; SOURCE UNCOMMITTED; STOP FOR ROB
 
 **Disposition:** The bounded CRM Designer-recovery assignment completed in `DarkPiglet/Weekly-Logger-Search-Application` on designated branch `codex/crm-22-1-contact-method-phase1-20261203`, starting from published commit `7c620253cc93e9e6223c49d09f4f741eabfbcf44` with required source ancestor `88543fc603090eae77acea94dc4875fb0dca11c7`. The older 328-change workspace and separate structural-reference worktree were protected. Operational source and focused tests remain local and intentionally uncommitted for Rob review; documentation alone is being published.
