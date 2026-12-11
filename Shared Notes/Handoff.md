@@ -1,3 +1,15 @@
+# December 11, 2026 — CRM 22.1 R5 TWO-PHASE CONTROLLED FORM1 RECONSTRUCTION FAILS; STOP
+
+**Assignment complete:** `CRM221-R5-FORM1-RECONSTRUCTION-TWO-PHASE-20261211` on `DarkPiglet/Weekly-Logger-Search-Application` branch `crm-22.1-r5-manual-layout-fixes`. In separate clean non-Git copies, Phase 1's host-free surface and Phase 2's programmatic-custom-host fallback each loaded/rendered in the actual Visual Studio 2026 Designer, preserved their relevant files byte-for-byte on the one authorized save, closed once, and reopened successfully. In both phases, closing the reopened Designer displayed the unexpected `Save changes to the following items? Form1.vb*` prompt. Both prompts were left untouched.
+
+Phase 1 stopped before custom-host integration. Phase 2 kept `dgvSites`, `siteInformationEditor`, and `contactCardsEditor` entirely outside Designer initialization and restored each runtime construction/name/parent/declaration exactly once, but failed the same final-close gate before build or tests. No third approach, retry, prompt dismissal, repair, runtime, application/test source commit, database, integration, package, merge or deployment followed. The protected recovery retained all ten verified hashes unchanged. Project documentation commit: `88e208d757e0721e43c392134b556d8948be2db3`.
+
+[Detailed sanitized two-phase result](2026-12-11-CRM221-R5-controlled-Form1-reconstruction-two-phase-result.md)
+
+**Conclusion / STOP:** neither phase reached acceptance; Phase 2 is not an accepted reconstruction because build/tests were correctly NOT RUN after its first critical failure. A new explicit assignment is required for further diagnosis or source work. CRM 22.0 remains daily-use. **STOP for Rob/Priya review.**
+
+---
+
 # December 11, 2026 — NEXT CRM 22.1 R5 CODEX ASSIGNMENT: TWO-PHASE CONTROLLED FORM1 RECONSTRUCTION (AUTHORIZED; AWAIT ROB LAUNCH)
 
 **Controlling next assignment:** [CRM221-R5-FORM1-RECONSTRUCTION-TWO-PHASE-20261211](2026-12-11-CRM221-R5-controlled-Form1-reconstruction-two-phase-handoff.md). Rob may launch his unchanged normal three-paragraph Codex instruction in the existing CRM-22.1-R5-Layout-Fixes project. Read the complete linked assignment as the sole new executable scope. Phase 1: isolated incremental Form1 reconstruction with actual Designer acceptance gates. If and only if Phase 1 fails its first critical gate, preserve evidence and automatically attempt Phase 2 in a separate clean isolated copy, using programmatically constructed custom hosts with Designer-managed surrounding panels. If Phase 2 fails, STOP. No repeated prior investigations, third approach, protected changes, database access, source push, merge or release. CRM 22.0 remains daily-use. **Publication is not execution; STOP for Rob/Priya review after results.**
