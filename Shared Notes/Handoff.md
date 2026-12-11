@@ -1,3 +1,13 @@
+# December 11, 2026 — NEXT CRM 22.1 R5 CODEX ASSIGNMENT: CONTACTCARDS DESIGNER A/B COMPARISON (PUBLISHED; AWAIT ROB LAUNCH)
+
+**Controlling next assignment:** [CRM221-R5-CONTACT-CARDS-AB-20261211](2026-12-11-CRM221-R5-ContactCardsEditor-Designer-AB-comparison-handoff.md). Rob approved **one final, narrow A/B comparison** to test whether the real `ContactCardsEditor` host materially contributes to Form1's Designer control-loading/dirty-state problem. This is **preparation only; Codex has not run the test**. Rob may use his unchanged normal three-paragraph instruction in the existing `CRM-22.1-R5-Layout-Fixes` project; Codex must read the full linked handoff as the sole new executable scope. Earlier STOP restrictions are superseded **only** for this specific pair of disposable tests.
+
+**Comparison:** Two independent non-Git copies of identical recovered Form1 source, both with proven `Form1.vb` `SubType=Form` entry metadata. A retains `contactCardsEditor`; B omits only its instance/direct Designer linkage, preserving Site cards and every other control. Inspect the actual Designer under identical conditions; never save an incomplete or unexpectedly dirty form. Run both sides for comparison, stop at any side's first unsafe save gate, and do not broaden tests to force causality. A matching failure without ContactCardsEditor shows it is not necessary for that failure; the pair does not prove all possible card effects.
+
+**Safety / STOP:** Do not touch the two older pending VS save prompts or the new unsaved dirty diagnostic window. No protected source/data, production integrations, app source commits, eight-field migration, card redesign, panel fallback, release or deployment. Only verified sanitized documentation publication. Report results and STOP for Rob/Priya review. CRM 22.0 remains daily-use; CRM 22.1 remains unapproved.
+
+---
+
 # December 11, 2026 — CRM 22.1 R5 FORM1 DIRECT-FIELDS DESIGNER DIAGNOSTIC FAILS IN PHASE A; STOP
 
 **Assignment complete at its mandatory stop:** `CRM221-R5-FORM1-DIRECT-FIELDS-DESIGNER-20261211` on `DarkPiglet/Weekly-Logger-Search-Application` branch `crm-22.1-r5-manual-layout-fixes`. Read-only comparison made the missing explicit `Form1.vb` `SubType=Form` a specific plausible cause of the prior generic-item entry blocker. One fresh non-Git copy received only that metadata. Visual Studio 2026 then nested the Designer/resource children and opened the graphical Form1 Designer, proving the subtype fixes entry classification.
