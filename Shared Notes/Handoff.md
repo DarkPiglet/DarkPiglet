@@ -1,3 +1,9 @@
+# December 11, 2026 — NEXT CRM 22.1 R5 CODEX ASSIGNMENT: TWO-PHASE CONTROLLED FORM1 RECONSTRUCTION (AUTHORIZED; AWAIT ROB LAUNCH)
+
+**Controlling next assignment:** [CRM221-R5-FORM1-RECONSTRUCTION-TWO-PHASE-20261211](2026-12-11-CRM221-R5-controlled-Form1-reconstruction-two-phase-handoff.md). Rob may launch his unchanged normal three-paragraph Codex instruction in the existing CRM-22.1-R5-Layout-Fixes project. Read the complete linked assignment as the sole new executable scope. Phase 1: isolated incremental Form1 reconstruction with actual Designer acceptance gates. If and only if Phase 1 fails its first critical gate, preserve evidence and automatically attempt Phase 2 in a separate clean isolated copy, using programmatically constructed custom hosts with Designer-managed surrounding panels. If Phase 2 fails, STOP. No repeated prior investigations, third approach, protected changes, database access, source push, merge or release. CRM 22.0 remains daily-use. **Publication is not execution; STOP for Rob/Priya review after results.**
+
+---
+
 # December 11, 2026 — CRM 22.1 R5 FORM1 DESIGNER ACCEPTANCE FAILS AT FIRST SAVE; STOP
 
 **Assignment complete:** `CRM221-R5-FORM1-DESIGNER-ACCEPTANCE-20261211` on `DarkPiglet/Weekly-Logger-Search-Application` branch `crm-22.1-r5-manual-layout-fixes`. The single authorized isolated disposable recovered-Form1 actual Designer attempt is complete. The form rendered without a load-error banner, but the first and only save destructively removed construction, `Name`, parent linkage, and initialization for all three custom hosts (`dgvSites`, `siteInformationEditor`, and `contactCardsEditor`) while leaving only their declarations. The mandatory first-failure stop was applied; close/reopen, build, tests, repair, and any second save were not run.
