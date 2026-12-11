@@ -1,3 +1,15 @@
+# December 11, 2026 — CRM 22.1 R5 FORM1 DESIGNER ACCEPTANCE FAILS AT FIRST SAVE; STOP
+
+**Assignment complete:** `CRM221-R5-FORM1-DESIGNER-ACCEPTANCE-20261211` on `DarkPiglet/Weekly-Logger-Search-Application` branch `crm-22.1-r5-manual-layout-fixes`. The single authorized isolated disposable recovered-Form1 actual Designer attempt is complete. The form rendered without a load-error banner, but the first and only save destructively removed construction, `Name`, parent linkage, and initialization for all three custom hosts (`dgvSites`, `siteInformationEditor`, and `contactCardsEditor`) while leaving only their declarations. The mandatory first-failure stop was applied; close/reopen, build, tests, repair, and any second save were not run.
+
+**Evidence and containment:** `Form1.Designer.vb` changed by 134 insertions and 271 deletions (1,367 to 1,230 lines); `Form1.resx` changed by 3 insertions and 18 deletions (177 to 162 lines); 16 trailing-whitespace lines were introduced. All other directly implicated files remained byte-identical. The protected recovered candidate was not opened in Visual Studio, and its dirty state plus every recorded SHA-256 hash matched before and after. No application source repair, Option B implementation, database/integration access, package change, merge, or deployment occurred. Project documentation commit: `7d50c2e`.
+
+[Detailed controlled acceptance result](2026-12-11-CRM221-R5-controlled-Form1-Designer-acceptance-result.md)
+
+**Recommendation / STOP:** the one next decision is **Decision B: controlled reconstruction**, requiring separate explicit authorization and a new acceptance gate. This result proves only that the current recovered candidate is unsafe to accept through an actual Designer save; it does not prove that reconstruction will work. CRM 22.0 remains daily-use. **STOP for Rob/Priya review.**
+
+---
+
 # December 11, 2026 — CONTROLLING NEXT CRM 22.1 R5 ASSIGNMENT: CONTROLLED FORM1 DESIGNER ACCEPTANCE (AUTHORIZED; AWAIT ROB LAUNCH)
 
 **Next Codex assignment:** [CRM221-R5-FORM1-DESIGNER-ACCEPTANCE-20261211](2026-12-11-CRM221-R5-controlled-Form1-Designer-acceptance-handoff.md). Rob may launch his **unchanged normal three-paragraph instruction** in the existing CRM-22.1-R5-Layout-Fixes Codex project. Read the linked handoff as the only new executable assignment. One isolated disposable recovered-Form1 Designer save/close/reopen acceptance attempt, with a strict first-failure stop; no protected worktree or application changes, no Option B implementation, no rebuild, no broad diagnostic matrix, no database access, no merge/deployment. CRM 22.0 remains daily-use. **Publication is not execution; STOP for Rob/Priya review after the result.**
