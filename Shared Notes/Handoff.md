@@ -1,3 +1,17 @@
+# December 11, 2026 — CRM 22.1 R5 SITECARDGRID DESIGNER LOADER DIAGNOSTIC COMPLETE; TRIGGER NOT REPRODUCED; STOP
+
+**Assignment complete:** `CRM221-R5-SITECARDGRID-DESIGNER-CAUSE-20261211` on `DarkPiglet/Weekly-Logger-Search-Application` branch `crm-22.1-r5-manual-layout-fixes`. The authorized clean-scratch D1-D4 matrix and one permitted fresh-process follow-up are complete. None reproduced the previously preserved `BasicDesignerLoader.DependentLoadComplete - _loadDependencyCount is 0` / ProjectWatcher `InvalidOperationException`; that earlier Stage B failure remains valid first-failure evidence, but its smallest deterministic trigger is **not established**.
+
+**Discrimination result:** real `SiteCardGrid` alone is not sufficient (D2 completed two save/close cycles before any explicit build); build while any Designer is open is not sufficient (plain-grid D3 passed); and real `SiteCardGrid` plus an open-Designer Debug build was not reliably sufficient (D4 and a clean fresh-VS-process follow-up both passed close). D1-D4 explicit build summaries were `1 succeeded, 0 failed, 0 up-to-date, 0 skipped`; every final Designer/resx hash was byte-identical to its initial condition and all construction/name/parent/declaration counts remained 1/1/1/1.
+
+**Retained warning and boundaries:** D2 and the fresh-process follow-up emitted a narrower Windows Forms Designer `Properties/GetValue` / `DesignToolsServerException` object-reference diagnostic. It did not block close or alter files and is not the prior loader failure. No CRM Form1/application source/data, protected worktree, database, integration, package, merge or deployment was opened or changed. The five disposable projects remain under `C:\Users\Dev\AppData\Local\Temp\CRM221-R5-SiteCardGrid-Diagnostic-20261211-0425` in restored canonical directories.
+
+[Detailed sanitized investigation result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-11-crm221-r5-sitecardgrid-designer-loader-investigation-result.md)
+
+**Recommendation / STOP:** use save -> close Designer -> build as the temporary low-risk workflow; do not implement a CRM source workaround or Option B from this evidence. Any future diagnostic needs separate authorization and should capture full Visual Studio ActivityLog/WinForms Designer tracing from the next naturally occurring first failure, not begin another broad matrix. CRM 22.0 remains daily-use. **STOP for Rob/Priya review.**
+
+---
+
 # December 11, 2026 — CONTROLLING NEXT CRM 22.1 R5 CODEX ASSIGNMENT: SITECARDGRID DESIGNER LOADER DIAGNOSTIC (PREPARED)
 
 **Next assignment:** [`CRM221-R5-SITECARDGRID-DESIGNER-CAUSE-20261211`](https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-11-CRM221-R5-SiteCardGrid-Designer-loader-investigation-handoff.md). Rob should start a **new Codex conversation in the existing `CRM-22.1-R5-Layout-Fixes` project**, using his **unchanged normal three-paragraph instruction**. Repository: `DarkPiglet/Weekly-Logger-Search-Application`; branch: `crm-22.1-r5-manual-layout-fixes`. Read the **complete linked handoff** as the only current executable assignment. This new authorization supersedes the prior Stage B STOP **only for bounded isolated scratch diagnostics**, not for application changes. Publication is preparation; Codex has not been launched by this update.
