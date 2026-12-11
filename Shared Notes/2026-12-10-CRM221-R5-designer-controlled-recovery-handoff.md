@@ -85,6 +85,14 @@ Run only checks possible safely in the verified isolated environment, preserving
 
 A successful build, static assertions or simulated render is **not** proof of Designer editability or save/reopen survival. No real-workplace DPI acceptance or full end-to-end persistence/Monthly Drafts result may be inferred from focused checks. A GUI limitation is not permission for unsafe file edits.
 
+## 6A. Clarification and unattended execution rules
+
+- **Minor ambiguity:** If the existing handoff and source evidence clearly support one low-risk interpretation, use the simplest supported option within this authorized scope. Record the assumption and evidence in the result; do not infer new features or broaden testing.
+- **Material ambiguity:** If resolving it would change source identity, control behavior, required tests, scope, risk or publication, formulate one concise question for Rob **before the affected action**. While Rob is unavailable overnight, record the question and defer that specific step; never infer approval from silence.
+- **Safety, repository, permissions, protected data, or control-loss concern:** Honor the strict STOP/preflight gates above. Do not guess a baseline, override a safeguard, overwrite anything, or use the question as authority to proceed.
+- **Keep independent work moving:** Continue only other clearly authorized, safely contained steps that do not depend on the answer or share the unresolved risk. Mark blocked/dependent work **BLOCKED** or **NOT RUN**, and include the exact question, evidence, and smallest safe next step in the final report. No repetitive prompts, unbounded retries, or silent scope expansion.
+- **Unattended completion:** A clarification request is not a demand for an immediate response. Finish and document all independent safe work, then STOP at the assignment's final reporting boundary for Rob's review. The source-push, deployment, live integration, protected-data and Designer-verification restrictions remain in force.
+
 ## 7. Deliverables and statuses
 
 - Leave the original clean and dirty worktrees untouched; retain the isolated recovery worktree with source **uncommitted and unpushed** for Rob's Visual Studio review. Do not prepare a ZIP or deploy.
@@ -105,6 +113,7 @@ If source provenance or permission is missing, preserve evidence and STOP before
 
 **Pass 1 — scope/logic:** baseline pinned; original source preservation; one isolated worktree explicitly allowed; fixed-vs-dynamic control ownership clear; no full damaged Designer transplant; only proven December 9 corrections; no new feature or production path.  
 **Pass 2 — safety/reliability/efficiency:** snapshot before any implementation; tests on actual recovered source, not historical PASS; no unverified DB/settings; actual Designer save/reopen independently gated; stale shared-doc checkout protected; documentation-only publication constrained; explicit STOP after evidence and truthful outcome.  
+**Pass 3 — clarity/unattended behavior:** minor ambiguities use documented low-risk interpretations; material questions block only dependent steps; safety/identity risks retain mandatory STOP; no answer means no consent; independent safe checks continue and results distinguish verified, blocked and unrun.  
 **Review of review:** New branch/worktree exception is intentional because December 9 no-new-worktree instruction belonged to the completed task; no source commits/pushes; no broad branch cleanups; no release claim; avoid waiting for overnight user decisions—stop only the blocked action and report what completed. Historical handoffs remain unchanged.
 
 **No work is launched merely by publishing this handoff. Rob must give Codex a separate explicit launch instruction in the CRM project.**
