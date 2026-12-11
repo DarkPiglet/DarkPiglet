@@ -1,3 +1,9 @@
+# December 11, 2026 — CRM 22.1 R5 STANDALONE SITE FIELDS / FORM1 DESIGNER FEASIBILITY (PREPARED; AWAIT LAUNCH)
+
+**CRM-only next investigative assignment (not an implementation):** [CRM221-R5-FORM1-STANDALONE-FEASIBILITY-20261211](https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-11-CRM221-R5-Form1-standalone-controls-feasibility-handoff.md). Rob clarified that the six date fields and two dropdowns **outside the grids** should be standalone Form1 Designer-managed controls, with individually editable layouts. The SiteCardGrid's site cards and ContactCardsEditor's repeating Contact cards must remain programmatically generated; Designer-owned host instances remain distinct from their dynamic contents. The task is a **read-only feasibility and dependency investigation**, comparing a minimal Designer fix, targeted standalone-field migration, and full Form1 rebuild, with a proposed future proof of concept. No source changes, Designer saves, PoC execution, new worktrees, data access, release or deployment are authorized. Separately bounded sanitized documentation-only publication is permitted if safely isolated and independently verified. **Prepared only; Rob must launch a new Codex conversation to execute it.** The December 11 Designer recovery's STOP remains operative; previous section retained as evidence.
+
+---
+
 # December 11, 2026 — CRM 22.1 R5 CONTROLLED DESIGNER RECOVERY EXECUTED; MAIN-FORM SAVE GATE PENDING
 
 **Handoff ID:** `CRM 22.1 R5 designer recovery 2026 12`. Exactly one isolated detached CRM worktree was created from clean `4047011e712071ef3c7a38a302df42c568767bf6`; all prior worktrees were preserved. The documented December 9 Designer changes were reconstructed selectively without copying the damaged `Form1.Designer.vb`. Application/test source remains local and uncommitted; no application push, merge, cleanup, deployment, schema change, production-data access, or live integration occurred.
