@@ -6,7 +6,7 @@
 
 **Retained warning and boundaries:** D2 and the fresh-process follow-up emitted a narrower Windows Forms Designer `Properties/GetValue` / `DesignToolsServerException` object-reference diagnostic. It did not block close or alter files and is not the prior loader failure. No CRM Form1/application source/data, protected worktree, database, integration, package, merge or deployment was opened or changed. The five disposable projects remain under `C:\Users\Dev\AppData\Local\Temp\CRM221-R5-SiteCardGrid-Diagnostic-20261211-0425` in restored canonical directories.
 
-[Detailed sanitized investigation result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-11-crm221-r5-sitecardgrid-designer-loader-investigation-result.md)
+[Detailed sanitized investigation result](2026-12-11-CRM221-R5-SiteCardGrid-Designer-loader-investigation-result.md)
 
 **Recommendation / STOP:** use save -> close Designer -> build as the temporary low-risk workflow; do not implement a CRM source workaround or Option B from this evidence. Any future diagnostic needs separate authorization and should capture full Visual Studio ActivityLog/WinForms Designer tracing from the next naturally occurring first failure, not begin another broad matrix. CRM 22.0 remains daily-use. **STOP for Rob/Priya review.**
 
