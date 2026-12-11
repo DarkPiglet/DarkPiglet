@@ -1,3 +1,15 @@
+# December 11, 2026 — CRM 22.1 R5 FORM1 DIRECT-FIELDS DESIGNER DIAGNOSTIC FAILS IN PHASE A; STOP
+
+**Assignment complete at its mandatory stop:** `CRM221-R5-FORM1-DIRECT-FIELDS-DESIGNER-20261211` on `DarkPiglet/Weekly-Logger-Search-Application` branch `crm-22.1-r5-manual-layout-fixes`. Read-only comparison made the missing explicit `Form1.vb` `SubType=Form` a specific plausible cause of the prior generic-item entry blocker. One fresh non-Git copy received only that metadata. Visual Studio 2026 then nested the Designer/resource children and opened the graphical Form1 Designer, proving the subtype fixes entry classification.
+
+**Phase A gate FAIL / Phase B NOT RUN:** completed Designer load immediately produced `Form1.vb [Design]*`; Undo exposed `Change txtCompanyQuickSearch.Size`; and the rendered/accessibility surface omitted `dgvSites`, `siteInformationEditor`, and `contactCardsEditor` despite their unchanged construction/name/parent/declaration source. The loaded form was not saved. Source/Designer/resx hashes remained unchanged; only the disposable project metadata contains the subtype. No build, repair, retry, runtime, direct diagnostic fields, eight-field migration, panel fallback, protected source/data change, integration, package, merge or deployment followed. Project documentation commit: `200d4b395aacd1ddabac1266713d45955af7a89e`.
+
+[Detailed sanitized direct-fields diagnostic result](2026-12-11-CRM221-R5-Form1-direct-fields-Designer-diagnostic-result.md)
+
+The two older retained-prompt Visual Studio windows were untouched. The new disposable instance remains open at its unsaved dirty Designer surface because it could not be closed without risking unresolved in-memory state. Missing subtype is established only as the entry-classification cause; exact project-defined-control omission and dirty-on-open cause remains unresolved. Direct-on-Form1 fields are not safe to test on this baseline. **STOP for Rob/Priya review; no Phase 3/eight-field implementation or reserved panel pivot is authorized.**
+
+---
+
 # December 11, 2026 — NEXT CRM 22.1 R5 CODEX ASSIGNMENT: FORM1 DIRECT-FIELDS DESIGNER DIAGNOSTIC (PREPARED; AWAIT ROB LAUNCH)
 
 **Controlling next assignment:** [CRM221-R5-FORM1-DIRECT-FIELDS-DESIGNER-20261211](2026-12-11-CRM221-R5-Form1-Designer-recognition-and-individual-fields-diagnostic-handoff.md). This is **published preparation, not execution**. Rob may start his unchanged normal three-paragraph Codex instruction in the existing `CRM-22.1-R5-Layout-Fixes` project. Codex shall read the complete linked handoff as the sole new executable scope. The assignment supersedes earlier STOP dispositions **only** for Phase A (existing evidence, Designer entry/type-resolution/startup boundary, and one conditional isolated subtype-metadata trial) and Phase B (one conditional disposable real-Form1 Designer save/close/reopen of one date picker, one dropdown, and two labels after an intact Designer baseline is established).
