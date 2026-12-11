@@ -1,3 +1,11 @@
+# December 11, 2026 — NEXT CRM 22.1 R5 CODEX ASSIGNMENT: FORM1 DESIGNER SERIALIZATION A–C DIAGNOSTIC (PREPARED; AWAIT ROB LAUNCH)
+
+**Controlling next assignment:** [CRM221-R5-FORM1-SERIALIZATION-ABC-20261211](2026-12-11-CRM221-R5-Designer-serialization-diagnostic-handoff.md). Rob approved documentation publication; this is **not** Codex execution. After publication verification, Rob may use his unchanged normal three-paragraph instruction in the existing `CRM-22.1-R5-Layout-Fixes` project. Codex must read the complete linked assignment as the sole new executable scope. This narrow diagnostic permission supersedes older STOP entries **only for the authorized Tests A–C**: A = read-only original/damaged Form1 comparison including Company card survival and dirty-on-load evidence; B = independent isolated one-custom-host-at-a-time testing only if needed; C = programmatic-card-generation comparison only when B establishes a meaningful safe baseline. Preserve the two-phase final-close prompt as an unresolved finding; never claim a Designer PASS from unchanged on-disk hashes alone.
+
+**Limits:** No Form1 rebuild, no fully programmatic-layout fallback, no broad or repeated diagnostics, protected code/database edits, live integrations, source commit/push, merge or release. If inconclusive, report findings and STOP without proposing further experiments inside this assignment. Close only Visual Studio instances Codex opened if safe, and report unexpected prompts or any instance left open. Publish sanitized results/documentation only, then STOP for Rob/Priya review. CRM 22.0 remains daily-use.
+
+---
+
 # December 11, 2026 — CRM 22.1 R5 TWO-PHASE CONTROLLED FORM1 RECONSTRUCTION FAILS; STOP
 
 **Assignment complete:** `CRM221-R5-FORM1-RECONSTRUCTION-TWO-PHASE-20261211` on `DarkPiglet/Weekly-Logger-Search-Application` branch `crm-22.1-r5-manual-layout-fixes`. In separate clean non-Git copies, Phase 1's host-free surface and Phase 2's programmatic-custom-host fallback each loaded/rendered in the actual Visual Studio 2026 Designer, preserved their relevant files byte-for-byte on the one authorized save, closed once, and reopened successfully. In both phases, closing the reopened Designer displayed the unexpected `Save changes to the following items? Form1.vb*` prompt. Both prompts were left untouched.
