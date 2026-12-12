@@ -1,3 +1,15 @@
+# December 11, 2026 — FORM1 FIRST-LOAD TRACE ESTABLISHES TYPE-RESOLUTION FAILURE; STOP
+
+**Assignment complete:** `CRM221-R5-FORM1-FIRST-LOAD-TRACE-20261211`. One isolated non-Git copy of protected recovered candidate `4047011e712071ef3c7a38a302df42c568767bf6` received only the authorized `Form1.vb` `SubType=Form` metadata. With Windows Forms Designer logging changed from `Warnings` to `Verbose`, existing Form1 opened in the graphical Designer exactly once. The first control-specific failure was `TypeResolution: type = CRM.SiteInformationEditor not found` at `17:48:40.375676`; the same interval reported `not found` for `DataGridViewNullableCalendarColumn`, `ContactCardsEditor`, `RecordedActivityChart`, `SiteCardGrid`, and `CompleteBorderComboBox`.
+
+Ordinary WinForms controls rendered and appeared in Document Outline; the project-defined types and hosts did not. This establishes the requested failure stage as type resolution, before construction completion, component registration, naming/parenting, or representation could be evidenced. It does not establish why the design host could not resolve the same-project types. No exception/warning/failure marker, stack trace, or Designer error banner appeared.
+
+[Sanitized first-load trace result](2026-12-11-CRM221-R5-Form1-Designer-first-load-trace-result.md). Project documentation commit: `DarkPiglet/Weekly-Logger-Search-Application` `19f2251f0535b2f15f872b7151e5532c34102355`.
+
+The load became `Form1.vb [Design]*`; the read-only first Undo entry was `Dummy Item` and was not invoked. No save, source/resource edit, explicit build/clean, retry, debugger, runtime, database, integration, CRN, repair, merge, package, release, or deployment occurred. Final hashes prove protected files unchanged and disposable Form1 source/Designer/resource unchanged; only permitted project metadata differs. Logging was restored to `Warnings`. The isolated dirty Designer remains open without a prompt, and the five preserved Visual Studio windows remain untouched. **STOP for Rob/Priya review; no further phase is authorized.**
+
+---
+
 # December 11, 2026 — NEXT CRM 22.1 R5 CODEX ASSIGNMENT: ONE INSTRUMENTED FORM1 DESIGNER FIRST LOAD (PUBLISHED; AWAIT ROB LAUNCH)
 
 **Controlling new assignment:** [CRM221-R5-FORM1-FIRST-LOAD-TRACE-20261211](2026-12-11-CRM221-R5-Form1-Designer-first-load-trace-handoff.md). Rob authorized **one instrumented load of the unchanged existing Form1** in a verified independent non-Git copy, to capture the earliest missing-controls failure during Visual Studio 2026 design-time loading. Use the documented **Verbose** WinForms Designer logging before opening the form; correlate captured time-stamped diagnostics with type resolution, constructor completion, designer registration, parenting, and representation. The prior evidence-only assignment concluded **CAUSE NARROWED, NOT ESTABLISHED**; this is a targeted evidence collection, not an assumption that logging will prove the root cause.
