@@ -4,7 +4,7 @@
 
 Ordinary WinForms controls rendered and appeared in Document Outline; the project-defined types and hosts did not. This establishes the requested failure stage as type resolution, before construction completion, component registration, naming/parenting, or representation could be evidenced. It does not establish why the design host could not resolve the same-project types. No exception/warning/failure marker, stack trace, or Designer error banner appeared.
 
-[Sanitized first-load trace result](2026-12-11-CRM221-R5-Form1-Designer-first-load-trace-result.md). Project documentation commit: `DarkPiglet/Weekly-Logger-Search-Application` `19f2251f0535b2f15f872b7151e5532c34102355`.
+[Sanitized first-load trace result](2026-12-11-CRM221-R5-Form1-Designer-first-load-trace-result.md). Project documentation commit: `DarkPiglet/Weekly-Logger-Search-Application` `19f22512b19373f3f26d6d0b608d278adae4c0c8`.
 
 The load became `Form1.vb [Design]*`; the read-only first Undo entry was `Dummy Item` and was not invoked. No save, source/resource edit, explicit build/clean, retry, debugger, runtime, database, integration, CRN, repair, merge, package, release, or deployment occurred. Final hashes prove protected files unchanged and disposable Form1 source/Designer/resource unchanged; only permitted project metadata differs. Logging was restored to `Warnings`. The isolated dirty Designer remains open without a prompt, and the five preserved Visual Studio windows remain untouched. **STOP for Rob/Priya review; no further phase is authorized.**
 
