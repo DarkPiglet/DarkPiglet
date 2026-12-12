@@ -1,3 +1,13 @@
+# December 12, 2026 — CRM 22.1 R5 REAL-COPY ACCEPTANCE BLOCKED AT FORM1 STARTUP; STOP
+
+**Assignment complete:** `CRM221-R5-REALCOPY-RUNTIME-ACCEPTANCE-20261212`. Source provenance, private snapshots, schema-25 working-copy migration, exact database routing, no-seed state and Graph/email/carrier isolation all passed before launch. The clean Debug build passed with 0 errors (two offline vulnerability-feed warnings), and the exact fixture-independent Site Information/contact slice passed 18/18. [Sanitized shared result](2026-12-12-CRM221-R5-realcopy-runtime-acceptance-result.md). [Full project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-realcopy-runtime-acceptance-result.md). Project documentation commit: `f7e57fcbcc285696983eb29ff61603608fe6e249`.
+
+The CRM process stopped before database load or customer display: `Form1` construction threw `InvalidOperationException` because the initial `SplitterDistance` was outside the valid panel bounds. The real-data Edit/Cancel/Save/Reload, contact/layout/window-resize and activity-mapping matrix is therefore **BLOCKED / NOT RUN**. The 19 fictional-fixture cases remain **BLOCKED**; DPI remains **NOT RUN / DEFERRED**.
+
+Postflight confirmed the protected `Z:` source and private snapshots retained `F787B3...EC20`, `Z:` stayed sidecar-free, the working copy remained schema 25 with integrity `ok`, and no order/report/backup output was produced. No source, protected database, CRM 22.0, integration or shared setting changed; no customer record, raw log or screenshot was published. **STOP for Rob/Priya review. Any startup diagnosis or repair requires a new authorization.**
+
+---
+
 # December 12, 2026 — ROB APPROVES REAL-DATA-COPY CRM 22.1 R5 ACCEPTANCE; NEW LAUNCH REQUIRED
 
 **Decision:** Rob reviewed the completed isolated Site Information Designer transfer and approved a fresh, independently verified, isolated **working copy of the existing real CRM database copy** for bounded integration regression. Real customer data stays **protected** despite being copied. A new testing assignment [CRM221-R5-REALCOPY-RUNTIME-ACCEPTANCE-20261212](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-realcopy-runtime-acceptance-handoff.md) in the existing `CRM-22.1-R5-Layout-Fixes` Codex project requires verified source/copy identity, schema, private snapshot, exact connection routing and exclusion of live Graph/email/carrier actions. Only the isolated test working copy may receive temporary, reversible test writes. Customer data, raw records, logs and screenshots must not be uploaded or published.
