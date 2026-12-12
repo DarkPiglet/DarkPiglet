@@ -1,3 +1,11 @@
+# December 12, 2026 — ROB APPROVES SITE INFORMATION FORM1 DESIGNER PROTOTYPE; NEW LAUNCH REQUIRED
+
+**Decision:** Prepare a new, **isolated proof-of-concept** assignment `CRM221-R5-SITEINFO-DESIGNER-POC-20261212`, following the completed December 12 Designer repair. Prove that the **eight Site Information controls (six dates, two dropdowns) and their eight labels** can be selected and edited individually in the graphical **Form1 Designer**, rather than created in the `SiteInformationEditor` constructor. A selectable composite alone is not sufficient. Verify Designer save/reopen/no-dirty behavior, focused offline value/edit/dirty/save semantics and 100%/125%/150% scaling; leave Rob's visual acceptance for after Codex's evidence report.
+
+[Authoritative Codex prototype handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-siteinfo-designer-editability-poc-handoff.md). Retain the original repaired isolated copy unchanged; do experimental work only in a **second verified non-Git disposable copy**. Do not modify tracked CRM source, protected/recovery files, operational databases, external integrations, CRM 22.0 or shared Windows/VS configuration. No new system tracing, deployment, source promotion, merge or release. **Documentation publication is not execution.** The preceding Designer investigation is closed, so this is a **new launch**, requiring Rob's normal Codex instruction; final result must STOP for Rob/Priya review. CRM 22.0 stays daily-use and CRM 22.1 stays unapproved.
+
+---
+
 # December 12, 2026 — ISOLATED FORM1 DESIGNER REPAIR VALIDATED; NOT PROMOTED; STOP
 
 **Assignment complete:** `CRM221-R5-DESIGNER-ISOLATED-BROAD-20261212`. In a verified non-Git copy, a source-matched Debug build restored all six formerly unresolved same-project controls in Form1. One authorized Designer save retained their construction, names, parents and properties and normalized stale layout serialization. A separate dirty-on-open `Change txtCompanyQuickSearch.Size` transaction was eliminated by the copy-only line `txtCompanyQuickSearch.AutoSize = False` before `Dock = Fill`.
