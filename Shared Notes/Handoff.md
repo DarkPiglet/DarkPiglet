@@ -1,3 +1,13 @@
+# December 12, 2026 — ISOLATED FORM1 DESIGNER REPAIR VALIDATED; NOT PROMOTED; STOP
+
+**Assignment complete:** `CRM221-R5-DESIGNER-ISOLATED-BROAD-20261212`. In a verified non-Git copy, a source-matched Debug build restored all six formerly unresolved same-project controls in Form1. One authorized Designer save retained their construction, names, parents and properties and normalized stale layout serialization. A separate dirty-on-open `Change txtCompanyQuickSearch.Size` transaction was eliminated by the copy-only line `txtCompanyQuickSearch.AutoSize = False` before `Dock = Fill`.
+
+[Sanitized shared result](2026-12-12-CRM221-R5-Designer-isolated-investigation-broad-result.md). [Full project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-designer-isolated-investigation-broad-result.md). Project documentation commit: `6334c364de7a05ee12e5dafd43023177e9a320a8`. Verification: Debug build 0 warnings/0 errors; clean Form1 load with no error, dirty marker or Undo; two byte-identical saves; prompt-free close; 17 focused offline custom-control tests passed. The single WPR start was denied with `0x80070005` before any session existed, so the exact internal loader probe remains unobserved; no retry or elevation occurred.
+
+**Classification: REPAIRED IN ISOLATED COPY / VALIDATED.** Protected source, recovery material, operational databases, CRM 22.0, integrations and shared VS/Windows configuration remained unchanged. The candidate is not committed or promoted. The canonical review loop completed with zero necessary corrections on its final pass. CRM 22.0 remains daily-use; CRM 22.1 remains unapproved. **STOP for Rob/Priya review; no next phase is authorized.**
+
+---
+
 # December 12, 2026 — ROB APPROVES BROAD DISPOSABLE-COPY DESIGNER INVESTIGATION; NEW LAUNCH REQUIRED
 
 **Decision and current assignment:** Rob chose maximum practical latitude for diagnosing and repairing CRM 22.1's Visual Studio Designer, but **only inside a verified disposable non-Git copy** with fictional test data. Prepare the new objective-based assignment `CRM221-R5-DESIGNER-ISOLATED-BROAD-20261212`: permit expected automatic NuGet/design-time files, normal restore/build/clean, copy-only source/Designer editing and safe save/reopen trials, isolated offline tests/debugging, and evidence-driven repeats without additional routine approvals. Earlier `CRM221-R5-ETW-THREE-LEVEL-20261212` ended **BLOCKED AT PREFLIGHT**; it does not silently resume.
