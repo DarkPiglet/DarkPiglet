@@ -1,3 +1,15 @@
+# December 11, 2026 — CRM 22.1 R5 CONTACTCARDSEDITOR DESIGNER A/B BOTH FAIL SIMILARLY; STOP
+
+**Assignment complete at its mandatory one-comparison stop:** `CRM221-R5-CONTACT-CARDS-AB-20261211` on `DarkPiglet/Weekly-Logger-Search-Application` branch `crm-22.1-r5-manual-layout-fixes`. Two fresh non-Git copies used application source byte-identical to baseline `4047011e712071ef3c7a38a302df42c568767bf6` and identical minimum `Form1.vb` `SubType=Form` metadata. A retained the full `contactCardsEditor` construction/parent/property/declaration path (1/1/1/1). B removed only the host construction, direct `grpSite` parent add and dependent Designer property block while retaining the type, other controls and declaration (0/0/0/1).
+
+**Both sides failed similarly:** each actual Visual Studio 2026 Designer loaded to `Form1.vb [Design]*`, exposed first Undo `Change txtCompanyQuickSearch.Size`, showed the same partial visible/accessibility hierarchy, and omitted `dgvSites`, `siteInformationEditor`, and `contactCardsEditor`. No load-error/type-warning banner surfaced. A's source still constructed/parented the host even though it did not render. Final hashes prove neither dirty Designer was saved; neither side qualified for save/close/reopen. Project documentation commit: `cf6345ef30f4738e7a4399be807d4ac8c1bb0a89`.
+
+[Detailed sanitized ContactCardsEditor A/B result](2026-12-11-CRM221-R5-ContactCardsEditor-Designer-AB-comparison-result.md)
+
+**Decision / STOP:** the ContactCards host is not necessary for the shared failure reproduced here; contributory effects in other states remain unruled-out and exact cause remains unresolved. The three pre-existing dirty/prompt Designer windows were untouched; the two new dirty A/B windows remain open without save/discard. No protected source/data, database, integration, application/test source commit, migration, redesign, fallback, package, merge or deployment changed. CRM 22.0 remains daily-use and 22.1 remains unapproved. **STOP for Rob/Priya review; no further phase is authorized.**
+
+---
+
 # December 11, 2026 — NEXT CRM 22.1 R5 CODEX ASSIGNMENT: CONTACTCARDS DESIGNER A/B COMPARISON (PUBLISHED; AWAIT ROB LAUNCH)
 
 **Controlling next assignment:** [CRM221-R5-CONTACT-CARDS-AB-20261211](2026-12-11-CRM221-R5-ContactCardsEditor-Designer-AB-comparison-handoff.md). Rob approved **one final, narrow A/B comparison** to test whether the real `ContactCardsEditor` host materially contributes to Form1's Designer control-loading/dirty-state problem. This is **preparation only; Codex has not run the test**. Rob may use his unchanged normal three-paragraph instruction in the existing `CRM-22.1-R5-Layout-Fixes` project; Codex must read the full linked handoff as the sole new executable scope. Earlier STOP restrictions are superseded **only** for this specific pair of disposable tests.
