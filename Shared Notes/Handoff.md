@@ -1,3 +1,15 @@
+# December 12, 2026 — THREE-LEVEL DESIGNER ETW INVESTIGATION BLOCKED AT PREFLIGHT; STOP
+
+**Assignment complete:** `CRM221-R5-ETW-THREE-LEVEL-20261212`. The WPR/provider, 16-MB bound, stop/parser, free-space, absent-host, informed-approval and fresh-copy gates passed. The isolated copy contained 459/459 matching applicable files and all 59 primary VB sources.
+
+**Verdict: BLOCKED AT PREFLIGHT.** Before WPR or Form1 Designer started, loading the fresh solution created NuGet restore state (`project.assets.json`, cache, `.nuget.g.*` and dependency-spec files) plus disposable `.vs`/`obj`/empty-`bin` state. The controlling assignment prohibited build/restore and required STOP on unexpected writes. No trace was started, no `DesignToolsServer` appeared and no Designer was opened.
+
+[Sanitized shared result](2026-12-12-CRM221-R5-Designer-three-level-ETW-result.md). [Full project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-designer-three-level-etw-result.md). Final project documentation commit: `d108fa4b1571dcd0cbc85c721a5d1f8e44573b83` (result commit `2029c27ad79f103b5a05d3718703f4fa181a617b`).
+
+Protected Form1/project hashes remained unchanged; no source, project, Designer, resource, database, integration, setting, output assembly or repository file changed. Branch C was the only Level 2 path. The preferred separately approvable next step is one automatic design-time restore and expected disposable project-system writes before the same one-session trace, retaining every other prohibition. CRM 22.0 remains daily-use; CRM 22.1 remains unapproved. **STOP for Rob/Priya review; no retry or follow-up phase is authorized.**
+
+---
+
 # December 12, 2026 — MID-ASSIGNMENT APPROVAL CONTINUITY: GOVERNANCE AND REVIEW LOOP REFINED
 
 **Decision:** Rob approved a future-facing process correction after the CRM 22.1 ETW authorization required a redundant launch. A specific approval given **within the same still-active Codex assignment** may allow its paused action to continue after required authorization records are verified and all original safeguards remain satisfied. Approval is not an independent execution command. Explicit relaunch requirements, terminal STOPs, completed Codex runs, changed scope/risk and failed preflight gates still prevent continuation. See [approved policy rule 4B](../Development%20Governance/Approved-Rules.md) and the [current review loop](#december-3-2026--review-loop-self-audit-current-standard-procedure).
