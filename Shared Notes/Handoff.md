@@ -1,3 +1,13 @@
+# December 12, 2026 — CRM 22.1 R5 BUILD/TEST PASS; ZIP CONTENT GATE FAILED; PUBLICATION BLOCKED; STOP
+
+**Assignment complete with governed stop:** `CRM221-R5-HOMEVM-TESTZIP-20261212`. The verified latest one-shot candidate copied to a new non-Git stage with zero source mismatches and no seed. The self-contained Release `win-x64` build passed with 0 warnings/0 errors; the exact fixture-independent slice passed 19/19. [Sanitized shared result](2026-12-12-CRM221-R5-home-vm-test-zip-result.md). [Full project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-home-vm-test-zip-result.md). Project documentation commit: `e1119283b27cded21f6adedbfee3425e905d25a9`.
+
+One uniquely named DB-free archive was created at the verified package destination. Structure passed: 319 files, no databases/PDBs/settings/logs/temp/traversal entries, all required entries, and fresh extraction matched 319/319 hashes. Final content scanning found the staging machine's absolute user path embedded in both application DLL PE debug records, violating the explicit protected-path prohibition. The failed archive (56,581,306 bytes; SHA-256 `30336D...0217`) was moved off the shared destination into private recoverable evidence. **No valid assignment ZIP remains published; no second ZIP or remediation build was attempted.**
+
+The staged guarded launcher passed syntax and missing-DB fail-closed checks, but launch remains blocked pending a compliant rebuild and separately verified disposable schema-25 DB/profile. VM-01 through VM-06 are NOT RUN; missing-fictional-fixture tests remain BLOCKED; Designer/manual/DPI acceptance remains deferred. Protected source/candidates, CRM 22.0, databases including `Z:\CRM.sqlite`, settings and integrations stayed unchanged. No source promotion/deployment occurred. **STOP for Rob/Priya review; remediation requires separate authorization.**
+
+---
+
 # December 12, 2026 — CRM 22.1 R5 HOME-VM TEST ZIP HANDOFF APPROVED FOR PREPARATION; AWAIT CODEX LAUNCH
 
 **NEXT assignment:** [CRM221-R5-HOMEVM-TESTZIP-20261212](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-home-vm-test-zip-handoff.md), in Rob's existing `CRM-22.1-R5-Layout-Fixes` project. Rob wants a **Windows home-VM test ZIP today** and intends to complete the outstanding hands-on inspection there rather than waiting for work. **Status: AUTHORIZED HANDOFF PUBLISHED / SEPARATE NORMAL CODEX LAUNCH STILL REQUIRED / ZIP NOT YET BUILT.**
