@@ -1,3 +1,15 @@
+# December 11, 2026 — NEXT CRM 22.1 CODEX ASSIGNMENT: ASSEMBLY-RESOLUTION EVIDENCE GAP (PREPARED; NOT EXECUTED)
+
+**Controlling assignment:** [CRM221-R5-DESIGNER-ASSEMBLY-RESOLUTION-GAP-20261211](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-11-crm221-r5-designer-assembly-resolution-evidence-gap-handoff.md). This is a narrowly bounded **evidence-only** examination of already-retained Designer trace/logs and verifiably matching already-built assembly/type metadata to explain the six project-defined Form1 types recorded as `not found`. The previous first-load trace, isolated tests, and December 9 Visual Studio update/workload investigation are complete; **do not repeat** them. If logs/assembly identity cannot establish the underlying resolution mechanism, propose **one smallest new diagnostic for separate approval** and STOP; do not execute it.
+
+**Status and authority:** Publication is preparation, **not Codex execution**. Rob may send his unchanged normal three-paragraph instruction in his existing `CRM-22.1-R5-Layout-Fixes` Codex project. Previous STOP is superseded **only** for this read-only evidence inspection, optional file-only isolated metadata copy, and sanitized documentation reporting. No Designer/window/prompt action, builds, restores, new tests, application/source/Designer edits, installs/rollback, DB/USB/Z: access, integration, cleanup, merge, package, release or deployment. Protect recovered source `4047011e712071ef3c7a38a302df42c568767bf6`; CRM 22.0 remains daily-use; CRM 22.1 unapproved. After reporting, STOP for Rob/Priya review.
+
+**Governance:** Review the entire document repeatedly and correct each justified issue until a complete review finds no more; no predetermined pass count, and no authority to repeat diagnostic executions.
+
+**Project handoff preparation commit:** `260875c27a3e3c35e6ea5fc5cf54374afc943d74`.
+
+---
+
 # December 11, 2026 — VISUAL STUDIO UPDATE LINK IS PLAUSIBLE ONLY; STOP
 
 **Assignment complete:** `CRM221-R5-VS2026-UPDATE-RESOLUTION-20261211`. Existing setup logs verify that Visual Studio Community updated from 18.10.1 (`18.10.12210.168`) to 18.12.2 (`18.12.12430.235`) on December 9. The update completed with `Microsoft.VisualStudio.Workload.ManagedDesktop` absent and unselected; a separate modify operation selected and installed it, completing at 17:14:48 PST before the published 19:27 Form1 dirty-on-load observation.
