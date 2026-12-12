@@ -1,3 +1,13 @@
+# December 12, 2026 — PREPARED CRM 22.1 THREE-LEVEL DESIGNER INVESTIGATION; PROVIDER-WIDE ETW APPROVAL PENDING
+
+**Prepared plan:** [CRM-22.1-R5 three-level ETW Designer investigation](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-designer-three-level-etw-decision-handoff.md); assignment `CRM221-R5-ETW-THREE-LEVEL-20261212`.
+
+Rob authorized preparation, review and publication of this conditional three-level handoff **only**. He has **not approved** the one short provider-wide Windows ETW `.NET` Loader+Binder session; that capture may incidentally collect events and assembly-path metadata from unrelated processes. The exception requires **separate explicit informed Rob approval**, documented before his normal Codex launch instruction can activate this assignment. **The previous preflight STOP remains controlling**, and publishing this plan grants no execution authority.
+
+Once explicitly approved, the plan is limited to (1) one bounded early-capture trace in a fresh protected isolated Form1 copy, (2) exactly one evidence-selected *read-only* analysis branch, and (3) a report with up to three evidence-ranked STOP recommendations under the December 12 revised canonical loop. No repairs, follow-up tests, Designer saves, installations, rollback or code/database changes. The Visual Studio 18.10.1 VM-snapshot comparison remains a **separately approvable fallback**. CRM 22.0 remains daily-use; 22.1 unapproved. **STOP for Rob's ETW exception decision; Codex has not been launched by this publication.**
+
+---
+
 # December 12, 2026 — DESIGNER ASSEMBLY-LOADER TRACE BLOCKED AT PREFLIGHT; STOP
 
 **Assignment complete:** `CRM221-R5-DESIGNER-LOADER-TRACE-20261212`. Mandatory preflight found no already-installed tool proven able to capture the real future `DesignToolsServer`, process-scoped, with runtime Loader `0x8` and Binder `0x4` events enabled before its first CRM request. `dotnet-trace`, PerfView and Xperf were absent; WPR and `logman` would require a prohibited provider-wide session; the installed Visual Studio diagnostics collector offered only late PID attachment or unproven child/event coverage.
