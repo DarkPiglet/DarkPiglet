@@ -1,3 +1,13 @@
+# December 12, 2026 — ROB APPROVES BROAD DISPOSABLE-COPY DESIGNER INVESTIGATION; NEW LAUNCH REQUIRED
+
+**Decision and current assignment:** Rob chose maximum practical latitude for diagnosing and repairing CRM 22.1's Visual Studio Designer, but **only inside a verified disposable non-Git copy** with fictional test data. Prepare the new objective-based assignment `CRM221-R5-DESIGNER-ISOLATED-BROAD-20261212`: permit expected automatic NuGet/design-time files, normal restore/build/clean, copy-only source/Designer editing and safe save/reopen trials, isolated offline tests/debugging, and evidence-driven repeats without additional routine approvals. Earlier `CRM221-R5-ETW-THREE-LEVEL-20261212` ended **BLOCKED AT PREFLIGHT**; it does not silently resume.
+
+[New authoritative CRM assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-designer-isolated-investigation-broad-handoff.md). Its retained limits protect original/recovery/production files, operational databases, customer records, email/carrier/Graph integrations, credentials, Windows/Visual Studio shared settings/installations, deployment and promotion. Only **one previously approved** short provider-wide Loader/Binder ETW capture remains allowed (maximum 90 seconds, validated 16-MB profile, strict local raw-data confinement). No other system-wide trace or expanded sensitive access has been authorized. Significant new risks need separately informed approval. Routine work in the disposable copy need not stop merely because ordinary NuGet/VS generated files appear.
+
+**Status: SCOPE APPROVED, DOCUMENTATION PUBLISHED; AWAITING ROB'S NORMAL CODEX LAUNCH OF THE NEW ASSIGNMENT.** No new capture, Designer investigation, code repair, acceptance test, rollback or deployment has been executed by publication. The project source was not modified. Follow [Approved Governance](../Development%20Governance/Approved-Rules.md) and the [canonical review loop](#december-3-2026--review-loop-self-audit-current-standard-procedure); terminal STOPs and actual platform permissions remain binding. CRM 22.0 stays daily-use; 22.1 remains unapproved.
+
+---
+
 # December 12, 2026 — THREE-LEVEL DESIGNER ETW INVESTIGATION BLOCKED AT PREFLIGHT; STOP
 
 **Assignment complete:** `CRM221-R5-ETW-THREE-LEVEL-20261212`. The WPR/provider, 16-MB bound, stop/parser, free-space, absent-host, informed-approval and fresh-copy gates passed. The isolated copy contained 459/459 matching applicable files and all 59 primary VB sources.
