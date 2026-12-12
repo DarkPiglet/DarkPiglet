@@ -1,3 +1,13 @@
+# December 12, 2026 — NEXT CODEX ASSIGNMENT: ONE GATED DESIGNER ASSEMBLY-LOADER TRACE (PREPARED; NOT EXECUTED)
+
+**Controlling assignment:** [CRM221-R5-DESIGNER-LOADER-TRACE-20261212](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-designer-single-loader-trace-handoff.md). Rob authorized **one** process-scoped runtime loader/binder trace during **one** isolated Form1 first-load. **Preflight is mandatory:** Codex must verify installed tooling can capture the real Designer host **before** its first CRM assembly-load request, with exact input provenance and no build/restore/configuration/install/source changes. If not possible, **STOP WITHOUT OPENING DESIGNER** and document the blocker. Do not interpret late/missing events as proof of no request.
+
+**Execution boundaries:** Use only source-verified disposable copy and only one Designer load, no save/discard or prompt operation, no retries/extra tests, no repairs/rollback, no protected files/databases/integrations, and no unapproved environment changes. Report observed vs inferred vs unverified assembly identity/path/load-context evidence; sanitize publication. This supersedes the earlier STOP **only** for the gated diagnostic and documentation closeout. **Preparation does not launch Codex**; Rob uses his normal instruction to launch. CRM 22.0 remains daily-use; CRM 22.1 remains unapproved. After report **STOP for Rob/Priya review**.
+
+**Project publication:** [Project handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/HANDOFF.md); controlling diagnostic document as linked above.
+
+---
+
 # December 11, 2026 — DESIGNER ASSEMBLY-RESOLUTION MECHANISM NARROWED ONLY; STOP
 
 **Assignment complete:** `CRM221-R5-DESIGNER-ASSEMBLY-RESOLUTION-GAP-20261211`. The retained first-load copy's 59 primary VB sources match the protected recovered source byte-for-byte; its project differs only by the disposable `SubType=Form`. A pre-existing Release assembly is source-matched through portable-PDB SHA-256 records for all 59 documents and contains all six failed control types plus `CRM.Data.CRMSiteRecord` as public metadata in `CRM, Version=10.0.0.0`.
