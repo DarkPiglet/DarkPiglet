@@ -1,3 +1,13 @@
+# December 12, 2026 — SITE INFORMATION FORM1 DESIGNER EDITABILITY POC PASSES; NOT PROMOTED; STOP
+
+**Assignment complete:** `CRM221-R5-SITEINFO-DESIGNER-POC-20261212`. In a second verified non-Git copy, all six nullable dates, two dropdowns and eight labels became direct Designer-owned Form1 objects. All sixteen appeared separately in Document Outline and were individually selectable in Properties; a field and a label accepted reversible edits that persisted through save/reopen. Final load was clean with Undo disabled, two no-op saves were byte-identical, and close/reopen was prompt-free.
+
+[Sanitized shared result](2026-12-12-CRM221-R5-SiteInfo-designer-editability-POC-result.md). [Full project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-siteinfo-designer-editability-poc-result.md). Project documentation commit: `f888b8def74b97405f2555c9151a7b5f794c3ae5`. Verification: Debug build 0 warnings/0 errors; 7 focused tests passed; final delta limited to two changed and two added experiment files; retained candidate and real project worktree unchanged.
+
+**Classification: PASS — DISPOSABLE-COPY PROTOTYPE ONLY; NOT PROMOTED.** No display-scaling/DPI tests were run; they remain deferred. No operational CRM, CRN, database, integration, trace, protected source, shared setting, merge, release or deployment action occurred. The existing nonblocking Designer `Properties/GetValue` diagnostic remains observed. **STOP for Rob/Priya review and Rob's manual Visual Studio acceptance; no promotion or next phase is authorized.** CRM 22.0 remains daily-use; CRM 22.1 remains unapproved.
+
+---
+
 # December 12, 2026 — ROB APPROVES SITE INFORMATION FORM1 DESIGNER PROTOTYPE; NEW LAUNCH REQUIRED
 
 **Decision:** Prepare a new, **isolated proof-of-concept** assignment `CRM221-R5-SITEINFO-DESIGNER-POC-20261212`, following the completed December 12 Designer repair. Prove that the **eight Site Information controls (six dates, two dropdowns) and their eight labels** can be selected and edited individually in the graphical **Form1 Designer**, rather than created in the `SiteInformationEditor` constructor. A selectable composite alone is not sufficient. Verify Designer visibility, individual selection/property edits for all eight fields and eight labels, save/reopen/no-dirty behavior, and focused offline value/edit/dirty/save semantics; leave Rob's visual acceptance for after Codex's evidence report. **Rob subsequently removed 100%/125%/150% display-scaling tests from this POC**: scaling, layout polish, and Windows Display Scale changes are deferred, not acceptance gates.
