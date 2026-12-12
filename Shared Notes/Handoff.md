@@ -1,3 +1,13 @@
+# December 12, 2026 — HISTORY DIVIDER ONE-SHOT REPAIR PASSES IN ISOLATED SUCCESSOR; NOT PROMOTED; STOP
+
+**Assignment complete:** `CRM221-R5-HISTORY-SPLITTER-ONESHOT-20261212`. The protected startup-repair candidate matched every controlling hash; a new non-Git successor changed only `Form1.vb` and `Form1SplitterStartupTests.cs`. Initialization now completes once at the first usable History-split width and removes/guards the temporary resize handler, preserving safe 150/200 minimums and initial 350 while leaving later resize to normal WinForms behavior. [Sanitized shared result](2026-12-12-CRM221-R5-history-splitter-one-shot-repair-result.md). [Full project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-history-splitter-one-shot-repair-result.md). Project documentation commit: `49c4bd6a88e94175affad206d050a1bd44058606`.
+
+Debug build passed with 0 errors. The first combined test passed the prior 18 and exposed only an overly strict fixed-pixel assertion: WinForms adjusted user-set 420 to legal 467 rather than 350. After aligning the assertion to the handoff contract, the focused case passed and final aggregate passed 19/19. `Form1.Designer.vb`, `Form1.resx`, quick-search guard and non-allowlisted source remain unchanged; tests used fail-closed nonexistent DB paths and created no isolation files.
+
+No CRM/Visual Studio/customer-data/integration action or source commit/promotion occurred. Missing-fixture tests remain blocked; manual Designer/visual/edit/resize/DPI acceptance remains deferred. **STOP for Rob/Priya review.**
+
+---
+
 # December 12, 2026 — CRM 22.1 R5 HISTORY DIVIDER ONE-SHOT REPAIR HANDOFF PREPARED; AWAIT ROB'S NORMAL LAUNCH
 
 **Next assignment:** [CRM221-R5-HISTORY-SPLITTER-ONESHOT-20261212](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-history-splitter-one-shot-repair-handoff.md) in existing CRM-22.1-R5-Layout-Fixes project. Rob authorized a **new handoff preparation** after review of the completed Designer transfer, subsequent startup repair and final headless closeout. **Status: DOCUMENTATION PUBLISHED; CODEX HAS NOT BEEN LAUNCHED BY THIS PUBLICATION.** The previous terminal STOP remains active until Rob's separate standard Codex launch.
