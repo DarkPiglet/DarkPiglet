@@ -1,3 +1,11 @@
+# December 11, 2026 — NEXT CRM 22.1 R5 CODEX ASSIGNMENT: WHY FORM1 DESIGNER OMITS CONTROLS (READ-ONLY ANALYSIS; PUBLISHED)
+
+**Controlling new assignment:** [CRM221-R5-FORM1-MISSING-CONTROLS-CAUSE-20261211](2026-12-11-CRM221-R5-Form1-Designer-missing-controls-causal-analysis-handoff.md). Rob authorized **one direct, evidence-only causal explanation** of why the existing Form1 Designer fails to represent project-defined controls despite intact initialization source. **No new test is required or authorized.** Codex should use its existing CRM-22.1-R5-Layout-Fixes conversation where available, but cross-check authoritative published diagnostic results and static source. Its answer must distinguish established cause, narrowed cause, and insufficient evidence, and state any precise remaining evidence gap without gathering new evidence.
+
+**Publication is preparation, not execution.** Rob may send his normal unchanged three-paragraph instruction in the existing Codex project. Prior STOP conditions are superseded **only for read-only analysis of existing evidence and sanitized documentation reporting**, not for a Designer opening, build, test, repair, code/layout change, migration, experiment, cleanup of the five preserved VS windows, database, integration, merge, package or deployment. The ContactCardsEditor A/B failure without the host remains evidence that the host is not necessary for that reproduced failure, not a demonstrated root cause. CRM 22.0 stays in daily use; CRM 22.1 remains unapproved. **STOP for Rob/Priya review after Codex publishes its answer.**
+
+---
+
 # December 11, 2026 — CRM 22.1 R5 CONTACTCARDSEDITOR DESIGNER A/B BOTH FAIL SIMILARLY; STOP
 
 **Assignment complete at its mandatory one-comparison stop:** `CRM221-R5-CONTACT-CARDS-AB-20261211` on `DarkPiglet/Weekly-Logger-Search-Application` branch `crm-22.1-r5-manual-layout-fixes`. Two fresh non-Git copies used application source byte-identical to baseline `4047011e712071ef3c7a38a302df42c568767bf6` and identical minimum `Form1.vb` `SubType=Form` metadata. A retained the full `contactCardsEditor` construction/parent/property/declaration path (1/1/1/1). B removed only the host construction, direct `grpSite` parent add and dependent Designer property block while retaining the type, other controls and declaration (0/0/0/1).
