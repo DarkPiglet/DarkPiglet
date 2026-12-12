@@ -1,3 +1,13 @@
+# December 12, 2026 — HEADLESS CLOSEOUT FINDS HISTORY-DIVIDER RESIZE DEFECT; MANUAL ACCEPTANCE DEFERRED; STOP
+
+**Assignment complete:** `CRM221-R5-HEADLESS-CLOSEOUT-DEFER-MANUAL-20261212`. The preserved non-Git candidate matches every recorded hash and still differs from the integrated candidate in exactly `Form1.vb`, `Form1.Designer.vb`, and `Form1SplitterStartupTests.cs`; `Form1.resx` and all other compared source/Designer assets are unchanged. [Sanitized shared result](2026-12-12-CRM221-R5-headless-closeout-deferred-manual-acceptance-result.md). [Full project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-headless-closeout-deferred-manual-acceptance-result.md). Project documentation commit: `766e274f2449563a9cdc30210a5eb68a791d0d46`.
+
+Headless review confirms startup bounds and wiring but demonstrates that the permanent `splHistorySummary.SizeChanged` handler resets a valid user-adjusted divider to 350 on ordinary resize. The existing test does not cover post-user-move preservation. Smallest separate fix: one-shot initialization plus a move/resize regression assertion. Designer serialization remains NOT VERIFIED because runtime configuration occurs after the design-time early return and the intended settings are absent from the Designer file.
+
+Prior build/test/startup passes remain prior evidence and were not rerun. No CRM/Visual Studio/database/integration action or source change occurred. Missing-fixture tests remain blocked; visual/contact/resize, minimal Save/Cancel and DPI checks remain deferred. **STOP for Rob/Priya review; source repair/promotion requires separate authorization.**
+
+---
+
 # December 12, 2026 — ROB DEFERS CRM 22.1 R5 HANDS-ON TESTING TO FINAL ACCEPTANCE; HEADLESS CLOSEOUT HANDOFF READY
 
 **New assignment:** [CRM221-R5-HEADLESS-CLOSEOUT-DEFER-MANUAL-20261212](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-headless-closeout-deferred-manual-acceptance-handoff.md) in the existing `CRM-22.1-R5-Layout-Fixes` Codex project. **Status: DOCUMENTATION PUBLISHED / NOT RUN / AWAIT NORMAL CODEX LAUNCH.** Rob decided the remaining Designer save/reopen, layout/contact/resize, actual DPI and one-date/one-dropdown Save/Cancel smoke testing should be conducted **later in one consolidated acceptance session**. It is deferred, **not passed**, and no source promotion occurs before that acceptance and separate authority.
