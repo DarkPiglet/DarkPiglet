@@ -1,3 +1,11 @@
+# December 12, 2026 — CRM 22.1 R5 HISTORY DIVIDER ONE-SHOT REPAIR HANDOFF PREPARED; AWAIT ROB'S NORMAL LAUNCH
+
+**Next assignment:** [CRM221-R5-HISTORY-SPLITTER-ONESHOT-20261212](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-history-splitter-one-shot-repair-handoff.md) in existing CRM-22.1-R5-Layout-Fixes project. Rob authorized a **new handoff preparation** after review of the completed Designer transfer, subsequent startup repair and final headless closeout. **Status: DOCUMENTATION PUBLISHED; CODEX HAS NOT BEEN LAUNCHED BY THIS PUBLICATION.** The previous terminal STOP remains active until Rob's separate standard Codex launch.
+
+**After launch, strict scope:** Verify and snapshot the preserved non-Git splitter-startup repair candidate, make a separate isolated successor, correct only the History divider's repeated 350-pixel reset using one-shot deferred initialization, add a targeted move/resize regression test, build/test without operational seed, and STOP for Rob/Priya review. Separate SiteInfo candidate, protected worktree, Designer/resources, databases and CRM 22.0 stay untouched. Missing-fictional-fixture tests and manual visual/functional/DPI acceptance stay blocked/deferred; no source publication, integration or deployment. The standalone handoff records a 3-iteration review with a final full zero-findings pass.
+
+---
+
 # December 12, 2026 — HEADLESS CLOSEOUT FINDS HISTORY-DIVIDER RESIZE DEFECT; MANUAL ACCEPTANCE DEFERRED; STOP
 
 **Assignment complete:** `CRM221-R5-HEADLESS-CLOSEOUT-DEFER-MANUAL-20261212`. The preserved non-Git candidate matches every recorded hash and still differs from the integrated candidate in exactly `Form1.vb`, `Form1.Designer.vb`, and `Form1SplitterStartupTests.cs`; `Form1.resx` and all other compared source/Designer assets are unchanged. [Sanitized shared result](2026-12-12-CRM221-R5-headless-closeout-deferred-manual-acceptance-result.md). [Full project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-headless-closeout-deferred-manual-acceptance-result.md). Project documentation commit: `766e274f2449563a9cdc30210a5eb68a791d0d46`.
