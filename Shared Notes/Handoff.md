@@ -1,3 +1,15 @@
+# December 13, 2026 — NEXT CRM R5 POWERSHELL RECOVERY / CODEX-AUTOMATED VM CHECKS; ROB'S NEW LAUNCH REQUIRED
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING
+
+**New controlling project handoff:** [CRM221-R5-PSHOST-RECOVERY-AUTO-VM-ACCEPTANCE-20261213](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-powershell-recovery-automated-vm-acceptance-handoff.md); [full shared mirror](2026-12-13-CRM221-R5-powershell-recovery-automated-vm-acceptance-handoff.md). Rob explicitly approved a **new conditional bounded assignment** to compare the failing child Windows PowerShell Get-FileHash environment to the earlier successful launch, correct only the substantiated process-local difference, and execute **one fresh guarded startup/close smoke** on the current corrected ZIP/private validated schema-25 roles. If and only if a new exact-profile READY is demonstrated, Codex shall execute feasible non-record-changing automated **VM-01, VM-02, VM-03 (real 100% DPI), VM-05 and VM-06 (real 125% DPI)** with evidence. Prior December 7 108/108 UI trials and real 100/125/150 Windows scaling prove automation feasibility, not current corrected-build PASS.
+
+This is **documentation prepared/published, not execution**. The last corrected-package runtime remains BLOCKED. Protected Z:\CRM.sqlite is unchanged and excluded from renewed opening; use only the latest pinned private roles if reverified, retain every launcher/DB/external isolation gate, and do not modify the ZIP, build, application code or CRM 22.0. **VM-04 Save/Cancel remains DEFERRED** pending separate informed authorization for protected real-data-derived test writes. 150% is NOT RUN for this package. Rob's prior manual tally is still 3 PASS / 2 FAIL awaiting retest / 1 DEFERRED. After bounded Codex evidence, Rob does only final subjective visual acceptance; no automatic release or deployment.
+
+**Governance amended with Rob's approval:** [Approved Rules, 5B — evidence-based automation-first test allocation](https://github.com/DarkPiglet/DarkPiglet/blob/main/Development%20Governance/Approved-Rules.md). It requires checking demonstrated safe automation before defaulting to manual, without treating older automation as current acceptance or granting broader data/side-effect permissions. Both the handoff and whole governance policy passed iterative scope, safety, test-truth, efficiency and consistency reviews, final pass with no additional material change. **Terminal STOP still controls until Rob sends his normal new Codex launch instruction.**
+
+---
+
 # December 13, 2026 — PRIVATE Z-COPY PROFILE PASSES; SINGLE CORRECTED-PACKAGE SMOKE FAILS BEFORE CRM START; BLOCKED; STOP
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING
