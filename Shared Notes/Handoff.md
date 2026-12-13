@@ -1,3 +1,13 @@
+# December 12, 2026 — CRM 22.1 R5 DEBUG-PATH REPAIR PASSES; COMPLIANT TEST ZIP PUBLISHED; LAUNCH BLOCKED; STOP
+
+**Assignment complete:** `CRM221-R5-HOMEVM-DEBUGPATH-PACKAGE-REPAIR-20261212`. Fresh non-Git staging matched all 462 candidate files. Build/publish-only `DebugType=None` and `DebugSymbols=false`, with no operational seed, removed CodeView staging-user paths from both DLLs without source or binary patching. Release self-contained `win-x64` build passed 0 warnings/0 errors; after preserving an initial invalid-filter zero-test invocation, the corrected fixture-independent run passed 19/19. [Sanitized result](2026-12-12-CRM221-R5-home-vm-debugpath-package-repair-result.md). [Full project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-home-vm-debugpath-package-repair-result.md). Project documentation commit: `16ffa876b95ed33737e8849eeef04000891df8d8`.
+
+Published TEST ZIP: `Z:\CRM221-R5-Test-Zips\CRM221-R5-HomeVM-Test-DebugPathRepair-20261212-162518-af16ce9e.zip`, 56,580,881 bytes, SHA-256 `904DB2D6C9BDD9E3645EFE565A7DC4F0FC53286B08D0F5DF6B650D0CCDE9CE26`. Completed audit: 319 files, no forbidden/unsafe/missing entries or protected-path matches, and fresh extraction matched 319/319 hashes. Both extracted DLLs have only the reproducible debug entry.
+
+Launcher syntax and missing-DB fail-closed behavior passed; current-host validation required process-only PowerShell execution-policy bypass. Status remains **BUILD/PACKAGE PASS — LAUNCH BLOCKED** pending a separately verified disposable schema-25 DB/profile. VM-01 through VM-06 are NOT RUN; missing-fictional-fixture cases remain BLOCKED; Designer/manual/DPI checks remain deferred; structured Notes remain CRM 22.2. Protected source/candidates, CRM 22.0, databases including `Z:\CRM.sqlite`, settings and integrations stayed untouched. No source promotion/deployment occurred. **STOP for Rob/Priya review.**
+
+---
+
 # December 12, 2026 — CRM 22.1 R5 HOME-VM DEBUG-PATH ZIP REPAIR HANDOFF READY; AWAIT ROB'S NORMAL LAUNCH
 
 **Controlling NEXT assignment, not yet executed:** [CRM221-R5-HOMEVM-DEBUGPATH-PACKAGE-REPAIR-20261212](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-12-crm221-r5-home-vm-debugpath-package-repair-handoff.md) in the existing **CRM-22.1-R5-Layout-Fixes** Codex project. Rob approved preparation after the completed home-VM ZIP assignment stopped at its final machine-path content audit. The previous STOP remains active until Rob separately launches the published next assignment with his unchanged standard three paragraphs; documentation publication itself does not execute a build.
