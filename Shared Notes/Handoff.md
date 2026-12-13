@@ -1,3 +1,15 @@
+# December 13, 2026 — ROB'S VISUAL REVIEW: TARGETED ALIGNMENT REFINEMENT; 100%-ONLY ACCEPTANCE SCOPE
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING (ANY NEW CHANGED PACKAGE). PLAN PUBLISHED; CODEX NOT LAUNCHED.
+
+**Controlling next handoff:** [Shared CRM221-R5 visual-alignment refinement and 100%-scaling scope](2026-12-13-CRM221-R5-visual-alignment-refinement-100pct-scope-handoff.md). [Authoritative project copy](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-visual-alignment-refinement-100pct-scope-handoff.md). Rob's review of the previously **READY for visual-only** combined session found **five limited adjustments**: Receiving/Preferred Carrier widths encroach into neighboring fields; date-picker labels interrupt top borders; shift entire paired Site right-side group right to align its end near Site Notes; redistribute freed space to Address and Alias/adjacent fields; align Contacts Email editable edge to Notes editable edge excluding scrollbar. Previously demonstrated Top|Left anchoring and Form1 maximized-startup fixes remain preserved. **Rob has not accepted the UI; the prior final session's normal-close/postflight remains PENDING** unless independently confirmed. Do not assume current CRM is still open or closed.
+
+**Scope decision:** Rob is sole current user at work, operating maximized at **100% scaling**. Formally **DEFER VM-06, 125%/150% and other unneeded resolutions**; preserve separate historical 1920 × 1200 failure, and do not represent deferred cases as passing. The immediate VM recheck remains **1680 × 1050 / 100%**; confirm actual production/work machine geometry before any later daily-use decision. Deferral does **not** remove release-critical persistence or stability gates.
+
+**Authorized sequence upon Rob's new normal Codex launch:** first normal close and complete old isolated-session postflight; if safe, make only documented visual corrections in a provenance-proved database-free isolated successor; source-only tests; independently requalify unique database-free ZIP/private schema-25 roles/helpers/checksums with immutable-safe SQLite; guarded smoke/close/postflight; actual VM-03 at 1680 × 1050 / 100%; only if every stage passes, one new fully guarded maximized visual session OPEN for Rob. On fail/unresolved prerequisites STOP with exact blocker. **VM-04 protected-data Save/Cancel and subsequent release-critical form-close crash/functional regression are separate next gates**; no database writes or daily-use release authorized. CRM **22.0 stays daily**. Codex not started by this documentation. Iterative handoff and loop self-review until a complete pass finds no meaningful improvement.
+
+---
+
 # December 13, 2026 — TARGETED SITE LAYOUT REPAIR + VM-03 + MAXIMIZED STARTUP PASS; CRM OPEN
 
 ## READY FOR HANDS-ON TESTING — EXACT VISUAL-ONLY SESSION; TERMINAL STOP FOR ROB
