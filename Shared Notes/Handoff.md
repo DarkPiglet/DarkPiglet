@@ -1,3 +1,15 @@
+# December 13, 2026 — VISUAL ALIGNMENT REFINEMENT PASSES AT 1680 × 1050 / 100%; CRM OPEN
+
+## READY FOR ROB'S VISUAL-ONLY REVIEW — EXACT FINAL SESSION; RELEASE/DAILY USE STILL BLOCKED
+
+**Completed assignment:** [CRM221-R5-VISUAL-ALIGNMENT-REFINEMENT-100PCT-20261213 shared result](2026-12-13-CRM221-R5-visual-alignment-refinement-100pct-result.md). Exact combined/maximized source lineage was proved in a database-free, non-Git successor. Only `Form1.Designer.vb`, `ContactCardsEditor.vb` and their two focused test files differ. Site Receiving/Preferred Carrier and six dates now remain fixed-width/right-anchored; affected labels clear their borders; the group tracks the Site Notes right edge; Alias/Address and adjacent fields use freed space; Contact Email aligns with the Notes writable edge excluding its scrollbar. Seed-excluded Release build passed and the final focused run passed **7/7**.
+
+Unique database-free ZIP `Z:\CRM221-R5-Test-Zips\CRM221-R5-Visual-Alignment-Refinement-20261213-1420.zip`, 56,579,711 bytes, SHA-256 `FCC006349C24F9A32CF0D367EC3CC596FC108FC3F095131576BD6C2242191DA7`, passed a **319/319** fresh-extraction hash audit with zero database/seed/PDB/settings/log entries; the published Z: hash matches. Distinct schema-25 smoke and VM-03 profiles passed guarded launch, normal close, zero-process/no-sidecar/unchanged-source/integrity/FK postflight. Actual VM-03 was **1680 × 1050, 1680 × 1002 working area, 96 DPI/100%**, maximized, and all five targeted outcomes passed visually.
+
+A third fresh profile launched the same audited package; exactly one responsive maximized CRM is **OPEN for Rob** (PID 12680 when verified). Do not Save/Delete records, use external integrations, start another CRM, access `Z:\CRM.sqlite`, or use this build daily. Final-session close/postflight is pending Rob's normal close. VM-04, form-close stability/functional regression, actual production geometry, VM-06/125%/150%, other resolutions, release/daily-use approval, promotion/merge/deployment and the historical 1920 × 1200 failure remain unresolved/deferred. CRM 22.0 stays daily. An unrelated .NET 11 first-run restore installed the user's ASP.NET Core HTTPS development certificate; no cleanup was attempted outside scope. **Terminal STOP; leave CRM open for Rob.**
+
+---
+
 # December 13, 2026 — ROB'S VISUAL REVIEW: TARGETED ALIGNMENT REFINEMENT; 100%-ONLY ACCEPTANCE SCOPE
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING (ANY NEW CHANGED PACKAGE). PLAN PUBLISHED; CODEX NOT LAUNCHED.
