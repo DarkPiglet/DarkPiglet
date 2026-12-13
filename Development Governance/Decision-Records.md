@@ -2,7 +2,7 @@
 
 ## 2026-12-13 — Mandatory readiness gate for test-package handoffs
 - **Decision owner:** Rob.
-- **Decision:** Every test-package handoff shall explicitly report **READY FOR HANDS-ON TESTING** only when environment-specific launch prerequisites are verified, or **BLOCKED — NOT READY FOR HANDS-ON TESTING** with concrete remaining prerequisites, responsibility and next steps.
+- **Decision:** Every test-package handoff shall explicitly report **READY FOR HANDS-ON TESTING** only when environment-specific launch prerequisites are verified, or **BLOCKED — NOT READY FOR HANDS-ON TESTING** with concrete remaining prerequisites, responsibility and next steps. That status must appear in the completion report, package README or equivalent launch instructions, and prominently in the direct Rob-facing handoff before any launch guidance; merely linking to a report that says BLOCKED is insufficient.
 - **Reason:** The CRM 22.1 R5 Home-VM test ZIP was successfully built/published but its own README documented a blocking, unverified schema-25 database/source-snapshot preflight. Rob attempted launch without that distinction being surfaced beforehand.
 - **Scope:** Governance reporting and launch-readiness verification only. A BLOCKED test ZIP may exist for explicitly authorized preparation, but must not be presented as ready for hands-on testing. Readiness is not production acceptance.
 - **Safety and authority:** Do not auto-migrate, copy or inspect protected databases or bypass isolation, hash, or launcher gates without the applicable separate authorization. The current CRM R5 database prerequisite remains unresolved and must be verified in its intended VM environment.
