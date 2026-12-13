@@ -1,3 +1,13 @@
+# December 13, 2026 — ROB APPROVES CONDITIONAL SAFE FINAL CRM OPEN SESSION AFTER VM-03 AND STARTUP CHANGE
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING AS A NEW CHANGED PACKAGE; HANDOFF PREPARED ONLY
+
+**Amended controlling next assignment:** [Full project handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-vm03-pass-conditional-maximized-startup-handoff.md) · [exact shared mirror](2026-12-13-CRM221-R5-vm03-pass-conditional-maximized-startup-handoff.md). Rob wants Codex to complete **VM-03 at actual 1680 × 1050 / 100%**, and only on evidenced PASS do the **isolated minimal main-window starts-maximized** source change and focused source tests. **Only if both stages pass**, Rob authorizes a **new database-free TEST package**, separately verified exact private local schema-25 roles/helper (not reuse of old package identity and not `Z:\CRM.sqlite`), guarded startup/normal-close smoke, and one final guarded launch leaving the **new changed CRM maximized and responsive on its VM monitor for Rob's visual-only check**. Codex shall update the authoritative project/shared handoffs and stop without closing the review GUI. A failure or missing guard blocks the affected/following stage; **never** open an older/unsafe binary to create the appearance of success.
+
+No temporary resolution/scaling adjustments, VM-04 protected DB Save/Cancel, VM-06/125%/150% matrix, live integrations, product promotion, CRM 22.0 change, deployment or automatic release. Historical 1920 × 1200 VM-03 FAIL is preserved; prior VM-01/02/05 PASS are not rerun. New build/test PASS is **not** runtime READY: first verify package/fixture provenance, integrity, hashes, paths, isolation and a real changed-build normal-close smoke. A running session may have transient SQLite sidecars and lacks *final-session* close evidence; report those as pending, not completed. **Overall release/daily-use acceptance remains BLOCKED**, whether visual session opens or not. Publish truthful READY/BLOCKED in the direct Codex handoff and reports, with no protected screenshots/paths. This handoff is **PREPARED, NOT EXECUTED**; Rob's normal one Codex launch is required, after which Codex stops for Rob/Priya review. Final iterative review yielded no material further correction.
+
+---
+
 # December 13, 2026 — NEXT SINGLE CRM R5 VM-03 RETEST AT RESTORED DISPLAY; CODEX NOT LAUNCHED
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING AS AN ACCEPTED PACKAGE
