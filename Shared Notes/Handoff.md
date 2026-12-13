@@ -1,3 +1,13 @@
+# December 13, 2026 — CRM R5 STAGE A BLOCKED; UNSETTLED SIDECARS; NO CRM OPEN
+
+## BLOCKED — VM-03 NOT RUN; STAGES B/C NOT RUN; STOP FOR ROB/PRIYA REVIEW
+
+**Completed assignment:** `CRM221-R5-VM03-CONDITIONAL-MAXIMIZED-STARTUP-20261213`. The designated project/branch, Dev execution identity, exact pinned helper/profile and live **1680 × 1050 / 96 DPI / 100%** display passed preflight. Initial CRM/GoGreen process count was zero; helper/launcher and all three schema-25 database-role hashes matched; integrity/foreign-key, read-only role, no-sidecar, no-reparse and contained disabled-integration checks passed.
+
+The exact helper start produced no targetable CRM window and no surviving CRM/GoGreen process, so VM-03 was not inspected. It left zero-byte WAL and 32,768-byte SHM files beside all three private roles. A same-helper retry correctly stopped at the unsettled-sidecar guard; nothing was deleted and no guard was bypassed. Final CRM/GoGreen count was zero and all three main database hashes remained unchanged, but six sidecars remain. **Stage A BLOCKED / VM-03 NOT RUN; Stages B/C NOT RUN; no source change, new ZIP/profile/smoke/final launch; CRM is not open for Rob.** Runtime READY is not asserted for the unsettled profile; release/daily-use acceptance remains blocked. No protected record or external action occurred. [Sanitized project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-vm03-1680x1050-stage-a-blocked-result.md). Terminal STOP; recovery or another launch requires Rob/Priya review and new explicit authorization.
+
+---
+
 # December 13, 2026 — ROB APPROVES CONDITIONAL SAFE FINAL CRM OPEN SESSION AFTER VM-03 AND STARTUP CHANGE
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING AS A NEW CHANGED PACKAGE; HANDOFF PREPARED ONLY
