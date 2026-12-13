@@ -1,0 +1,11 @@
+# CRM 22.1 R5 Z-copy private profile and guarded launch-readiness result
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING
+
+Assignment `CRM221-R5-ZCOPY-PRIVATE-LAUNCH-READINESS-20261213` completed at its mandatory one-attempt stop. Exact protected test-copy `Z:\CRM.sqlite` was captured under an exclusive read lock with no source sidecars and remained unchanged at 3,084,288 bytes / SHA-256 `1588E9C5928FC21343B0F57D6AEFEF7C48F83759DD783C044D79BD9CF4081C26`. It was never opened by CRM/SQLite, migrated, checkpointed, repaired, or written.
+
+Private-copy validation found schema 25, integrity `ok`, zero FK rows, 25 coherent migration rows with exactly one version 25, 36 application tables, and all required tables; no migration was required. SQLite backup created distinct read-only baseline/source and writable working roles. All passed independent validation at 3,084,288 bytes / SHA-256 `951D10169EA8288053E3C1E6DE990507965F8CCE263009403D7B2F749BD4C6AE` with no accepted-role sidecars.
+
+The exact immutable corrected ZIP and fresh 319-file private extraction reverified. The single guarded smoke then failed before CRM startup: packaged Windows PowerShell could not resolve `Get-FileHash`, launcher exit was 1, stdout was empty, no `Run` tree/settings/log/backup appeared, and no CRM/GoGreen process started. Source/working/Z hashes and sidecar states stayed unchanged; no record, schema, Save/Cancel, setting, integration, or external effect occurred. No retry, launcher change, or operator helper was made. A private BLOCKED status records exact paths/hashes and prohibits launch.
+
+The corrected ZIP remains BUILD/PACKAGE PASS but this extraction/profile is not READY. VM-03/VM-06 remain NOT RUN for it; VM-04 remains DEFERRED and 150% NOT RUN. A new bounded assignment is required to verify/normalize the child PowerShell module environment or select another already-supported host, then separately authorize one new contained attempt with every guard retained. [Full project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-z-copy-private-launch-readiness-result.md). Project documentation commit: `a4f722d697f356439308f21a62c7f1fcec6061bb`. **STOP for Rob/Priya review; do not launch.**
