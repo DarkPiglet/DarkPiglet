@@ -1,3 +1,15 @@
+# December 13, 2026 — VM-04, BOTH FORM-CLOSE PATHS AND BOUNDED FUNCTIONAL GATE PASS; DAILY USE STILL BLOCKED
+
+## GATED VALIDATION COMPLETE — TERMINAL STOP FOR ROB; NO CRM OPEN; CRM 22.0 REMAINS DAILY
+
+**Completed assignment:** [CRM221-R5-VM04-FUNCTIONAL-STABILITY-GATED-20261213 result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-vm04-functional-stability-gated-result.md). Gate 0 independently reconciled the prior visual session's normal-close postflight. Gate 1 used a new disposable schema-25 profile: one Alias Cancel reverted with no persistent mutation; a separate Alias Save persisted exactly the intended Site/profile timestamps plus one expected `SiteUpdated` audit and no unrelated change. Gate 2 passed both required independent cases: Settings Cancel → Creator X and Settings X → Creator X; each left CRM responsive, opened Maintenance, closed normally, and passed process/SQLite/crash postflight.
+
+Gate 3 passed at actual **1680 × 1050, 1680 × 1002 working area, 96 DPI/100%**. The exact package-matched focused set passed **7/7** and the bounded database-free contact/site binding, search, date and layout set passed **22/22**. Fresh disabled-integration UI checks passed company/site/contact selection, quick search, Email/Office/Mobile rendering, History, Last Return/Posters Sent, Site Notes/layout, normal exit, guarded same-profile reopen and second normal exit. The known minor label gap remains deferred, not fixed. Final source/baseline hash, logical database identity, schema 25, integrity and foreign keys passed with one contained backup, zero processes, zero sidecars and zero crash artifacts. No protected source, `Z:\CRM.sqlite`, source code, package, schema, CRM 22.0, display setting or external action changed. No CRM is open.
+
+One overbroad exploratory test selection was excluded from qualifying counts: fixture-dependent tests lacked their approved fictional environment, and one legacy layout test requires the deliberately absent `CRM_seed.sqlite` and times out under the enforced seed-excluded build. Applicable established/seed-free sets remained fully green; future seed-excluded use of that legacy test requires separate harness maintenance. **Daily use/release remains BLOCKED** pending physical work-PC geometry and supported-workflow acceptance, tested-source promotion/rebuild/repackage, any later Designer change requalification, explicit Rob acceptance and cutover decision. VM-06, 125%/150%, other resolutions and the historical 1920 × 1200 result remain deferred/unchanged. **Terminal STOP for Rob.**
+
+---
+
 # December 13, 2026 — ROB ACCEPTS R5 VISUAL REVIEW WITH MINOR LABEL-SPACING DEFERRAL; VM-04 NEXT
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING (VM-04 OR DAILY USE); NEW CONTROLLED HANDOFF PUBLISHED, CODEX NOT LAUNCHED
