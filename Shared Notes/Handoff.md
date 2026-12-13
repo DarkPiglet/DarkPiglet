@@ -1,3 +1,13 @@
+# December 13, 2026 — NEXT SINGLE CRM R5 VM-03 RETEST AT RESTORED DISPLAY; CODEX NOT LAUNCHED
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING AS AN ACCEPTED PACKAGE
+
+**NEXT controlling assignment, PREPARED / NOT EXECUTED:** [Full project handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-vm03-original-resolution-100pct-retest-handoff.md) · [Full shared mirror](2026-12-13-CRM221-R5-vm03-original-resolution-100pct-retest-handoff.md). Rob reports returning the VM to original **1680 × 1050 at 100% scaling**, to be independently checked using read-only actual Windows evidence. Only **VM-03** is newly authorized: use the unchanged exact corrected package/private guarded helper after full readiness preflight, maximize CRM on the VM monitor for this test only, and measure Site date widths, labels, Site Notes overlap/clipping. Do not change resolution/scaling, code or product startup behavior, or perform any other test. A mismatch or failed guard means **BLOCKED / NOT RUN**, not an assumption-based launch.
+
+Preserve historical **VM-03 FAIL at 100%/1920 × 1200**; a pass at the original resolution does not prove the larger layout fixed. VM-01/02/05 remain prior PASS; VM-04 remains DEFERRED for protected-data write authority; VM-06, 125% and 150% remain **DEFERRED/NOT RUN for this narrower target**. No release, daily-use acceptance, VM-04 write, source/ZIP/DB edit or CRM 22.0 change is approved. **Runtime READY was only for the earlier verified exact private profile; overall acceptance is still BLOCKED.** Rob's normal Codex instruction is required after the prior terminal STOP; Codex must report this one VM-03 result and STOP. Iterative final review found no further meaningful handoff improvement.
+
+---
+
 # December 13, 2026 — R5 RUNTIME RECOVERED; VM-03 FAILS; VM-06 BLOCKED; STOP
 
 ## RUNTIME READY; CORRECTED-PACKAGE ACCEPTANCE BLOCKED
