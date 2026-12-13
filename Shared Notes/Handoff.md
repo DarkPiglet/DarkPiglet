@@ -1,3 +1,9 @@
+# December 13, 2026 — NEW R5 Z-COPY PRIVATE-PROFILE / GUARDED-LAUNCH HANDOFF PREPARED; NEW ZIP STILL LAUNCH BLOCKED
+
+**NEXT authorized assignment; CODEX NOT YET DISPATCHED:** [full controlling project handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-z-copy-private-launch-readiness-handoff.md) · [shared mirror](2026-12-13-CRM221-R5-z-copy-private-launch-readiness-handoff.md). Rob expressly approved reading `Z:\CRM.sqlite` (an existing copy, still protected/customer-derived) **only to prepare separate private, isolated source and working database roles**, validate integrity/schema, migrate **private-only** to schema 25 if required, and do **one** safeguarded non-record-changing CRM launch/normal close for the **existing immutable corrected-layout ZIP**. No write to Z (including SQLite sidecars), previous customer-derived profile reuse, application/source/package edits, VM-04 Save/Cancel, real external integrations, merge/deployment, or automatic VM retest. Previous corrected ZIP remains BUILD/PACKAGE PASS but **BLOCKED — NOT READY FOR HANDS-ON TESTING** until these checks actually pass and exact-profile private READY status is verified. VM matrix remains **3 PASS, 2 FAIL, 1 DEFERRED** on older manual evidence; VM-03 (100%) and VM-06 (125%) await Rob. Publication is docs only; Rob's normal new Codex launch is needed. Continuous-improvement review ended with no material correction.
+
+---
+
 # December 13, 2026 — BUILD/PACKAGE PASS; CORRECTED-LAYOUT TEST ZIP PUBLISHED; LAUNCH BLOCKED; STOP
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING
