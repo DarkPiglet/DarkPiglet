@@ -1,3 +1,13 @@
+# December 13, 2026 — ADDENDUM: ROB'S PROPOSED CRM 22.0/22.1 COMPARATIVE DAILY-WORK TEST
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING; SIMULTANEOUS LAUNCH NOT YET CLEARED
+
+Rob proposes keeping CRM 22.0 in actual daily use while manually repeating selected normal transactions in CRM 22.1 as functional acceptance. **Simultaneous open windows are not yet authorized:** the verified guarded script previously required zero CRM processes, and work-PC cross-version process, settings, DB, backup/log, mutex and integration isolation is unverified. The default is sequential comparison (22.0 live work, normal close, guarded isolated 22.1 disposable testing, close/postflight), with a separate decision if genuinely concurrent sessions are desired and proven safe. No launcher bypass, production DB reuse, uncontrolled replication, import, email/carrier action or premature cutover. The new package's written DOCX test plan shall include WP-00C concurrency/isolation decision and WP-02M small-set manual mirrored-work comparison. **This is documentation-only prep; the new ZIP has not yet been built or verified.**
+
+**Updated controlling handoff:** [Project](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-workpc-testzip-and-testplan-preparation-handoff.md) · [Shared mirror](https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-13-CRM221-R5-workpc-testzip-and-testplan-preparation-handoff.md). Codex must receive Rob's ordinary launch instruction; do not imply packaging has already happened. CRM 22.0 remains daily.
+
+---
+
 # December 13, 2026 — NEXT: PREPARE NEW WORK-PC ACCEPTANCE ZIP WITH WRITTEN TEST PLAN
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING; NEW DOCUMENTATION-ONLY PACKAGING ASSIGNMENT, NOT YET EXECUTED
