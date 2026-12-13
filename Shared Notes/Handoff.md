@@ -1,3 +1,15 @@
+# December 13, 2026 — NEXT CRM R5 RECOVERY-FIRST ASSIGNMENT; PREVIOUS BLOCK PERSISTS
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING; CODEX NEW LAUNCH REQUIRED
+
+**New Rob authorization / controlling next handoff:** [full project recovery and conditional continuation](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-startup-recovery-conditional-vm03-handoff.md) · [shared full mirror](https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-13-CRM221-R5-startup-recovery-conditional-vm03-handoff.md). The preceding assignment stopped at **Stage A BLOCKED / VM-03 NOT RUN**; **Stages B/C NOT RUN**, no CRM open. Actual display confirmed **1680 × 1050 / 100%**. CRM launch failed to yield a usable window/process and left **six unsettled WAL/SHM sidecars** on the three protected local private schema-25 roles. Their main-file hashes were unchanged; this does not prove cause or safe cleanup.
+
+Codex is authorized for **one new bounded continuous assignment upon Rob's normal launch instruction**: preserve/investigate the incident and identify the startup root cause; perform the least invasive evidenced correction in a new safely verified isolated **local private** runtime, not by deleting sidecars, overriding guards, or accessing Z:\CRM.sqlite. A directly proven minimal isolated application-startup code correction is within the bounded scope only with preserved source provenance and complete new package/profile requalification; significant data/schema/security change requires STOP. Require actual guarded responsive startup, normal close, clean postflight and exact-profile READY before **VM-03 at unchanged 1680 × 1050 / 100%**. On VM-03 objective PASS, continue the formerly approved minimal maximized-startup WinForms change, new guarded changed package and clean smoke, then **leave the verified changed CRM open/maximized for Rob's visual-only review** if all gates pass. Any failed gate → **BLOCKED** and STOP; never substitute old/unsafe CRM, alter live/protected records, or imply daily release approval.
+
+Earlier 1920 × 1200 VM-03 FAIL remains historical. VM-01/02/05 previous PASS remain; VM-04 Save/Cancel and VM-06/125%/150% remain DEFERRED/NOT RUN. CRM 22.0 remains daily. Record exact stage outcomes, incident preservation, remediation, build/package hashes and window state in sanitized project/shared results and refetch publication. **Plan only; recovery/testing not yet performed by this publication.**
+
+---
+
 # December 13, 2026 — CRM R5 STAGE A BLOCKED; UNSETTLED SIDECARS; NO CRM OPEN
 
 ## BLOCKED — VM-03 NOT RUN; STAGES B/C NOT RUN; STOP FOR ROB/PRIYA REVIEW
