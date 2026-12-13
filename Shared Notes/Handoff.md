@@ -1,3 +1,13 @@
+# December 13, 2026 — HOME-VM 22.0 / 22.1 R5 COEXISTENCE GATE A BLOCKED
+
+## BLOCKED — GATE B NOT RUN; NO CRM LAUNCHED; STOP FOR ROB
+
+The exact R5 launcher is byte-verified and does **not** reject an existing CRM process. The exact prior Test22 CRM 22.0 executable/DLL and the approved fictional schema-24 fixture also survive with their published hashes, and both 22.0 and R5 source set `IsSingleInstance = False`. The blocker is narrower: the only previously verified exact-22.0 launch procedure hard-pins its working/source database to protected comparison hash `0FF87E6A...DEE3` and rejects the approved fictional fixture `0EFDF5FD...3C43A7`; no existing script pairs the exact 22.0 binary with that fictional fixture. Changing the pin, direct-launching, using a custom start path or repurposing the R5 launcher would violate the no-bypass/no-script-change boundary. Therefore Gate B was **NOT RUN**, no application opened and zero CRM/GoGreen processes remain.
+
+**Exact missing prerequisite / owner / next step:** Rob must provide or separately authorize preparation and qualification of a byte-pinned CRM 22.0 fictional-test launcher/package with fully separate DB/source/settings/log/backup/output/profile/temp routes and disabled integrations. Only a later explicit authorization may permit the one coexistence attempt. [Detailed project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-homevm-220-221-coexistence-gated-result.md). The separate work-PC ZIP/DOCX packaging assignment remains pending and was not executed. CRM 22.0 remains daily; R5 is not approved for daily use, release, merge, deployment or promotion. **STOP for Rob's review.**
+
+---
+
 # December 13, 2026 — NEXT: HOME-VM CRM 22.0 / 22.1 R5 CONCURRENT-LAUNCH COMPATIBILITY CHECK
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING; CODEx HANDOFF PUBLISHED, NOT EXECUTED
