@@ -35,7 +35,7 @@ The purpose is to verify a **single supported target configuration**, not to inf
 
 ## 4. Strict boundaries and handback
 
-No source, Designer, anchoring, window-state/default-maximize, border, test, build, ZIP, launcher, helper-hash, database-record or schema change. No VM-01/02/04/05/06 execution, no second-resolution or DPI sweep, no full regression, no live Graph/email/Outlook/carrier/order/export, no deployment, merge or CRM 22.0 change. **Maximizing the window during this one test is not authorization to implement maximized-by-default behavior.** Any future default-maximized/no-resize change requires a separate Rob decision after the retest.
+No application-source, Designer, anchor, startup/maximized-default, border, automated-test-code, build, ZIP, packaged-launcher, helper-hash, database-record or schema changes. No VM-01/02/04/05/06 execution, no second-resolution or DPI sweep, no full regression, no live Graph/email/Outlook/carrier/order/export, no deployment, merge or CRM 22.0 change. **Maximizing the window during this one test is not authorization to implement maximized-by-default behavior.** Any future default-maximized/no-resize change requires a separate Rob decision after the retest.
 
 Previously verified VM-01 / VM-02 / VM-05 **PASS** remain recorded; VM-04 **DEFERRED / NOT RUN**; VM-06 historical **BLOCKED / NOT RUN** and now **DEFERRED / NOT RUN for the narrowed scope**; 150% and 1920 × 1200 **NOT IN THIS RETEST**. Rob retains final subjective visual acceptance. The corrected package must **not** be described as accepted for release/daily use merely because the single VM-03 passes; the overall package stays **BLOCKED for release/daily-use acceptance** pending Rob's explicit review/decision.
 
