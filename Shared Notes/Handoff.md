@@ -1,3 +1,13 @@
+# December 13, 2026 — ROB GRANTS ADVANCE ROUTINE R5 TEST/DPI PERMISSION; NO PER-STEP APPROVALS OR NEW ASSIGNMENT
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING UNTIL GUARDED STARTUP PASSES
+
+**Bounded class approval for the already prepared assignment:** Rob explicitly authorized Codex to carry out ordinary, safely contained PowerShell environment diagnostics and **one** guarded startup smoke; after a freshly verified READY, it may run the five named non-record-changing UI checks, temporary Windows 100%/125% display scaling (and 1680 × 1050 resolution where needed), GUI navigation/relaunch, screenshots and private test evidence, and **restore original display settings**, all without waiting for separate permission prompts. The controlling [project handoff Section 1A](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-powershell-recovery-automated-vm-acceptance-handoff.md) and [shared full mirror](2026-12-13-CRM221-R5-powershell-recovery-automated-vm-acceptance-handoff.md) record exact boundaries.
+
+No routine permission hold: proceed through preapproved actions unattended within existing guards. **No** VM-04 Save/Cancel database writes, protected Z-copy rereads/changes, persistent policy/elevation, launcher/ZIP/source change, external integrations or broader release authority. If new significant access or failed safeguards arise, mark that step BLOCKED; continue independent permitted actions safely and explain what approval is missing. No second Codex assignment is created. Rob must send his normal launch instruction once; published documentation does **not** restart the prior terminal STOP or make the corrected package launch-ready. Governance already allows bounded class approvals, so it was not modified by this clarification. The amended handoff passed iterative review through a final complete pass without further meaningful changes.
+
+---
+
 # December 13, 2026 — NEXT CRM R5 POWERSHELL RECOVERY / CODEX-AUTOMATED VM CHECKS; ROB'S NEW LAUNCH REQUIRED
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING
