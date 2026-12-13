@@ -1,3 +1,15 @@
+# December 13, 2026 — R5 RUNTIME RECOVERED; VM-03 FAILS; VM-06 BLOCKED; STOP
+
+## RUNTIME READY; CORRECTED-PACKAGE ACCEPTANCE BLOCKED
+
+Assignment `CRM221-R5-PSHOST-RECOVERY-AUTO-VM-ACCEPTANCE-20261213` completed on `DarkPiglet/Weekly-Logger-Search-Application:crm-22.1-r5-manual-layout-fixes`. Process-local Windows PowerShell module-path normalization restored built-in `Microsoft.PowerShell.Utility` / `Get-FileHash`; the single guarded smoke passed with launcher exit 0, empty stderr, responsive reported CRM PID, normal close/no force, contained routes/disabled integrations, unchanged private role hashes and no final sidecars/processes. A fresh private READY status/helper now applies only to the exact corrected extraction/profile. [Full sanitized project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-powershell-recovery-automated-vm-acceptance-result.md).
+
+Actual-Windows matrix: **VM-01 PASS, VM-02 PASS, VM-03 FAIL, VM-05 PASS, VM-06 BLOCKED/NOT RUN**. At verified 100% / 96 DPI and 1920 × 1200, app-window expansion left the five peer date pickers near their 128-logical-pixel reference width but displaced their labels by roughly one row and produced label/Site Notes overlap. VM-05 completed Settings Cancel and X, Creator X, a greater-than-10-second survival interval and Maintenance reopen without Save. Actual 125% could not be applied/restored safely because both approved UI-control surfaces failed to claim Display Settings; no undocumented system mutation was substituted. Original display remained 100% / 1920 × 1200.
+
+Final containment passed: zero CRM/GoGreen processes, exact private role hashes unchanged, no sidecars, protected `Z:` not reopened, and no record Save, live integration, code/ZIP/source, CRM 22.0, release or deployment change. **VM-04 remains DEFERRED/NOT RUN; 150% remains NOT RUN.** Runtime READY does not override the VM-03 failure or VM-06 blocker; corrected package remains BLOCKED for acceptance/daily use. Separate authority is required for a correction/retest, safe 125% method or VM-04 writes. **STOP for Rob/Priya review.**
+
+---
+
 # December 13, 2026 — ROB GRANTS ADVANCE ROUTINE R5 TEST/DPI PERMISSION; NO PER-STEP APPROVALS OR NEW ASSIGNMENT
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING UNTIL GUARDED STARTUP PASSES
