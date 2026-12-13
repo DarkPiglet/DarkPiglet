@@ -1,3 +1,15 @@
+# December 13, 2026 — TARGETED SITE LAYOUT REPAIR + VM-03 + MAXIMIZED STARTUP PASS; CRM OPEN
+
+## READY FOR HANDS-ON TESTING — EXACT VISUAL-ONLY SESSION; TERMINAL STOP FOR ROB
+
+**Completed assignment:** [CRM221-R5-TARGETED-SITE-LAYOUT-REPAIR-CONDITIONAL-VM03-20261213 shared result](2026-12-13-CRM221-R5-targeted-site-layout-repair-conditional-vm03-result.md). **L PASS:** exact corrected-layout source lineage proved; eight Site labels lacked Top anchoring and were vertically re-centered on maximization while inputs remained top-fixed. Only those eight anchors changed to Top|Left; seed-excluded Release build passed and focused layout tests passed 4/4. **P PASS:** unique database-free layout-test ZIP `CRM221-R5-SiteLayout-Repair-20261213-1000.zip` SHA-256 `3BFB1B8E…BA09` passed 319-entry/fresh-extraction audit and guarded schema-25 smoke/normal-close/postflight; the changed smoke profile was preserved and a distinct fresh VM-03 profile used. **A PASS:** actual 1680 × 1050, 1680 × 1002 work area, 96 DPI/100%, maximized VM-03 showed correct labels/rows/Site Notes/buttons; normal-close postflight passed.
+
+**B PASS:** second database-free successor added only Form1 `WindowState=Maximized`; standard Restore/resizing remain, Release build passed, and focused combined tests passed 5/5. **C PASS / final close pending:** combined database-free ZIP `Z:\CRM221-R5-Test-Zips\CRM221-R5-SiteLayout-Maximized-20261213-1025.zip`, 56,579,683 bytes, SHA-256 `46B431CE091BB7CE2DB284DEEBF148A41E43EEBE4A019A5D8813C2333D4DF924`, passed 319-entry/fresh-extraction audit. Fresh combined smoke started already maximized with correct layout and passed normal-close postflight. Separate fresh final profile passed all schema/integrity/FK/hash/sidecar/helper/binary/ZIP/display gates; exactly one responsive combined CRM is **OPEN and maximized** for Rob's visual-only review (PID 12316 at verification). Final close/postflight is **PENDING Rob's normal close**.
+
+Do not Save/Delete records, use email/carrier/Graph, start another CRM, access `Z:\CRM.sqlite`, or use this test build for daily work. VM-04, VM-06, 125%/150%, other resolutions, release/daily-use approval, merge/deployment/source promotion and the historical 1920 × 1200 result remain unchanged/out of scope. No protected record or external action occurred. **Terminal STOP; leave CRM open for Rob.**
+
+---
+
 # December 13, 2026 — NEW AUTHORIZED R5 TARGETED SITE LAYOUT REPAIR → VM-03 → CONDITIONAL MAXIMIZED STARTUP → FINAL VISUAL SESSION
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING. HANDOFF PREPARED; CODEX NOT YET LAUNCHED. CRM NOT OPEN.
