@@ -1,3 +1,13 @@
+# December 13, 2026 — NEXT: PREPARE NEW WORK-PC ACCEPTANCE ZIP WITH WRITTEN TEST PLAN
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING; NEW DOCUMENTATION-ONLY PACKAGING ASSIGNMENT, NOT YET EXECUTED
+
+Rob requests a distinct test ZIP for December 14 containing the **exact latest proven CRM 22.1 R5 application payload** and an editable written work-PC acceptance test plan. The 14:20 audited ZIP already includes the accepted December 13 visual corrections. Later VM-04/functional testing used it **unchanged**; the small Site label-spacing adjustment remains deferred and is **not** included. Codex must independently reconcile source/package ancestry and all approved changes; if any source edit newer than the audited ZIP is found, STOP for Rob rather than blindly copying an older binary or silently rebuilding. Scope is only repackage the exact proven binaries plus a Word test plan/readme/checklist/manifest, verify new ZIP integrity, publish BLOCKED outcome, STOP. Actual work-PC database/launcher safety and explicit READY decision remain outstanding. CRM 22.0 remains daily.
+
+**Controlling preparation handoff:** [Project](<https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-workpc-testzip-and-testplan-preparation-handoff.md>) · [Shared mirror](<https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-13-CRM221-R5-workpc-testzip-and-testplan-preparation-handoff.md>). **Rob's ordinary new Codex instruction is still required; documentation does not start Codex.**
+
+---
+
 # December 13, 2026 — VM-04, BOTH FORM-CLOSE PATHS AND BOUNDED FUNCTIONAL GATE PASS; DAILY USE STILL BLOCKED
 
 ## GATED VALIDATION COMPLETE — TERMINAL STOP FOR ROB; NO CRM OPEN; CRM 22.0 REMAINS DAILY
