@@ -1,3 +1,13 @@
+# December 13, 2026 — NEXT: HOME-VM CRM 22.0 / 22.1 R5 CONCURRENT-LAUNCH COMPATIBILITY CHECK
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING; CODEx HANDOFF PUBLISHED, NOT EXECUTED
+
+Rob requests a **narrow, before-Monday home-VM compatibility check**: can an existing safe isolated 22.0 executable and the exact, guarded R5 22.1 package run at the same time for UI comparison? Historical older-build coexistence is not current evidence. **No daily 22.0 executable or customer/master/Z: database may be used.** Codex must first inspect the actual byte-verified guard and prove both fictional/disposable database and settings/output/integration routes are independent; if the guard forbids other CRM processes or any role cannot be safely isolated, STOP — BLOCKED, identify the exact condition and propose a minimal future fix. Only a fully requalified, unchanged-script, fully disabled-integration home-VM test may attempt two windows, with no edits and full close/postflight. No guard bypass, source changes, build, ZIP, deployment, DB migration, or autonomous remedy.
+
+**New controlling assignment:** [Project](<https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-homevm-220-221-coexistence-gated-handoff.md>) · [Shared mirror](<https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-13-CRM221-R5-homevm-220-221-coexistence-gated-handoff.md>). It takes **execution priority** over the already published work-PC test-ZIP + DOCX packaging handoff, which remains separate and pending. **Publishing this handoff does not run Codex; Rob still sends his normal launch instruction.** Even an observed home-VM PASS does not qualify the physical work PC; CRM 22.0 remains daily.
+
+---
+
 # December 13, 2026 — ROB CLARIFIES PAST PARALLEL CRM USE AND SAME-NAME BOX-ORDER TEST
 
 ## STILL BLOCKED — NOT READY FOR HANDS-ON TESTING; HISTORICAL EXPERIENCE IS NOT CURRENT SESSION QUALIFICATION
