@@ -1,3 +1,13 @@
+# December 13, 2026 — ROB CLARIFIES PAST PARALLEL CRM USE AND SAME-NAME BOX-ORDER TEST
+
+## STILL BLOCKED — NOT READY FOR HANDS-ON TESTING; HISTORICAL EXPERIENCE IS NOT CURRENT SESSION QUALIFICATION
+
+Rob confirms that older CRM 22.0 and 22.1 versions previously ran side by side for UI comparison. He prefers side-by-side R5 validation but does **not** want to share live data or risk actual order files. Verify whether today's guarded launcher permits safe concurrent use of the current R5 on the actual work PC; do not bypass a no-CRM-running guard or share DB/settings/outputs. Use the sequential fallback until safely cleared. The written DOCX plan shall now explicitly include **WP-02B**: test same-name Excel box-order form replacement only with fictional data, separate disposable output folder and completely disabled external integrations. Current branch source shows `File.Replace` on an existing destination; this remains **UNVERIFIED in the current exact packaged UI workflow**. No live forms should be overwritten. No new ZIP has been built yet; Rob's normal Codex launch is still required. CRM 22.0 remains daily.
+
+**Controlling updated handoff:** [Project](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-workpc-testzip-and-testplan-preparation-handoff.md) · [Shared mirror](https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-13-CRM221-R5-workpc-testzip-and-testplan-preparation-handoff.md).
+
+---
+
 # December 13, 2026 — ADDENDUM: ROB'S PROPOSED CRM 22.0/22.1 COMPARATIVE DAILY-WORK TEST
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING; SIMULTANEOUS LAUNCH NOT YET CLEARED
