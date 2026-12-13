@@ -1,3 +1,13 @@
+# December 13, 2026 — R5 RECOVERY PASS; VM-03 FAIL AT 1680 × 1050 / 100%; CRM NOT OPEN
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING; STOP FOR ROB/PRIYA REVIEW
+
+**Completed assignment:** `CRM221-R5-STARTUP-RECOVERY-CONDITIONAL-VM03-20261213`. Recovery R0 proved the earlier six incident sidecars came from the pre-helper plain `sqlite3 -readonly` three-role diagnostic against WAL-mode files, not from CRM; disposable reproduction matched their exact type sizes/hashes, and the launcher guard had stopped before `Process.Start`. Incident evidence remains preserved. Recovery R1 prepared a restricted new schema-25 profile from the authorized clean local source with the unchanged corrected package. Recovery R2 produced an exact responsive CRM window, normal UI close and clean zero-process/no-sidecar/unchanged-source/contained postflight. A later table-comparison diagnostic recreated sidecars on that profile, so its READY was invalidated and preserved; a final clean profile used immutable-only checks.
+
+**VM-03 FAIL:** actual **1680 × 1050**, working area **1680 × 1002**, **96 DPI / 100%**, maximized. Date controls were approximately 127 pixels wide, but Last Follow Up/Pickup/Ship Label labels were displaced below their controls; Receiving/Preferred Carrier/Posters Sent and Last Box Order/Last Return occupied conflicting rows; Site Notes encroached on the displaced lower row. CRM closed normally and final postflight passed with zero CRM/GoGreen processes, no sidecars, unchanged protected source roles, integrity/FK PASS, contained disabled integrations, and no record/external action. **Stages B/C NOT RUN; no source change, new ZIP, final smoke, or open review session. CRM NOT OPEN.** [Sanitized project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-startup-recovery-vm03-result.md). Historical 1920 × 1200 / 100% VM-03 FAIL remains; other PASS/deferrals remain unchanged. Further work requires new Rob/Priya authorization. Terminal STOP.
+
+---
+
 # December 13, 2026 — NEXT CRM R5 RECOVERY-FIRST ASSIGNMENT; PREVIOUS BLOCK PERSISTS
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING; CODEX NEW LAUNCH REQUIRED
