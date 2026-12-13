@@ -1,3 +1,11 @@
+# December 13, 2026 — ROB AUTHORIZES FICTIONAL CRM 22.0 TEST LAUNCHER QUALIFICATION
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING (TWO-PROCESS SESSION); CODEX NOT YET RUN
+
+Rob authorized a narrow follow-up to [CRM 22.0/22.1 coexistence blocked Gate A](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-homevm-220-221-coexistence-gated-result.md): prepare and verify a **new, isolated test-only CRM 22.0/Test22 launcher** accepting the previously verified fictional schema-24 fixture instead of the protected comparison database. Retain immutable verified binaries, original guarded launcher, zero-process safety, separate DB/source/settings/log/backup/output/profile/temp routes and inactive integrations; all actual checks required. A **single isolated 22.0-only read-only smoke** is conditional on independently established READY. No 22.1 launch and no coexistence Gate B under this approval; later explicit authorization is required. No operational CRM/DB, original code/launcher, source promotion, release or external action. The independent work-PC ZIP/DOCX package remains pending. **Published controlling handoff:** [project](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm220-fictional-schema24-launcher-qualification-handoff.md) · [byte-identical shared mirror](https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-13-CRM220-fictional-schema24-launcher-qualification-handoff.md). Rob's standard Codex instruction is still required. Two-version testing **BLOCKED — NOT READY FOR HANDS-ON TESTING**; CRM 22.0 remains daily.
+
+---
+
 # December 13, 2026 — HOME-VM 22.0 / 22.1 R5 COEXISTENCE GATE A BLOCKED
 
 ## BLOCKED — GATE B NOT RUN; NO CRM LAUNCHED; STOP FOR ROB
