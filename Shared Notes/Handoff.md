@@ -1,3 +1,13 @@
+# December 13, 2026 — ROB ACCEPTS R5 VISUAL REVIEW WITH MINOR LABEL-SPACING DEFERRAL; VM-04 NEXT
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING (VM-04 OR DAILY USE); NEW CONTROLLED HANDOFF PUBLISHED, CODEX NOT LAUNCHED
+
+Rob reports that the current CRM R5 visual layout is acceptable to move to functional validation; he will optionally nudge the Site date/dropdown labels closer to their associated controls later in Visual Studio Designer. **That possible future Designer edit is not in the tested ZIP and, if made, needs its own rebuild/requalification before release.** Rob reports he **closed the exact visual review CRM window normally**. This is Rob's observation, **not independent verification of its final close / SQLite / process / hash / sidecar postflight**, which remains Gate 0 of the next assignment. No new CRM launch or data write may proceed until that postflight passes.
+
+**Controlling next Codex assignment (prepared, NOT executed):** [CRM 22.1 R5 VM-04 Save/Cancel → form-close crash regression → bounded functional acceptance](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-vm04-functional-stability-gated-handoff.md); [shared complete mirror](https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-13-CRM221-R5-vm04-functional-stability-gated-handoff.md). First reconcile and verify final review-session closure/postflight; then independently qualify a separate disposable schema-25 write-test session and test Cancel/Save with strictly limited writes; only upon PASS run the historical Settings/Monthly Draft Creator exit-crash regression and then bounded functional checks. Every new package/session must clearly state **READY FOR HANDS-ON TESTING** only after the exact required prerequisites pass, or **BLOCKED — NOT READY FOR HANDS-ON TESTING** with exact missing checks and owners. The previous 319/319 ZIP audit and visual-only READY do **not** establish VM-04 write-test readiness. Do not access `Z:\CRM.sqlite`, USB/master/operational DB, or enable Graph/email/carrier actions; no autonomous fixes, source promotions, merges or deployments. VM-06 and 125%/150% remain deferred. Actual work-PC geometry, persistence, crash-free stability and essential functions must be independently accepted before any restricted December 14 daily-use decision. **CRM 22.0 remains daily** and Codex must receive Rob's ordinary new launch instruction; this documentation alone does not launch it.
+
+---
+
 # December 13, 2026 — VISUAL ALIGNMENT REFINEMENT PASSES AT 1680 × 1050 / 100%; CRM OPEN
 
 ## READY FOR ROB'S VISUAL-ONLY REVIEW — EXACT FINAL SESSION; RELEASE/DAILY USE STILL BLOCKED
