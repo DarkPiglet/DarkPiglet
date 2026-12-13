@@ -1,0 +1,62 @@
+# CRM 22.1 R5 — conditional VM-03 retest, then maximized-startup source change only if PASS
+
+**Assignment:** `CRM221-R5-VM03-CONDITIONAL-MAXIMIZED-STARTUP-20261213`  
+**Prepared:** December 13, 2026 (America/Los_Angeles)  
+**Target:** Rob's **existing** Codex project `CRM-22.1-R5-Layout-Fixes`, repository `DarkPiglet/Weekly-Logger-Search-Application`, branch `crm-22.1-r5-manual-layout-fixes`.  
+**Status at preparation: BLOCKED — NOT READY FOR HANDS-ON TESTING as an accepted test package.** The existing exact extraction/private runtime was previously **READY FOR HANDS-ON TESTING (runtime only)**, but the prior completed assignment stopped; reverify exact readiness for this one authorized VM-03 launch. **PREPARED / NOT EXECUTED. No VM-03 result, source change, package, or release is implied by publication.**
+
+## 1. Controlling decision and precedence
+
+Rob authorizes a **single new conditional two-stage assignment** so Codex need not stop between a passing VM-03 retest and the next planned small application change. This handoff **supersedes** the previously prepared [VM-03-only handoff](docs/investigations/2026-12-13-crm221-r5-vm03-original-resolution-100pct-retest-handoff.md) *for this next launch*. It preserves that document as historical evidence. Its stage-1 restrictions remain in force; its previous unconditional STOP and prohibition on any future code change are replaced **only** by the precise, pass-gated Stage B below. No implicit approval of any other activity.
+
+**Stage A:** rerun **only VM-03** on the exact existing corrected ZIP using the restored Windows VM at **1680 × 1050 / 100% (96 DPI)**, and the existing guarded private database roles. Rob reports those settings are already restored; Codex shall **read-only verify** actual settings and **shall not change scaling/resolution**. Maximize the CRM window on its current monitor for the test without changing startup behavior.
+
+**Stage B — conditional, without a second Rob prompt or Codex launch:** **if and only if** Stage A produces an evidence-backed **PASS**, has completed normal application close and all postflight hash/containment checks pass, prepare an **isolated, database-free source-only change to make CRM's main form start maximized by default on its own monitor**, and run only focused fixture-independent build/tests for that source change. If Stage A is FAIL, BLOCKED, NOT RUN, or safety evidence is incomplete, **do not begin Stage B**. Report and STOP. Stage B completion also STOPs for Rob/Priya review.
+
+Rob's eventual subjective visual acceptance, new test packaging/launch of a changed build, and VM-04 Save/Cancel persistence work are **not** authorized by this handoff. No source changes may be made *before* the Stage A PASS.
+
+## 2. Required authority, identity, evidence, safety
+
+Before operations read this controlling assignment and applicable repository `AGENTS.md`, project `HANDOFF.md`, shared `DarkPiglet/DarkPiglet:main/Shared Notes/Handoff.md`, and approved development governance. Verify actual Windows execution identity, branch and relevant state. Keep original and changed states separately identifiable; treat customer-derived profiles as protected despite their test role.
+
+**Exact unchanged Stage A target:** `Z:\CRM221-R5-Test-Zips\CRM221-R5-HomeVM-Test-CorrectedLayout-20261213-060916-45dd57a2.zip`, 56,581,748 bytes; SHA-256 `7E0F4A1F244F3F704B0DDB0358C6E519646880C28EDF1B96CDE0F7C5423CCBEA`. Use *only* its previously verified exact extraction and its unchanged packaged launcher, existing private READY status/one-step helper, and pinned private role identities. No source edit, ZIP re-extraction or rebuild before this actual VM-03. The previously observed private source/baseline/working role hash is `951D10169EA8288053E3C1E6DE990507965F8CCE263009403D7B2F749BD4C6AE` for each distinct role; these values are evidence requiring current preflight verification, not authority to assume a match.
+
+Guarded runtime preflight shall verify the correct helper/extraction/application hashes, private paths and roles, restricted ACLs, schema-25 compatibility and prior integrity provenance, permissions, exact accepted role hashes, non-reparse/isolation, no sidecars/locks/unexpected processes, contained settings/logs/backup routes, disabled Graph/email/carrier and other external integrations. Retain the existing proven **process-local PowerShell Utility / Get-FileHash correction** and every launcher guard. Source `Z:\CRM.sqlite` remains a **protected customer-derived test copy**; do not reopen, copy, migrate or modify it. CRM 22.0 and operational/master DBs are outside scope. No database-record Save, Delete, Edit, schema migration or DB rebaseline.
+
+An ordinary contained launch creates only previously allowed private logs/settings/cache/backup/transient sidecars. Customer names, screenshots, private paths/helper details and data may not be published. No additional broad safety investigation, second startup smoke, framework development or scope expansion.
+
+## 3. Stage A — exactly VM-03, actual VM display
+
+1. **Verify without changing** Windows resolution **1680 × 1050** and scaling **100% / 96 DPI**. Do not assume prior 1920 × 1200 settings are still active, and do not attempt unsupported DPI-control work. If either cannot be verified or does not match, report **VM-03 BLOCKED/NOT RUN** and STOP before launch. Record actual setting evidence privately.
+2. After all existing launcher/private-profile gates pass, launch **the unchanged corrected package once** via the pinned guarded helper; confirm responsive CRM. Maximize the main window **on that monitor using normal UI**; this changes only the current session's window state. Navigate non-destructively to Site Information.
+3. Examine the five peer date controls (Last Pickup, Last Ship Label, Posters Sent, Last Box Order, Last Return) compared with Last Follow Up's approximately 128-logical-pixel reference; verify respective labels, Receiving/Preferred Carrier dropdowns, Site Notes and surrounding buttons have no overlap, clipping or incorrect row displacement. Record actual rendered widths, positions, window bounds and private screenshots where useful.
+4. Close CRM **normally**, never forcefully; verify no CRM/GoGreen process, no final sidecars or changed baseline/source/working hashes, and no external effect. Distinguish layout FAIL from safety/launch BLOCKED.
+5. **PASS** only if the actual maximized 1680 × 1050/100% geometry and labels are acceptable by objective checks *and* all guards and postflight succeed. **FAIL** on an observed layout defect. **BLOCKED / NOT RUN** on a prerequisite/launch obstacle. If uncertain, do not promote an inconclusive result to PASS; report and STOP.
+
+The previous **VM-03 FAIL at actual 1920 × 1200 / 100%** remains a distinct valid failure. A Stage A PASS at 1680 × 1050 does not prove that other resolutions work, or prove the root cause of the earlier failure. Stage A must publish/safely retain its findings even if Stage B later fails.
+
+## 4. Stage B — only if VM-03 PASS and postflight clean
+
+**Goal:** make the CRM **main window open maximized by default**, using standard WinForms behavior on the monitor containing its launch window, not a desktop-spanning full-screen/kiosk mode. **This is a startup-default-only change.** Do **not** disable restore/resizing, alter FormBorderStyle, remove the title bar, enforce always-maximized, relocate other forms, lock Windows display settings, redesign responsive layouts, or modify any additional application behavior. Those are separate choices not covered by this minimal follow-on.
+
+- Select the already preserved **database-free corrected R5 source candidate** corresponding to the existing corrected ZIP (e.g. `CRM221-R5-Targeted-Layout-Followup-20261213`), **independently verify its lineage and known corrected anchor/content hashes**. Do not equate a different development branch state with the ZIP without evidence. If the exact source cannot be proven, mark **Stage B BLOCKED**, retain Stage A PASS, and STOP rather than patching a guessed version.
+- Prepare a **new named isolated, non-Git, database-free successor** without overwriting the preserved input or Dev-owned/protected checkout. Keep the changes to the smallest reliable main-form startup window-state setting: prefer supported WinForms Designer/property or main-form initialization semantics after verifying existing behavior. Avoid duplicate/competing assignments, persisted state overrides and unrelated reorganization. Preserve all five corrected date anchors, other UI controls and business logic.
+- Run a **seed-excluded/offline build** and **focused fixture-independent checks** of the changed startup behavior and existing Site layout/anchor behavior. Existing tests should be reused where sufficient; add or adjust only narrowly justified automated regression coverage in the isolated candidate. Log exact files/diff, source lineage, test counts, warnings, errors and any limitations.
+- **No new ZIP, new launcher, private-helper edits, new database fixture, fresh runtime launch of the changed binary, source branch merge/promotion, daily-use deployment or installation**. Therefore any source-only Stage B PASS means **candidate build/test PASS**, **not** a new runtime READY or visual acceptance. A later separate authorized packaging/guarded runtime/visual check of the changed candidate will still be necessary.
+- A Stage B failure is not retroactively a Stage A failure. Record the distinction and STOP. No unauthorized repair, additional scaling sweep or automated release.
+
+## 5. Explicitly out of scope and completion evidence
+
+**VM-01, VM-02, VM-05:** preserve earlier **PASS**; do not rerun. **VM-04:** **DEFERRED/NOT RUN**, because Save/Cancel touches a protected customer-derived working role and its hash-pinned helper; *no write authority is granted*. **VM-06 / 125% / 150%:** **DEFERRED / NOT RUN for this iteration**, not passed. **1920 × 1200:** do not change the VM to retest it. No live Graph/email/Outlook, carrier/shipping, order/export workflows, credentials, CRM 22.0 changes, production or protected database changes, new package, release or deployment.
+
+Report independently:
+- Stage A **VM-03 PASS/FAIL/BLOCKED**, observed resolution/scaling, actual site date/label/Site Notes geometry, private evidence and pre/post runtime controls.
+- Stage B **NOT AUTHORIZED TO RUN (because Stage A did not PASS)**, or **source-only PASS/FAIL/BLOCKED** with exact isolated candidate provenance, one small startup-default change, focused build/test counts, and **changed build runtime NOT RUN**.
+- Current handoff readiness: previously proven exact private extraction may remain **READY FOR HANDS-ON TESTING (runtime only)** if current checks actually pass; **any new source-only candidate is NOT READY FOR HANDS-ON TESTING without new packaging/runtime prerequisites**; corrected package overall **BLOCKED for release/daily-use acceptance** until separate Rob review.
+- Outstanding human visual acceptance and further separate decision on the next package and VM-04. Do not invite Rob to deploy the source-only candidate or treat Stage A success as automatic release.
+
+Publish a dated sanitized result and update project `HANDOFF.md` plus authoritative shared `DarkPiglet/DarkPiglet:main/Shared Notes/Handoff.md`, then independently fetch the remote records and verify exact scope/results. Maintain protected detail privately. **Terminal STOP for Rob/Priya review after Stage A failure/block or Stage B completion.** This is a **prepared handoff, not a Codex launch**; Rob's usual **one** new Codex instruction starts the conditional assignment. A Stage A PASS automatically authorizes proceeding to Stage B **in the same active run**, without another Rob permission prompt; an earlier terminal STOP cannot be restarted by this publication.
+
+## 6. Iterative preparation review
+
+Reconciled this new conditional authority against the previous VM-03-only assignment, latest completed runtime evidence, prior source lineage, all fixed hash/path and protected-data restrictions, published governance, daily-use target and STOP rules. Eliminated the conflicting notion that Stage A's conditional PASS would still require an interim STOP. Reviewed test truth, source-only versus runtime claims, guard preservation, scope, maintenance benefit and risk, human judgment, and no implicit authorization of VM-04 or a package. Final pass: no further meaningful improvements identified.
