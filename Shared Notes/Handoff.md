@@ -1,3 +1,13 @@
+# December 13, 2026 — BUILD/PACKAGE PASS; CORRECTED-LAYOUT TEST ZIP PUBLISHED; LAUNCH BLOCKED; STOP
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING
+
+Assignment `CRM221-R5-CORRECTED-LAYOUT-TESTZIP-READINESS-20261213` completed. Exact database-free corrected candidate copied 462/462 into a fresh non-Git stage with zero hash mismatches; contained seed-free/symbol-free Release build passed with 0 warnings/errors and the current corrected slice passed **21/21** against nonexistent DB routes. Both published application DLLs are reproducible-only and have zero protected-path matches. [Sanitized shared result](2026-12-13-CRM221-R5-corrected-layout-testzip-readiness-result.md). [Full project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-corrected-layout-testzip-readiness-result.md). Project documentation commit: `ee9e84021087db00576eeb1294c9485dc505d138`.
+
+Published TEST ZIP: `Z:\CRM221-R5-Test-Zips\CRM221-R5-HomeVM-Test-CorrectedLayout-20261213-060916-45dd57a2.zip`, 56,581,748 bytes, SHA-256 `7E0F4A1F244F3F704B0DDB0358C6E519646880C28EDF1B96CDE0F7C5423CCBEA`. Completed audit passed 319 entries and fresh extraction matched 319/319 hashes; the prior ZIP remains unchanged. The launcher parsed and failed closed on missing DB with exit 1, zero files and no CRM process. Launch is blocked because no authorized fictional/disposable schema-25 profile exists and the older protected private profile/helper cannot be reused. No DB or live action occurred. Historical matrix remains **3 PASS / 2 FAIL / 1 DEFERRED**; VM-03/VM-06 are NOT RUN for this ZIP and 150% remains NOT RUN. **STOP for Rob/Priya review; do not launch until a later exact READY record.**
+
+---
+
 # December 13, 2026 — NEXT CRM R5 CORRECTED-LAYOUT TEST ZIP HANDOFF PREPARED; NO NEW PACKAGE READY
 
 Rob approved the narrow next Codex assignment `CRM221-R5-CORRECTED-LAYOUT-TESTZIP-READINESS-20261213` in `CRM-22.1-R5-Layout-Fixes` on `DarkPiglet/Weekly-Logger-Search-Application:crm-22.1-r5-manual-layout-fixes`. Prepare one verified unique DB-free guarded Windows test ZIP from the **exact non-Git five-anchor-fix** candidate `CRM221-R5-Targeted-Layout-Followup-20261213`, with full seed-free build/test, DLL path-scan, completed-archive and fresh-extraction audits, and distinct **READY FOR HANDS-ON TESTING** or **BLOCKED** launch-status reporting. **Controlling handoff:** [shared full mirror](2026-12-13-CRM221-R5-corrected-layout-testzip-readiness-handoff.md); [project source](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-corrected-layout-testzip-readiness-handoff.md).
