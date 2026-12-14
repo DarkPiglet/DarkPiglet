@@ -1,3 +1,5 @@
+**BLOCKED — NOT READY FOR HANDS-ON TESTING. Preparation assignment only. No launch or daily-use approval.**
+
 # CRM 22.1 R5 — December 14 work-PC test ZIP and written acceptance plan
 
 ## December 13, 2026 — Rob's final priority decision: Monday sequential testing
@@ -11,8 +13,6 @@
 **Keep scope lean:** Reconcile the approved 14:20 R5 payload and all December 13 changes, prepare a unique **documentation-only repackaged** ZIP to `Z:\CRM221-R5-Test-Zips\` and the in-ZIP DOCX/README, verify all identities/hashes, and report the result. Preserve WP-02B as a clearly conditional, fictional-data-only test. Do not start CRM, contact integrations, rewrite any code/script, promote a release, or run home coexistence tests. Hand off for Rob's review and the separate physical work-PC safety gate.
 
 ---
-
-**BLOCKED — NOT READY FOR HANDS-ON TESTING. Preparation assignment only. No launch or daily-use approval.**
 
 **Assignment:** `CRM221-R5-WORKPC-TESTZIP-TESTPLAN-PREP-20261213`  
 **Authorized by:** Rob, December 13, 2026: prepare a *new, separately identified* ZIP for Monday's physical work-computer acceptance; include the written test plan inside the ZIP, so Rob can follow it without remembering verbal prompts. Preserve **all actually approved and verified December 13 changes**. Rob will supply his ordinary Codex execution instruction separately.  
