@@ -1,6 +1,8 @@
 # CRM 22.1 R5 — Combined USB launcher qualification and acceptance-plan reconciliation
 **Prepared:** December 13, 2026 (Pacific)  
-**Status: BLOCKED — NOT READY FOR HANDS-ON TESTING. PROPOSED FOLLOW-UP ONLY — NOT YET AUTHORIZED TO EXECUTE.**
+**Status update: EXECUTED UNDER ROB'S DECEMBER 13 AUTHORIZATION; COMPLETE WITH BLOCKED RESULT. TERMINAL STOP FOR ROB/PRIYA.** Rob expressly prohibited launcher modification and new ZIP creation. The project-only nonlaunching helper and exact-v2 DOCX audit are complete; launcher `632A19B2...B094`, v2 ZIP `ECDD17D6...9B5D`, DOCX `C4574F5D...3F82`, and application bytes remain unchanged. The current launcher still fails child profile/temp containment and pre-write process-order gates, while physical USB/work-PC results remain intentionally `NOT VERIFIED`. See the [detailed project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-combined-usb-helper-and-acceptance-audit-result.md). No hands-on testing is authorized.
+
+**Original proposal below is retained as the execution specification and audit trail.**
 
 ## Scope and evidence
 Codex completed the narrow USB-prelaunch investigation at 20:26 PST. The verified v2 ZIP and database pair remain unchanged. The inspected launcher inherits `APPDATA`, `LOCALAPPDATA`, `USERPROFILE`, `TEMP`, and `TMP` from its parent; a nonlaunching `ProcessStartInfo` probe confirmed all five retain paths outside the intended USB test root. Existing DB/settings/log/output containment and explicit Graph/carrier disable controls do **not** prove child credential/cache/default-route isolation. The original launcher also lacks physical USB filesystem/ACL validation, source read-only enforcement, and pre-preparation existing-process refusal.
