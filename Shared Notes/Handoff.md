@@ -1,3 +1,13 @@
+# December 13, 2026 — SEQUENCED 22.0 → R5 COEXISTENCE STOPS AT C0
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING; NO CRM LAUNCHED
+
+Assignment `CRM220-221-HOMEVM-SEQUENCED-COEXISTENCE-20261213` completed the read-only C0 audit and stopped before C1. Exact 22.0/R5 launchers, binaries, R5 ZIP, separate schema-24/schema-25 database roles, hashes, integrity/FK, sidecars, reparse state, explicit settings/output routes and disabled integrations reverified. The blocker is the unchanged R5 guard: unlike the 22.0 guard, it neither assigns nor validates containment of `APPDATA`, `LOCALAPPDATA`, `USERPROFILE`, `TEMP` or `TMP`; all five effective inherited paths were outside the private R5 root. The controlling handoff requires those routes and token/cache/default-path fallbacks contained before launch. No existing qualified wrapper meets that gate, and no unapproved environment workaround was invented.
+
+C0 **BLOCKED**; C1, C2 runtime and C3 **NOT RUN**. Static C2 ordering did pass: the 22.0 guard's process refusal precedes every preparation/write/start action. No CRM/GoGreen process started; no application or external action occurred; no protected artifact changed; zero processes/sidecars remained. [Detailed project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm220-221-sequenced-coexistence-controlled-result.md). Rob/Priya must separately authorize and qualify an exact contained R5 process environment, or explicitly revise C0 after exact-package route audit. Work-PC ZIP/DOCX remains pending and unexecuted. CRM 22.0 remains daily. **STOP for Rob/Priya review.**
+
+---
+
 # December 13, 2026 — ROB AUTHORIZES ONE CONDITIONAL ISOLATED 22.0-FIRST / 22.1 R5 COEXISTENCE ATTEMPT
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING; CODEX NOT YET RUN
