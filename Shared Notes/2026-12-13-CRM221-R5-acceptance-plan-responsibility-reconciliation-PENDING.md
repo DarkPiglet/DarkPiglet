@@ -2,6 +2,8 @@
 **Prepared:** December 13, 2026 (Pacific)
 **Status: BLOCKED — NOT READY FOR HANDS-ON TESTING. REVIEW NOTE ONLY; NOT THE ACTIVE CODEX ASSIGNMENT.**
 
+> **December 13 evening update:** Codex's USB-prelaunch investigation has now finished. This responsibility review remains valid evidence, but the next proposed work has been consolidated into the [single combined launcher + acceptance-plan handoff](https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-13-CRM221-R5-combined-launcher-and-acceptance-followup-PENDING.md). The combined task is **PENDING Rob's authorization**; do not restart the completed USB investigation or treat this older note as an active assignment. Codex's lack of physical USB access is an intentional protection; USB proof is to be gathered with a qualified local checker on Rob's work PC.
+
 ## Why this note exists
 Rob requests an independent review of `CRM221-R5-WorkPC-Acceptance-TestPlan.docx` so that tomorrow's workplace testing does not ask him to repeat checks Codex has already proved, or require Rob to do technical preparation and scripted verification Codex should perform. Codex is **currently executing the earlier USB prelaunch qualification assignment**. **Do not interrupt, replace, or append to that running assignment.** When Codex reports, review its results first and combine any substantiated new work with this note into **one** narrow, separately authorized follow-up. This note is not permission to start another Codex job.
 
