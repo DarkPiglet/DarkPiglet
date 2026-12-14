@@ -1,3 +1,13 @@
+# December 13, 2026 — WORK-PC ZIP/DOCX PREPARATION BLOCKED BY MISSING DOCX RENDERER
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING; NO NEW ZIP WRITTEN TO Z:
+
+Assignment `CRM221-R5-WORKPC-TESTZIP-TESTPLAN-PREP-20261213` reconciled the exact 14:20 R5 payload and built a private local documentation candidate, but stopped before packaging. Provenance PASS: later VM-04 used the same unchanged ZIP, branch changes after the visual-result commit are documentation-only, and all 316 application/launcher files in the candidate match the audited extraction byte-for-byte. The candidate contains no database/seed/PDB/settings/log/backup/sidecar material and preserves exact EXE/DLL/guard hashes.
+
+The editable DOCX was structurally generated with every required work-PC case, but the mandatory renderer failed because no LibreOffice `soffice.exe` exists in the configured Windows runtime or checked installation paths. No page images were produced, so the document is NOT VISUALLY VERIFIED and cannot be delivered or placed in a final ZIP. No dependency was installed and validation was not bypassed. A complete local plain-text fallback candidate plus README/checklist/manifest is preserved for Rob/Priya's decision. [Detailed project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm221-r5-workpc-testzip-and-testplan-preparation-result.md). Final ZIP/hash/extraction audit **NOT RUN**; no proposed ZIP or checksum was written to `Z:`; zero CRM processes started. Rob/Priya must approve the text substitute or provide supported rendering and fresh continuation authority. Sequential mode and all physical work-PC readiness gates remain BLOCKED. CRM 22.0 remains daily. **STOP.**
+
+---
+
 # December 13, 2026 — MONDAY R5 WORK-PC PACKAGE PRIORITY; SEQUENTIAL ACCEPTANCE
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING; WORK-PC ZIP/DOCX NOT YET PREPARED
