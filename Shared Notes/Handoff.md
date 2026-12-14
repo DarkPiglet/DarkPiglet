@@ -1,3 +1,11 @@
+# December 13, 2026 — ROB AUTHORIZES ONE CONDITIONAL ISOLATED 22.0-FIRST / 22.1 R5 COEXISTENCE ATTEMPT
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING; CODEX NOT YET RUN
+
+Rob authorizes precisely one *conditional home-VM attempt*: byte-verify and safely launch the fictional isolated 22.0 first, verify a **second guarded 22.0 invocation refuses** while the first runs, then launch exact R5 only if separately verified schema-25 settings/database/output isolation and disabled integrations hold. This is not permission for bypasses, product edits, production data, customer actions, mass send/order, release/deployment or work-PC packaging. Prior qualification P0/P1 passed, P2 existing-process refusal was NOT VERIFIED and P3 was NOT RUN; those results do not change until new evidence exists. [Authoritative project handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm220-221-sequenced-coexistence-controlled-handoff.md) · [shared mirror](https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-13-CRM220-221-sequenced-coexistence-controlled-handoff.md). Rob must independently start Codex with normal instruction. Two-version session and Monday ZIP/DOCX still BLOCKED pending verified gates.
+
+---
+
 # December 13, 2026 — FICTIONAL CRM 22.0 TEST LAUNCHER QUALIFIED ONLY THROUGH PARTIAL P2
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING; P3 AND TWO-PROCESS GATE B NOT RUN
