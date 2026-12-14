@@ -1,3 +1,13 @@
+# December 13, 2026 — FICTIONAL CRM 22.0 TEST LAUNCHER QUALIFIED ONLY THROUGH PARTIAL P2
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING; P3 AND TWO-PROCESS GATE B NOT RUN
+
+Assignment `CRM220-FICTIONAL-S24-LAUNCHER-QUALIFY-20261213` created one separate test-only `a20` profile from the preserved exact-22.0 launcher, binaries and approved fictional schema-24 fixture. P0 and P1 passed. The new launcher is 8,853 bytes, SHA-256 `9C761614...4D92`; it accepts only the fictional fixture `0EFDF5FD...3C43A7`, enforces a read-only source versus writable working copy, preserves process/hash/sidecar/reparse/route guards and contains settings/log/backup/output/profile/temp with integrations inert. Nonlaunching positive preflight passed. Safely exercisable negative checks rejected wrong hash, sidecar, reparse ancestry, missing/writable source, read-only working DB, shared/unsafe routes and unauthorized `a21`; zero CRM/GoGreen processes started.
+
+P2 remains BLOCKED because the assignment forbids introducing a real CRM/sqlite/GoGreen process solely to test process refusal; that check is `NOT VERIFIED`. P3 therefore was NOT RUN; no UI opened and postflight retained zero processes, exact hashes, schema 24, integrity/FK, zero sidecars and no launch state. [Detailed project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-13-crm220-fictional-schema24-launcher-qualification-result.md). `TWO-PROCESS GATE B NOT RUN — NOT AUTHORIZED BY THIS TASK`. The work-PC ZIP/DOCX task, R5 launch, daily-use promotion, release, merge and deployment remain unexecuted/unauthorized. **STOP for Rob/Priya review.**
+
+---
+
 # December 13, 2026 — ROB AUTHORIZES FICTIONAL CRM 22.0 TEST LAUNCHER QUALIFICATION
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING (TWO-PROCESS SESSION); CODEX NOT YET RUN
