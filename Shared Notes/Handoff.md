@@ -1,3 +1,9 @@
+# December 13, 2026 — NEXT CODEX: DOCX VERIFICATION RECOVERY
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING; NEW INSTRUCTION PUBLISHED, NOT EXECUTED.** Rob authorized a narrow continuation of work-PC ZIP/DOCX preparation. First locate and compare the last actually visually verified DOCX workflow with the current runtime; reuse it if valid, or try at most two safe bounded alternatives. No plain-text substitution, installation, or verification bypass. Only after DOCX verification succeeds, finish the original documentation-only ZIP and full independent integrity audit. Preserve original binaries, launcher, ZIP, databases and daily CRM 22.0; no app launch, external action or deployment. Publish result and repeatable verification method, review continuously to no meaningful in-scope changes, then STOP. Physical work-PC isolation/preflight remains pending. [Controlling recovery handoff](https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-13-CRM221-R5-workpc-testzip-and-testplan-preparation-handoff.md). Rob starts Codex with his normal instruction.
+
+---
+
 # December 13, 2026 — WORK-PC ZIP/DOCX PREPARATION BLOCKED BY MISSING DOCX RENDERER
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING; NO NEW ZIP WRITTEN TO Z:
