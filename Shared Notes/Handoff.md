@@ -1,3 +1,9 @@
+# December 13, 2026 — NEXT CODEX: FINAL V3 CHECKER DELIVERY TO Z: (AUTHORIZED)
+
+**ONLY NEXT ASSIGNMENT — AUTHORIZED FOR NARROW STAGING. CRM 22.1 remains BLOCKED — NOT READY FOR HANDS-ON TESTING.** Read and execute [Final v3 checker staging assignment](2026-12-13-CRM221-R5-v3-checker-Z-staging-FINAL-CODEX-ASSIGNMENT.md) before older entries. Verify the existing v3 ZIP on Z: (do not rebuild), stage the exact already-qualified v3 nonlaunching session checker as a separate file alongside it, record hashes/checksum, provide short operator instructions, verify delivery, and STOP. No physical USB access, CRM launch, 22.0 impact, ZIP/app/DB changes, or broad investigation. Await Rob's actual USB/work-PC preflight and separate readiness review.
+
+---
+
 # December 13, 2026 — R5 LAUNCHER ISOLATION CORRECTED; V3 PUBLISHED
 
 **LAUNCHER QUALIFICATION PASS; PHYSICAL HANDS-ON READINESS REMAINS BLOCKED. TERMINAL STOP FOR ROB/PRIYA.** Rob explicitly authorized correcting the R5 launcher, including the five Windows environment variables and conflicting-process checks, while prohibiting CRM launch and physical USB access. Corrected launcher `D476A24C...A5A` refuses CRM/GoGreen/SQLite before preparation writes and again before CRM start, requires the source DB read-only, and assigns `APPDATA`, `LOCALAPPDATA`, `USERPROFILE`, `TEMP`, `TMP` beneath `TestRoot` while retaining existing database/path/output/integration guards. A benign contained child probe and 26/26 focused assertions passed without CRM; ApplicationData/LocalApplicationData/temp APIs resolved inside the test root. Windows' separate UserProfile known-folder remained OS-bound, but unchanged production source contains no use of that API.
