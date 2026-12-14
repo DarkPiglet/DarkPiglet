@@ -1,5 +1,17 @@
 # CRM 22.1 R5 — December 14 work-PC test ZIP and written acceptance plan
 
+## December 13, 2026 — Rob's final priority decision: Monday sequential testing
+
+**Current execution priority:** Perform THIS EXISTING authorized **work-PC test ZIP + editable DOCX acceptance plan preparation** now, upon Rob's normal Codex instruction. The separate home-VM simultaneous 22.0/22.1 investigation, including its blocked C0 route-containment test, is **DEFERRED** and is NOT a task to resume or finish first. This is a priority/documentation decision, not authorization for a new product build, a launcher change, a VM launch, or physical work-PC testing.
+
+**Monday's chosen workflow:** Rob uses operational CRM 22.0 for daily work, then **closes 22.0 completely**. Only if the exact work-PC 22.1 launch prerequisites are individually verified and the session is labeled **READY FOR HANDS-ON TESTING** may he launch the isolated 22.1 test package **via its qualified guarded script**, with a disposable schema-25 working database. No side-by-side operation, direct-EXE launch, shared writable database or user profile, production data copied into testing, external actions, or bypass of the process check. Update the DOCX's WP-00C with **SEQUENTIAL MODE SELECTED / CONCURRENT MODE NOT AUTHORIZED**, rather than assigning another coexistence investigation. For WP-02M, compare written observations from previous 22.0 work to safely equivalent isolated 22.1 actions when suitable disposable records exist; otherwise mark NOT RUN.
+
+**Known unresolved route issue:** The latest home coexistence C0 audit identified that the existing R5 launcher inherits `APPDATA`, `LOCALAPPDATA`, `USERPROFILE`, `TEMP`, and `TMP` outside its R5 private root. Sequential use does not itself prove those routes safe. The work-PC README/preflight must flag these five paths and any settings/token/cache/default-path fallback; recheck the exact intended work-PC configuration before a readiness decision. This is **not** a blanket prohibition on preparing a correctly labeled BLOCKED ZIP and DOCX, and is **not** authority to modify the pinned launcher or relax isolation. If an actual work-PC launch cannot be proven isolated, the result remains **BLOCKED — NOT READY FOR HANDS-ON TESTING**; state the exact unresolved check and owner.
+
+**Keep scope lean:** Reconcile the approved 14:20 R5 payload and all December 13 changes, prepare a unique **documentation-only repackaged** ZIP to `Z:\CRM221-R5-Test-Zips\` and the in-ZIP DOCX/README, verify all identities/hashes, and report the result. Preserve WP-02B as a clearly conditional, fictional-data-only test. Do not start CRM, contact integrations, rewrite any code/script, promote a release, or run home coexistence tests. Hand off for Rob's review and the separate physical work-PC safety gate.
+
+---
+
 **BLOCKED — NOT READY FOR HANDS-ON TESTING. Preparation assignment only. No launch or daily-use approval.**
 
 **Assignment:** `CRM221-R5-WORKPC-TESTZIP-TESTPLAN-PREP-20261213`  
