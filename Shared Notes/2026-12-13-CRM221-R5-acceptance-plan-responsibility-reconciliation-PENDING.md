@@ -36,3 +36,12 @@ Rob requests an independent review of `CRM221-R5-WorkPC-Acceptance-TestPlan.docx
 - [Currently executing USB prelaunch qualification assignment](https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-13-CRM221-R5-USB-extraction-and-preflight-handoff.md)
 
 **Next decision:** Wait for Codex's existing USB-review completion, then compare its real findings with this provisional map. Create a single narrow follow-up only if gaps are demonstrated. **This note stays pending and unexecuted.**
+
+
+## Independent continuous-improvement review — completed December 13, 2026
+**Review scope:** The *pending responsibility-reconciliation note*, not the final v2 DOCX, Codex's in-progress USB assignment, the test ZIP, or the actual work-PC readiness gate.
+
+- **First logic/evidence pass:** Reviewed every named case (WP-00/00C, 01, 02/02M/02B, 03/04, 05/06, 07) against the dated VM-04/package evidence and the authoritative plan specification. The note distinguishes previously proven VM behavior from still-unverified workplace behavior, and acknowledges the exact v2 DOCX has not been opened for independent substantive inspection.
+- **Second responsibility/efficiency pass:** Checked Codex-owned database/crypto/fixture/environment checks against the necessary human visual/workflow checks. Explicitly preserved the two independent form-close regressions and conditional fictional Excel replacement, without repeating 7/7 and 22/22 automated test suites or assuming VM results equal work-PC PASS.
+- **Third scope/safety and stop-condition pass:** Confirmed no intervention in the active Codex USB assignment, no premature ZIP/DOCX/launcher modification, no unapproved new v3 package, no process launch, no external sending/shipping, and no weakening of physical USB/work-PC readiness; stop for Rob's approval before any further implementation.
+- **Final iterative recheck:** No remaining meaningful wording, ownership, evidence, or scope corrections within this *provisional note* were found. **Loop complete for this note only.** Substantive review and any correction of the *actual* DOCX remain pending access to the exact v2 document and Codex's current completion report. **BLOCKED — NOT READY FOR HANDS-ON TESTING** is unchanged.
