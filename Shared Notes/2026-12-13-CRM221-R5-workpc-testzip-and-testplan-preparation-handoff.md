@@ -1,3 +1,19 @@
+**BLOCKED — NOT READY FOR HANDS-ON TESTING. Authorized DOCX recovery; Codex not yet run.**
+
+## December 13 — Next priority: bounded DOCX verification recovery
+
+Rob authorizes continuation of CRM221-R5-WORKPC-TESTZIP-TESTPLAN-PREP-20261213. Latest result: all 316 application/launcher files matched, DOCX structure passed, but visual verification stopped because soffice.exe was unavailable; no final ZIP was produced.
+
+1. Read AGENTS.md, current project/shared HANDOFFs, this assignment, and latest preparation result. Find the most recent genuinely successful Word test-plan generation AND visual-verification procedure. Identify its commands, paths, OS and evidence. Creation alone does not establish visual verification.
+2. Compare that proven procedure with the current runtime and identify what changed. Reuse it if it meets the existing visual gate. Otherwise try at most two safe, time-bounded alternatives. Do not install dependencies, bypass verification, or substitute plain text without new approval. If still blocked, document exact evidence and STOP.
+3. Only if DOCX verification passes, resume the original authorized packaging: complete editable test plan and README in a new uniquely named documentation-only ZIP on Z:\CRM221-R5-Test-Zips\; preserve all audited application and guarded launcher bytes; verify SHA-256, manifests, inventory, fresh extraction and independent Z: read-back. Preserve original ZIP.
+4. Publish sanitized completion and reusable DOCX verification method to project and shared handoffs; independently refetch, run bounded continuous-improvement review to no meaningful in-scope changes, and terminal STOP. Do not resume home-VM coexistence.
+
+No CRM source, executable, launcher, database, schema, process, external integration, deployment or release changes. Rob starts Codex separately with his normal instruction.
+
+README, completion report and direct handoff must lead with BLOCKED — NOT READY FOR HANDS-ON TESTING until actual physical work-PC prerequisites pass, including APPDATA, LOCALAPPDATA, USERPROFILE, TEMP, TMP, DB and output/settings isolation. Monday remains sequential: CRM 22.0 closed before isolated 22.1 test; 22.0 remains daily.
+
+---
 **BLOCKED — NOT READY FOR HANDS-ON TESTING. Preparation assignment only. No launch or daily-use approval.**
 
 # CRM 22.1 R5 — December 14 work-PC test ZIP and written acceptance plan
