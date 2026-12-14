@@ -1,3 +1,11 @@
+# December 13, 2026 — MONDAY R5 WORK-PC PACKAGE PRIORITY; SEQUENTIAL ACCEPTANCE
+
+## BLOCKED — NOT READY FOR HANDS-ON TESTING; WORK-PC ZIP/DOCX NOT YET PREPARED
+
+Rob chose the simpler **sequential Monday workflow**, not concurrent CRM comparison: complete normal work in daily CRM 22.0 and close it, then—**only after exact physical work-PC checks independently clear READY**—launch an isolated CRM 22.1 R5 test session via its approved guarded script and disposable schema-25 working DB. Pause the separate home-VM coexistence/launcher task; its C0 failure is not itself a reason to delay **documentation-only work-PC packaging**. Codex's **next** authorized task, when Rob provides his normal instruction, is the existing `CRM221-R5-WORKPC-TESTZIP-TESTPLAN-PREP-20261213` assignment: reconcile verified 14:20 R5 payload, prepare one distinct test ZIP on Z: with editable DOCX and clear README, verify manifests/checksums/contents, report and STOP. No rebuild, executable/launcher edit, shared production data, CRM launch, delivery to work PC, external action or daily-use promotion. The known R5 inheritance of `APPDATA`, `LOCALAPPDATA`, `USERPROFILE`, `TEMP`, `TMP` is a work-PC preflight risk to report/verify, not to bypass or silently ignore. WP-00C must record **SEQUENTIAL / CONCURRENT NOT AUTHORIZED**; other work-PC test gates, including synthetic same-name box-order WP-02B and both form-close cases, remain conditional on session readiness. A package is **BLOCKED** until actual work-PC isolation, hashes, DB integrity and safe-launch prerequisites pass. [Current controlling work-PC preparation handoff](https://github.com/DarkPiglet/DarkPiglet/blob/main/Shared%20Notes/2026-12-13-CRM221-R5-workpc-testzip-and-testplan-preparation-handoff.md). CRM 22.0 stays daily.
+
+---
+
 # December 13, 2026 — SEQUENCED 22.0 → R5 COEXISTENCE STOPS AT C0
 
 ## BLOCKED — NOT READY FOR HANDS-ON TESTING; NO CRM LAUNCHED
