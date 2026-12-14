@@ -8,6 +8,8 @@ Build a new versioned ZIP on approved Z: staging, preserving old ZIP. Include al
 
 **Readiness gate:** Work-PC transfer/session, ACLs, launcher host/parameters, source/working placement, profile/temp/settings/output containment, disabled integrations, and exact preflight still require verification on the work PC. Keep **BLOCKED — NOT READY FOR HANDS-ON TESTING** until all pass. CRM 22.0 stays daily; sequential testing only.
 
+**Independent continuous-improvement review complete (Dec 13):** Rechecked the assignment against the latest source/working schema-25 reuse report and verified v1 ZIP report. Iterative passes covered exact-hash provenance, launcher-path resolution, immutable source versus disposable working roles, archive manifest/extraction integrity, customer-data authorization, work-PC containment, stopping rather than guessing, scope control, and readiness wording. All required constraints are already explicit; subsequent pass found no meaningful in-scope changes. This reviews the *instructions*, not a newly built package. Codex may proceed only on receipt of Rob's normal instruction; no execution or hands-on readiness has been confirmed.
+
 ---
 
 # December 13, 2026 — VERIFIED SCHEMA-25 DATABASE REUSED; NO MIGRATION
