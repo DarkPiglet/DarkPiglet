@@ -1,5 +1,17 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 14, 2026 — Initial DRACI setup complete
+
+**PLANNING DOCUMENTS PUBLISHED; DRAFT ONLY. NO ACTIVE CODEX ASSIGNMENT.**
+
+The dedicated DRACI folder now contains this handoff, the [reusable retrospective framework draft](Retrospective-Analysis-Framework-DRAFT.md), and the [CRM-specific staged assignment draft](CRM-Retrospective-Assignment-DRAFT.md). The latter specifies a proposed Stage A (independent challenge of the framework and assignment; stop for Rob/Priya review) and Stage B (full read-only evidence-backed project retrospective after separately confirmed approval, milestone and scope). Both are draft proposals; neither is a controlling assignment. This establishes the remote GitHub exchange location and planned sequence; no separate repository is needed.
+
+Rob explicitly deferred reconciliation of the locally modified `Shared Notes/Handoff.md` after GitHub Desktop refused the pull. Preserve his local checkout unchanged; DRACI documentation is maintained through the remote repository until a safe local setup is separately agreed. No stash, discard, reset, pull or conflict resolution is requested. The local DRACI folder may remain empty; remote files are authoritative for planning, not authorization.
+
+Next: collaboratively refine the two drafts, then separately authorize Stage A if desired. Continue CRM acceptance as planned; tomorrow's testing, release and daily-use gates are unchanged. Begin Stage B only at an approved cutoff after 22.1 acceptance, merge and stabilization; January's live mass-email verification remains separate. No governance adoption, source edits, archiving, cleanup or branch deletion is authorized. No Codex run has started.
+
+---
+
 ## December 14, 2026 — Initial planning
 
 **DRAFT PREPARATION ONLY. NO ACTIVE CODEX ASSIGNMENT. NOT AUTHORIZED FOR RETROSPECTIVE EXECUTION.**
