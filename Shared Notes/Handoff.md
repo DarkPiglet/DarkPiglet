@@ -1,3 +1,15 @@
+# December 14, 2026 — CRM 22.1 R5 WORK-PC RESULTS / DECEMBER 15 PREPARATION COMPLETE
+
+**BLOCKED — NOT READY FOR ADDITIONAL HANDS-ON TESTING OR PRODUCTION CUTOVER. STOP FOR ROB/PRIYA REVIEW.** The authorized isolated preparation is complete on project branch `crm-22.1-r5-manual-layout-fixes`, commit `b98d6c0a172e69fd280f7803bd523fcfadbbfc64`. No CRM instance was launched, package rebuilt, production migration/cutover performed, live integration used, product code changed, or protected source modified.
+
+The exact v3 acceptance ledger is blank and does not map Rob's Tests 1–9 to WP IDs. The only truthful reconciliation is **REPORTED 8 PASS / 1 MIXED**; individual WP results and unrecorded physical USB/work-PC preflight gates remain `NOT VERIFIED`. The protected end-of-business `Z:\CRM.sqlite` remained exact at 3,121,152 bytes, schema 24, SHA-256 `97E329DABA2C55D6E7BB4911E8919D1DB9A11740DF18365EB764840B35781981`, integrity `ok`, zero foreign-key violations and no sidecars. Disposable online backup/restore and schema-24→25 migration passed; restore fingerprints matched the source and every preexisting-table fingerprint survived migration unchanged.
+
+Current exporter source is byte-identical to `origin/master`. Isolated current-source exports against the migrated end-of-day copy produced valid RCLog (636 data rows) and Recycle Agreement (161 data rows) workbooks with zero Office 2010/Microsoft 365 Open XML errors. Agreement rows matched the database exactly. The reported RCLog XML error was **not reproduced**; Z: contains only November 6 historical workbooks, not the failing December 14 artifact. Preserve the actual failing workbook, Excel repair log, exact 22.0/R5 binary hashes, destination path and whether the file preexisted before authorizing any fix.
+
+Order-form source and 12/12 focused tests prove approval silently replaces an existing same-site destination using rollback-protected `File.Replace`; cancel and locked replacement failure preserve prior output, but the approval dialog does not disclose replacement. Because the reported mixed result is not mapped to WP-02B, no speculative fix was made. Smallest next human work: map the primary ledger; preserve one real RCLog failure before retry; and, only after separately recorded physical preflight, use fictional data/integrations disabled/disposable output to verify same-name replacement disclosure, cancel, and locked-file retention. No submission or email. [Detailed project result](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/crm-22.1-r5-manual-layout-fixes/docs/investigations/2026-12-14-crm221-r5-workpc-results-dec15-preparation-result.md). **STOP for review.**
+
+---
+
 # December 14, 2026 — CRM 22.1 R5 Work-PC Results / December 15 Preparation (CURRENT ASSIGNMENT)
 
 **PREPARATION ONLY — NOT PRODUCTION CUTOVER AUTHORIZATION.** Rob's normal Codex instructions are unchanged. Read this assignment first, then current project AGENTS.md / HANDOFF.md and authoritative test evidence. Do not execute superseded December 13 staging tasks again.
