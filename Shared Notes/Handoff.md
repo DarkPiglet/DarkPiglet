@@ -1,3 +1,16 @@
+# December 14, 2026 — RCLOG EXPORT EVIDENCE ATTRIBUTION CORRECTION (CONTROLLING; LOOP-REVIEWED)
+
+**DOCUMENTATION CORRECTION ONLY — NO NEW CODEX EXECUTION AUTHORIZATION. STOP FOR ROB/PRIYA REVIEW.** Rob clarified that the RCLog Excel XML/structure failure was established as a user observation in CRM 22.0; it had not been established in CRM 22.1 R5. The root cause remains undetermined.
+
+- **CRM 22.0:** User-observed failure; Codex has not independently reproduced the failure using the exact work-PC executable and failing workbook.
+- **CRM 22.1 R5:** Failure remains **UNCONFIRMED**; the exact work-PC R5 binary has not been tested in the controlled reproduction. Do not present the earlier attribution to both versions as a verified R5 failure, or infer that R5 is free of the issue.
+- **Controlled reproduction:** The current repository prebuilt export path passed both isolated runs (636 RCLog rows, zero Open XML errors, identical outputs, protected exchange database unchanged). This is evidence for the exercised path only; exact 22.0, exact work-PC R5 and native Excel UI were **NOT RUN**. It is not evidence of a fix.
+- **Disposition:** Root cause **NOT VERIFIED**. Retain for investigation; preserve the actual failing workbook/repair log, exact binary hashes, destination and preexistence state before any further authorized retry. No speculative exporter changes.
+
+This correction supersedes the version-attribution wording in the December 14 RCLog controlled-reproduction assignment, work-PC preparation assignment, and corresponding project reports. The original entries and technical results remain intact as historical evidence; their prior statements attributing the observation to both versions must not be carried forward as established facts. No previously completed assignment is reopened. Existing readiness, database protection, release and cutover restrictions remain unchanged. No source, database, package or project report is changed by this documentation correction.
+
+---
+
 # December 14, 2026 — RCLOG EXPORT CONTROLLED REPRODUCTION COMPLETE
 
 **CURRENT REPOSITORY PREBUILT EXPORT PATH PASS; REPORTED WORK-PC FAILURE NOT REPRODUCED. EXACT CRM 22.0, EXACT WORK-PC R5, AND EXCEL UI NOT RUN. STOP FOR ROB/PRIYA REVIEW.** Completed only the authorized evidence investigation and published the detailed project result at branch `crm-22.1-r5-manual-layout-fixes`, commit `98b7b2a92c417554717a5c663a7328e705701710`. No application source, package/ZIP, schema, production/customer folder, live integration, release, deployment or daily-use setting changed; `CRM.exe` and Excel were not launched.
