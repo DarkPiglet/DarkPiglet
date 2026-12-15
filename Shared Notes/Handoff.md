@@ -1,3 +1,11 @@
+# December 15, 2026 — Next CRM 22.1 R5 assignment for Rob’s normal launch
+
+**PREPARED · NOT EXECUTED.** Use the existing `CRM-22.1-R5-Layout-Fixes` Codex project. The [controlling project handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/85eebbcede3146f2ba2f47dc02b11e82fcc2faee/HANDOFF.md) is `CRM221-R5-DAILY-20261215` on `crm-22.1-r5-manual-layout-fixes`. Read that assignment, both current handoffs, applicable AGENTS files and the [approved rules](../Development%20Governance/Approved-Rules.md). Confirm the current project branch still carries that assignment. This dispatch replaces the completed December 14 preparation stop solely for this next run. Await Rob’s usual three-paragraph launch.
+
+On launch, reconcile the reported work-PC follow-ups with the tested R5 source, qualify the release and verify recovery and migration on a separate copy of the latest snapshot Rob reports staged. If the stated gates pass, commit and push the accepted R5 changes, merge into the application repository’s `master`, verify the merged build and privately stage the daily package and separate companion. Continue independent safe work through local blockers. Preserve 22.0 and its rollback data. No live operations or workplace cutover. Rob controls the switch. Publish sanitized results to both handoffs and verify independently. Daily-use readiness remains unverified.
+
+---
+
 # December 14, 2026 — R5 HANDOFF RECONCILIATION AND DECEMBER 15 OPERATOR PREPARATION COMPLETE
 
 **DOCUMENTATION COMPLETE; BLOCKED — NOT READY FOR ADDITIONAL HANDS-ON TESTING. STOP FOR ROB/PRIYA REVIEW.** Completed only the three sequential documentation tasks on project branch `crm-22.1-r5-manual-layout-fixes`, commit `ee1e1cb80c6f63283c55a16b0008d0985174ddf8`. The project handoff now carries the controlling attribution correction below: CRM 22.0 has the user-observed RCLog XML/structure failure; CRM 22.1 R5 failure is unconfirmed; the current repository prebuilt path's two 636-row Open XML passes are not exact-work-PC R5 evidence or proof of a fix. Historical reports remain unchanged and are governed prospectively by that correction.
