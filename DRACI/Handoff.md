@@ -1,5 +1,45 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 15, 2026 — Stage A review of both DRACI drafts
+
+**Recommendation for Rob and Priya — revise both drafts before approval.** Keep the primary objective of learning how to make better decisions across projects. CRM fixes and branch organization remain secondary. The most important change is to make each priority lesson testable in future work. Framework §4 and CRM B3 already ask for an effectiveness check, but a response like “monitor rework” leaves the next reviewer guessing what would count as improvement.
+
+### Review of Rob’s instruction
+
+The separate Stage A instruction supplies the authority anticipated in [CRM §2](https://github.com/DarkPiglet/DarkPiglet/blob/187179077c51f0b5b6a02135187c5e531547b6df/DRACI/CRM-Retrospective-Assignment-DRAFT.md#L11-L24). The [December 14 handoff](https://github.com/DarkPiglet/DarkPiglet/blob/187179077c51f0b5b6a02135187c5e531547b6df/DRACI/Handoff.md#L3-L11) resolves the filenames and records the earlier planning hold. I reviewed the relevant documents on `DarkPiglet/DarkPiglet` `main` at [1871790](https://github.com/DarkPiglet/DarkPiglet/commit/187179077c51f0b5b6a02135187c5e531547b6df), following [AGENTS.md](https://github.com/DarkPiglet/DarkPiglet/blob/187179077c51f0b5b6a02135187c5e531547b6df/AGENTS.md), the [approved rules](https://github.com/DarkPiglet/DarkPiglet/blob/187179077c51f0b5b6a02135187c5e531547b6df/Development%20Governance/Approved-Rules.md) and the [shared review loop](https://github.com/DarkPiglet/DarkPiglet/blob/187179077c51f0b5b6a02135187c5e531547b6df/Shared%20Notes/Handoff.md#L1962-L1976).
+
+No material conflict or unnecessary restriction surfaced. One dated entry, independent verification and a firm stop protect the drafts and local checkout without adding a second report. The instruction leaves the standard for a useful proposal implicit. For reuse, add “Show which future decision would change and what evidence would challenge the proposal. Test the design with hypothetical cases only.” If evidence or authority runs out, report the gap and stop the affected work. Repeating a review cannot supply missing evidence.
+
+### Reusable [framework v0.1](https://github.com/DarkPiglet/DarkPiglet/blob/187179077c51f0b5b6a02135187c5e531547b6df/DRACI/Retrospective-Analysis-Framework-DRAFT.md)
+
+- **Keep the six questions and evidence labels (§§2–3).** Judge Rob’s, Priya’s and Codex’s choices against the facts, rules and feasible alternatives available at the time. Later corrections may change our understanding of results. Keep them separate from what participants could have known. Tie verified facts, reported observations, inferences and unknowns to individual claims.
+- **Revise the default scope (§§1, 2.1, 5–6).** A routine phase review could inherit a full project history and repeated framework audits. Let each assignment set the period and depth. Follow earlier dependencies where authorized and consequential. Reuse a prior method review unless assumptions change materially or evidence exposes a weakness. Replace §6 with a link to the CRM assignment so its timing and scope have one home.
+- **Challenge causal claims (§§2.4–2.6, 3).** For each consequential explanation, seek a comparable success, exception or contrary record where available. State what conditions make the lesson transferable and where it might fail. Count an incident once even if two handoffs describe it. One serious event can justify a precaution without proving recurrence. If rival explanations survive, state what evidence would distinguish them. Never infer labor from elapsed time alone.
+
+### [CRM assignment v0.1](https://github.com/DarkPiglet/DarkPiglet/blob/187179077c51f0b5b6a02135187c5e531547b6df/DRACI/CRM-Retrospective-Assignment-DRAFT.md)
+
+- **Keep the separate launch and clarify the cutoff (§1, B1, §3).** The [December 15 shared entry](https://github.com/DarkPiglet/DarkPiglet/blob/187179077c51f0b5b6a02135187c5e531547b6df/Shared%20Notes/Handoff.md#L1-L9) reports merge and staging while 22.0 remained in daily use. That does not establish stable 22.1 use. The eventual launch should cite framework approval, acceptance and merge evidence, Rob and Priya’s dated stability confirmation, cutoff with time zone, approved sources, exact revisions and publication permissions. Distinguish events through cutoff from later corrections or branch tips observed later. Keep January’s mass-send validation separate and pending until verified.
+- **Balance breadth and depth (B1–B2).** Map the full approved lineage from Recycle Log and Recycle Contacts–Agreements through stabilization, including abandoned work. Treat the named issues as examples. Follow surprises within approved sources, prioritizing consequences, recurrence and uncertainty. Compare successes as well as failures. Check material claims from earlier reports against available originals. Flag unresolved contradictions and limit claims about missing events to the sources examined. Stop a lead when more detail is unlikely to change a conclusion. Record gaps and continue independent authorized work. A newly linked repository outside scope needs separate approval. This limits both selection bias and repetitive reconstruction.
+- **Keep one report with an executive summary and a short handoff pointer (§3).** Framework §4 makes retention conditional, while CRM B4 requires a matrix. A full inventory could crowd out learning. Prefer a compact appendix that rechecks the prior inventory, groups demonstrably equivalent refs and details exceptions. Reserve a full inventory for a specific retention decision. Replace “ARCHIVE BEFORE REVIEW” with “PRESERVE pending separate archive decision.” A merged branch with a rollback or pending validation dependency stays protected. Unknowns remain preserved.
+
+### Proposed effectiveness check for framework §4 and CRM B3
+
+“Prioritize by expected benefit, strength of evidence, risk and effort. For each priority proposal, name the next decision, trigger, proposed owner and limits of applicability. Compare the simplest worthwhile change with keeping current practice. At a named milestone, check both whether the practice was used and whether it helped. Identify a baseline or comparable case, evidence source, safeguard and what would support keeping, revising or dropping the proposal.”
+
+**Hypothetical example under [rule 4B](https://github.com/DarkPiglet/DarkPiglet/blob/187179077c51f0b5b6a02135187c5e531547b6df/Development%20Governance/Approved-Rules.md#L36-L39).** If needless relaunch requests recur, a handoff could put the permitted next step beside the approval request. At the next similar milestone, the reviewer could check whether the wording appeared and compare the proportion of eligible holds that prompted a redundant launch request before and after the change. Use existing handoffs and approval records. Eligible holds require a still-active assignment, verified consent, required records, satisfied safeguards and no other stop or fresh launch requirement.
+
+Independently check whether any work resumed despite a required stop, including cases outside the eligible group. A lower rate with safeguards intact and less overall review effort supports reuse. If added paperwork offsets the savings, simplify or drop the change. An improper resumption warrants review even if the rate falls. If records are thin or the mix of assignments changed materially, mark the result inconclusive and identify a comparable future observation. No extra tracking system is needed.
+
+### Review outcome and open decisions
+
+**Add to framework §5 and CRM B5.** Can a reader trace each priority lesson to evidence, explain where it might fail and decide what to do next? Narrow unsupported claims and preserve valid independent findings.
+
+After each substantive change I repeated the complete review of the instruction, drafts, findings and proposed revisions for intent, evidence, coverage, logic, effort, authority, safety, sequencing, stopping and publication scope. The final pass found no further meaningful improvements to this review. No historical investigation or measurement of benefits was performed.
+
+**STOP for Rob and Priya.** Which revisions should carry forward? Before Stage B, what evidence will establish stable daily use, and is a full retention matrix warranted? Both drafts remain unchanged and unapproved. Stage B requires separate authorization. This entry adopts no policy and authorizes no application, data, archive or cleanup action.
+
+---
+
 ## December 14, 2026 — Initial DRACI setup complete
 
 **PLANNING DOCUMENTS PUBLISHED; DRAFT ONLY. NO ACTIVE CODEX ASSIGNMENT.**
