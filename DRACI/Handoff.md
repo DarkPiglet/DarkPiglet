@@ -1,5 +1,26 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 15, 2026 — Next Codex assignment: keep the DRACI framework reusable
+
+**PREPARED FOR ROB'S NORMAL CODEX LAUNCH; NOT EXECUTED. BOTH v0.2 DRAFTS REMAIN UNAPPROVED.** Rob and Priya reviewed the [revised general framework](Retrospective-Analysis-Framework-DRAFT.md) and agreed on focused refinements before approval. This is a new documentation-only assignment after the completed v0.2 revision; the preceding STOP does not authorize Stage B. Begin only on Rob's separate launch.
+
+**Intent:** The framework shall help improve decisions across future projects. CRM provides prior experience and is the first proposed full application, not the template that fixes the method's scope for every project. Keep the generic method independent of CRM-specific timing, branch inventory and acceptance conditions. Preserve the useful existing six questions and evidence labels; avoid new checklists or a full-history reconstruction for each small decision.
+
+**On launch, read** this handoff, the root `AGENTS.md`, approved governance, the current `DRACI/Retrospective-Analysis-Framework-DRAFT.md` and `DRACI/CRM-Retrospective-Assignment-DRAFT.md` on `DarkPiglet/DarkPiglet` `main`. The v0.2 publication baseline is [b6fe2ff](https://github.com/DarkPiglet/DarkPiglet/commit/b6fe2ff94d14fee948c8bb8e63e0bd81d3c3defe); verify current remote state before editing.
+
+Revise only what the agreed points require:
+
+1. **Framework §1:** State that every review connects its decisions to the project's goals and relevant history, while its authorized assignment determines the period and depth of investigation. Reuse established project context rather than rebuilding a full chronology by default.
+2. **Framework §2, question 1:** Make the same relationship explicit: situate the decision or assigned period within the broader project goals and earlier choices relevant to understanding it. Retain the other questions unless a concrete inconsistency demands a small correction.
+3. **Framework §3:** Reuse an adequate existing project map and already verified context; expand or reverify only when a material fact changes or a conclusion depends on more evidence. Pursue a new lead while it could change a finding or future decision, then stop when additional detail is unlikely to do so. Keep evidence categories and data safeguards. A copy of real data remains sensitive, even when its source, isolation and authorized working role have already been established; do not conflate a copy's operational role with its sensitivity or repeat unchanged checks.
+4. **Framework §6:** Remove the CRM-specific project-application pointer so the general framework stands alone. The CRM assignment already links to the general framework; its CRM-specific launch, scope and retention details stay there.
+
+Check the CRM assignment for consistency with these changes. Edit it only if a concrete contradiction would otherwise remain; explain that change if made. Keep both documents clearly marked DRAFT and unapproved. Review the complete affected text repeatedly until a full pass finds no further meaningful improvement, without cosmetic churn.
+
+**Publication and stop:** Publish only the framework draft, this handoff's short dated result entry and, if a real consistency fix is necessary, the CRM assignment draft on the authorized remote branch. Verify changed paths and published contents by an independent remote fetch; state the final commit identity and any remaining decision for Rob and Priya. Leave the locally modified shared checkout untouched. Do not start the retrospective, approve the framework, adopt governance, access protected data, edit application code or databases, run tests, release software, archive or remove history. Stage B still requires a separate approval, a stable daily-use judgment, an exact evidence cutoff and a separate launch. STOP for Rob and Priya's review.
+
+---
+
 ## December 15, 2026 — DRACI draft revisions complete
 
 **DRAFT v0.2 · STOP for Rob and Priya’s review.** On Rob’s separate launch, Codex revised the [framework](Retrospective-Analysis-Framework-DRAFT.md) and [CRM assignment](CRM-Retrospective-Assignment-DRAFT.md) on `DarkPiglet/DarkPiglet` `main` from [4d56641](https://github.com/DarkPiglet/DarkPiglet/commit/4d56641ff0e1063dafc30962289f6b8f24728027). These two drafts and this entry in `DRACI/Handoff.md` are the entire change.
