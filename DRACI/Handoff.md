@@ -1,5 +1,13 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 15, 2026 — Project-neutral wording clarification
+
+**Framework v0.4 is a DRAFT for Rob and Priya’s review; no retrospective was launched.** Two CRM-shaped phrases in the general framework were broadened: “application fixes and branch organization” became “project-specific fixes and cleanup,” and “application backlog candidates” became “project backlog candidates.” The six questions, evidence standards and conditional branch/workspace assessment are unchanged. The framework change is [d0098a4](https://github.com/DarkPiglet/DarkPiglet/commit/d0098a46211c26a919fe7e87007c7188a1687283).
+
+The CRM assignment remains v0.2 and unapproved. The general framework has no Stage B or CRM daily-use prerequisite. Only the separate CRM retrospective assignment has a proposed Stage B, which remains on hold for its own approval, stable CRM 22.1 daily-use evidence, exact cutoff and separate launch. No CRM work or governance adoption is authorized by this wording correction.
+
+---
+
 ## December 15, 2026 — Reusable framework revision complete
 
 **STOP for Rob and Priya’s review. Both drafts remain unapproved.** The [framework v0.3](Retrospective-Analysis-Framework-DRAFT.md) now connects each decision to project goals and relevant history at the depth the assignment requires. It explains when to reuse evidence, when to stop following a lead and why an isolated copy of real data remains sensitive. The six questions and evidence labels remain. The CRM-specific pointer is gone.
