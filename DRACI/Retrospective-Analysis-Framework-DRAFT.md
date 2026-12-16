@@ -1,8 +1,8 @@
 # DRACI — Retrospective Analysis Framework
 
-**DRAFT v0.3 | December 15, 2026 | For Rob and Priya to review | Unapproved · No execution authority**
+**DRAFT v0.4 | December 15, 2026 | For Rob and Priya to review | Unapproved · No execution authority**
 
-Development Retrospective and Continuous Improvement (DRACI) helps Rob, Priya and Codex learn from completed development work. **What should we keep or change the next time we face a similar decision, and how will we know whether it helped?** The primary goal is better decisions across future projects. Application fixes and branch organization are secondary.
+Development Retrospective and Continuous Improvement (DRACI) helps Rob, Priya and Codex learn from completed development work. **What should we keep or change the next time we face a similar decision, and how will we know whether it helped?** The primary goal is better decisions across future projects. Project-specific fixes and cleanup are secondary.
 
 ## 1. Authority and boundaries
 
@@ -48,7 +48,7 @@ Assess sensitivity separately from operational role. A copy of real data remains
 
 Lead with the decisions that matter. Fit the depth of the report to the assignment. Give a concise summary, scope and cutoff, coverage and limitations, and a traceable chronology. For each significant finding, connect the intended outcome, observed result, context at the time, evidence, cause or uncertainty, impact and feasible alternatives.
 
-Rank proposals by expected benefit, evidence strength, risk and effort. Distinguish practices to keep, immediate opportunities, longer-term ideas, application backlog candidates and questions needing evidence. Explain where no change is warranted. Governance recommendations remain proposals for separate approval.
+Rank proposals by expected benefit, evidence strength, risk and effort. Distinguish practices to keep, immediate opportunities, longer-term ideas, project backlog candidates and questions needing evidence. Explain where no change is warranted. Governance recommendations remain proposals for separate approval.
 
 For each priority proposal, answer these questions briefly in the report. Plan the check using existing evidence where possible. Any follow-up depends on its own authorization.
 
