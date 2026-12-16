@@ -4,7 +4,7 @@
 
 **STOP for Rob and Priya’s review. Both drafts remain unapproved.** The [framework v0.3](Retrospective-Analysis-Framework-DRAFT.md) now connects each decision to project goals and relevant history at the depth the assignment requires. It explains when to reuse evidence, when to stop following a lead and why an isolated copy of real data remains sensitive. The six questions and evidence labels remain. The CRM-specific pointer is gone.
 
-The [CRM assignment v0.2](CRM-Retrospective-Assignment-DRAFT.md) remains unchanged. Its full lineage, launch conditions and retention appendix fit the general method. The final review found no further meaningful corrections. Only the framework and this entry changed from [7ab15a8](https://github.com/DarkPiglet/DarkPiglet/commit/7ab15a8132c29a6e97e45feb4c6a8ab42ee431b8). Stage B remains on hold pending separate approval, a documented judgment of stable CRM 22.1 daily use, an exact evidence cutoff and a separate launch.
+The [CRM assignment v0.2](CRM-Retrospective-Assignment-DRAFT.md) remains unchanged. Its full lineage, launch conditions and retention appendix fit the general method. The final review found no further meaningful corrections. Only the framework and this entry changed from [7ab15a8](https://github.com/DarkPiglet/DarkPiglet/commit/7ab15a8132c29a6e97e45feb4c6a8ab42ee431b8). The reusable framework has no Stage B; Rob and Priya may review it independently of CRM stability or a CRM evidence cutoff. Only the separate CRM retrospective assignment has a Stage B. That CRM investigation remains on hold pending approval of the applicable drafts, documented stable CRM 22.1 daily use, an exact evidence cutoff and a separate launch.
 
 ---
 
