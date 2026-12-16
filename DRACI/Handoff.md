@@ -1,5 +1,24 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 15, 2026 — Next Codex assignment: revise the two DRACI drafts
+
+**PREPARED FOR ROB'S SEPARATE LAUNCH; NOT EXECUTED. DRAFTS REMAIN UNAPPROVED.** Rob requested that the corrective assignment be written here for his normal Codex launch. The completed Stage A review immediately below is the starting evidence, not a task to repeat. Its STOP closes that review; this entry prepares a distinct documentation-only revision assignment. The separate screenshot response titled “Review analysis framework objective” examined the older governance-consolidation and independent-audit drafts. Those are not the two DRACI drafts and do not define this assignment.
+
+**Objective:** Revise the reusable framework and CRM-specific proposed assignment so the primary goal remains learning from completed development work to improve Rob's, Priya's and Codex's decisions across future projects. CRM application fixes and historical branch organization are secondary. Preserve useful investigative latitude and a proportionate evidence standard; do not turn the framework into a second governance policy.
+
+**On Rob's launch:** Read this handoff, the root `AGENTS.md`, the approved governance rules, and these exact current files on `DarkPiglet/DarkPiglet` `main`:
+
+1. `DRACI/Retrospective-Analysis-Framework-DRAFT.md`
+2. `DRACI/CRM-Retrospective-Assignment-DRAFT.md`
+
+Revise **both** drafts using the substantive recommendations in the December 15 Stage A review below. In particular, let each future assignment set its own period and depth; keep facts, reports, inferences and unknowns distinct; test material causal claims against counterexamples and plausible alternatives; make priority proposals specify a future decision, owner, trigger, comparison, evidence and checkpoint for judging effectiveness; state when a lesson applies or may fail. Keep the CRM investigation's full approved lineage as its project-specific scope, with an explicit later cutoff and stability evidence required at Stage B launch. Retain one substantive report and a proportionate branch-retention appendix; use PRESERVE pending a separate archive decision for uncertain or rollback-dependent refs. Preserve valid parts of the drafts; explain any Stage A recommendation not adopted for a substantive reason. Do not add a new tracking system or expand the data perimeter.
+
+Review the revised documents repeatedly for intent, evidence, clarity, authority, proportionate effort, and actionable value until a complete pass finds no further meaningful improvement. Publish only the two revised draft documents and a short dated completion entry in this handoff to the authorized remote branch. Identify the exact changed paths and commit, then independently fetch the published files and verify their contents. Preserve the locally modified shared checkout; do not stash, reset, pull, reconcile or alter it to perform this task. If publication or authority is blocked, report the precise blocker and completed safe work without claiming publication.
+
+**Stop after documentation review.** Both documents remain DRAFT for Rob and Priya to approve or revise. Do not launch Stage B, conduct the historical CRM investigation, adopt governance rules, access protected data, change application code or databases, merge or release software, archive material, or delete branches. The evidence for stable CRM 22.1 daily use, the final cutoff and any full retention inventory remain later decisions. This handoff entry authorizes no Codex execution by itself; await Rob's separate launch.
+
+---
+
 ## December 15, 2026 — Stage A review of both DRACI drafts
 
 **Recommendation for Rob and Priya — revise both drafts before approval.** Keep the primary objective of learning how to make better decisions across projects. CRM fixes and branch organization remain secondary. The most important change is to make each priority lesson testable in future work. Framework §4 and CRM B3 already ask for an effectiveness check, but a response like “monitor rework” leaves the next reviewer guessing what would count as improvement.
