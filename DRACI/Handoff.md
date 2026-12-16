@@ -1,5 +1,13 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 15, 2026 — Reusable framework revision complete
+
+**STOP for Rob and Priya’s review. Both drafts remain unapproved.** The [framework v0.3](Retrospective-Analysis-Framework-DRAFT.md) now connects each decision to project goals and relevant history at the depth the assignment requires. It explains when to reuse evidence, when to stop following a lead and why an isolated copy of real data remains sensitive. The six questions and evidence labels remain. The CRM-specific pointer is gone.
+
+The [CRM assignment v0.2](CRM-Retrospective-Assignment-DRAFT.md) remains unchanged. Its full lineage, launch conditions and retention appendix fit the general method. The final review found no further meaningful corrections. Only the framework and this entry changed from [7ab15a8](https://github.com/DarkPiglet/DarkPiglet/commit/7ab15a8132c29a6e97e45feb4c6a8ab42ee431b8). Stage B remains on hold pending separate approval, a documented judgment of stable CRM 22.1 daily use, an exact evidence cutoff and a separate launch.
+
+---
+
 ## December 15, 2026 — Next Codex assignment: keep the DRACI framework reusable
 
 **PREPARED FOR ROB'S NORMAL CODEX LAUNCH; NOT EXECUTED. BOTH v0.2 DRAFTS REMAIN UNAPPROVED.** Rob and Priya reviewed the [revised general framework](Retrospective-Analysis-Framework-DRAFT.md) and agreed on focused refinements before approval. This is a new documentation-only assignment after the completed v0.2 revision; the preceding STOP does not authorize Stage B. Begin only on Rob's separate launch.
