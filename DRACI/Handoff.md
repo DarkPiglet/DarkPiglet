@@ -1,5 +1,13 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 15, 2026 — Preliminary CRM source map complete
+
+**STOP for Rob and Priya’s review and a usage check.** The [preliminary map](CRM-Source-and-Milestone-Map-PRELIMINARY.md) traces the three sources through December 15 staging. The [CRM draft v0.3](CRM-Retrospective-Assignment-DRAFT.md) separates this preparation from Stage B and limits standalone GoGreen history to work imported into CRM. The approved framework is unchanged. The final review found no further meaningful corrections.
+
+The earliest project records and exact GoGreen source revision remain open. CRM 22.1 daily stability is unconfirmed. The draft remains unapproved and Stage B has not started. It requires approved scope, a documented stability judgment, an exact evidence cutoff and a separate launch.
+
+---
+
 ## December 15, 2026 — Next Codex assignment: bounded CRM retrospective preparation
 
 **PREPARED FOR ROB'S NORMAL LAUNCH; NOT EXECUTED.** Rob authorized a preliminary source and milestone map tonight, before deciding whether CRM 22.1 is stable in daily use. This is a separate, limited preparation assignment, not approval or launch of Stage B. The approved DRACI framework is a reusable method only. The [CRM retrospective assignment](CRM-Retrospective-Assignment-DRAFT.md) remains an unapproved draft. Its full retrospective still requires an approved scope, documented stability judgment, exact evidence cutoff and separate launch. Await Rob's normal Codex instruction.

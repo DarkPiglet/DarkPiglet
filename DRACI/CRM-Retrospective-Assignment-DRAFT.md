@@ -1,12 +1,12 @@
 # DRACI — CRM development retrospective
 
-**DRAFT v0.2 | December 15, 2026 | For Rob and Priya to review | No execution authority**
+**DRAFT v0.3 | December 15, 2026 | For Rob and Priya to review | Unapproved · No execution authority**
 
 ## 1. Objective and launch conditions
 
 Use the [DRACI framework](Retrospective-Analysis-Framework-DRAFT.md) to identify decisions Rob, Priya and Codex can make better on future projects. Explain how to reduce avoidable rework and preserve effective practices. CRM fixes and historical branch organization remain secondary.
 
-**Stage B requires a separate, explicit assignment and launch.** Before starting any historical investigation, confirm the following in that assignment or its cited records.
+**Stage B requires a separate, explicit assignment and launch.** Before starting the Stage B investigation, confirm the following in that assignment or its cited records.
 
 - **Approval and readiness.** Identify the exact framework and assignment revisions approved by Rob and Priya. Cite the CRM 22.1 acceptance decision, merge evidence and Rob and Priya’s dated confirmation of stable daily use, including the observations supporting that judgment. A staged package or merge alone cannot establish daily stability.
 - **Period and evidence.** Specify the approved stabilization cutoff with date, time and time zone. Identify the permitted repositories, branches, exact revisions, sources and read permissions. Separate the state at the cutoff from later branch tips or corrections. If the earlier state cannot be established, mark that gap.
@@ -20,13 +20,17 @@ If a required launch condition is missing, identify it for Rob and Priya and kee
 
 The [December 15 review](https://github.com/DarkPiglet/DarkPiglet/blob/e7eebb4f7e1213caceab9719ed0c09cc1368f775/DRACI/Handoff.md#L3-L40) challenged both v0.1 drafts for bias, evidence quality, gaps, investigative freedom, safeguards, effort and practical value. It stopped after publishing recommendations. This revision incorporates those findings for Rob and Priya to consider. Stage A supplied no historical CRM findings or approval to proceed.
 
+### Preliminary mapping — separate from Stage B
+
+Rob’s [December 15 preparation assignment](https://github.com/DarkPiglet/DarkPiglet/blob/696a9c06a24ca37112a6ae01aa4c1b9f27ed0d5a/DRACI/Handoff.md#L3-L13) covers one read-only [map of sources, milestones, overlaps and gaps](CRM-Source-and-Milestone-Map-PRELIMINARY.md) before the daily-use decision. Its provisional endpoint sets no stabilization cutoff. The preparation excludes judgments about decision quality, branch dispositions and the Stage B report. Stop for Rob and Priya’s review and a usage check before deeper analysis. This draft grants no authority to repeat the mapping or begin Stage B.
+
 ### Stage B — Proposed CRM retrospective, pending approval and launch
 
 Cover the full relevant lineage from the earliest Recycle Log and Recycle Contacts–Agreements development through the approved CRM 22.1 stabilization cutoff. Include canceled, superseded and abandoned approaches. If early records are unavailable, show where coverage starts and which conclusions the gap limits.
 
 #### B1. Establish coverage and assemble evidence
 
-- Begin with the approved revisions of `DarkPiglet/Weekly-Logger-Search-Application` and `DarkPiglet/DarkPiglet`. Read the current project and shared handoffs and applicable instructions. When historical handoff evidence is needed, start at the [permanent index](../Shared%20Notes/Handoff-history.md) and follow only relevant volumes, newest first. Only pursue a link to another repository where primary evidence establishes its relevance. Obtain separate authority before accessing any source outside scope.
+- Begin with the approved revisions of `DarkPiglet/Weekly-Logger-Search-Application`, `DarkPiglet/DarkPiglet` and `DarkPiglet/GoGreenMonthlyDrafts`. Use the standalone GoGreen repository only to trace monthly-draft work imported into CRM. Distinguish its history from the copy under `GoGreenMonthlyDrafts/` in the CRM repository and subsequent CRM changes. Exclude unrelated GoGreen work. Read the current project and shared handoffs and applicable instructions. When historical handoff evidence is needed, start at the [permanent index](../Shared%20Notes/Handoff-history.md) and follow only relevant volumes, newest first. Only pursue a link to another repository where primary evidence establishes its relevance. Obtain separate authority before accessing any source outside scope.
 - Map milestones, workstreams, branch ancestry, decision records, governance versions, source changes, acceptance reports and gaps. Identify which source supports which event. Keep remote refs, local workspaces, tested packages, deployed versions and actual daily use distinct.
 - Reuse the November 7 [assignment](../Shared%20Notes/CRM-22.1-Historical-Retrospective-ReadOnly-Authorized-20261107.md), [report](../Shared%20Notes/CRM-22.1-Historical-Retrospective-Report-20261107.md) and [inventory](../Shared%20Notes/CRM-22.1-Cleanup-Inventory-Report-20261107.md) as starting evidence within approved scope. Check material claims against available originals, reconcile later changes and preserve earlier failures alongside corrections. These records carry no current execution authority.
 - Apply the framework’s evidence labels to material claims. Record event dates, report dates, contradictions and missing evidence. Identify later corrections separately where permitted. Limit claims of absence to sources examined.
