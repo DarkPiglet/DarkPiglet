@@ -1,5 +1,15 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 15, 2026 — DRACI draft revisions complete
+
+**DRAFT v0.2 · STOP for Rob and Priya’s review.** On Rob’s separate launch, Codex revised the [framework](Retrospective-Analysis-Framework-DRAFT.md) and [CRM assignment](CRM-Retrospective-Assignment-DRAFT.md) on `DarkPiglet/DarkPiglet` `main` from [4d56641](https://github.com/DarkPiglet/DarkPiglet/commit/4d56641ff0e1063dafc30962289f6b8f24728027). These two drafts and this entry in `DRACI/Handoff.md` are the entire change.
+
+All substantive Stage A recommendations are incorporated. Each assignment sets its period and depth. Priority lessons now identify a future decision, limits, counterevidence and a way to judge benefit. CRM retains full lineage, one report and a compact retention appendix. The final complete review found no further meaningful corrections.
+
+Both drafts await approval. Stable daily-use evidence, the exact cutoff and any full inventory remain open for Rob and Priya. Stage B requires separate authorization and was not started. No governance change, protected-data access, application work, local reconciliation or cleanup occurred.
+
+---
+
 ## December 15, 2026 — Next Codex assignment: revise the two DRACI drafts
 
 **PREPARED FOR ROB'S SEPARATE LAUNCH; NOT EXECUTED. DRAFTS REMAIN UNAPPROVED.** Rob requested that the corrective assignment be written here for his normal Codex launch. The completed Stage A review immediately below is the starting evidence, not a task to repeat. Its STOP closes that review; this entry prepares a distinct documentation-only revision assignment. The separate screenshot response titled “Review analysis framework objective” examined the older governance-consolidation and independent-audit drafts. Those are not the two DRACI drafts and do not define this assignment.

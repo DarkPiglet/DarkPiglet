@@ -1,71 +1,77 @@
-# DRACI — CRM development retrospective: proposed work assignment
+# DRACI — CRM development retrospective
 
-**DRAFT v0.1 | December 14, 2026 | PLANNING ONLY — NO CODEX EXECUTION AUTHORIZATION**
+**DRAFT v0.2 | December 15, 2026 | For Rob and Priya to review | No execution authority**
 
-## 1. Objective and intended timing
+## 1. Objective and launch conditions
 
-Apply the [DRACI draft retrospective framework](Retrospective-Analysis-Framework-DRAFT.md) to the CRM development history. Learn how Rob, Priya and Codex can make better future project decisions, reduce avoidable rework, preserve reliable practices and improve their development workflow. Improvements to CRM itself and branch organization are secondary outcomes. Evaluate facts, decisions, and alternatives rather than simply recounting history.
+Use the [DRACI framework](Retrospective-Analysis-Framework-DRAFT.md) to identify decisions Rob, Priya and Codex can make better on future projects. Explain how to reduce avoidable rework and preserve effective practices. CRM fixes and historical branch organization remain secondary.
 
-Begin the historical investigation only after Rob and Priya have approved the framework, confirmed CRM 22.1's acceptance, merge and stable daily-use status, and issued an explicit, separate controlling assignment. The anticipated weekend is a planning target, not a deadline or authorization. Formal Version 1 completion is not a prerequisite. The full January GoGreen mass-send validation remains separately pending until performed; represent this accurately at the eventual evidence cutoff.
+**Stage B requires a separate, explicit assignment and launch.** Before starting any historical investigation, confirm the following in that assignment or its cited records.
 
-## 2. Proposed two-stage sequence
+- **Approval and readiness.** Identify the exact framework and assignment revisions approved by Rob and Priya. Cite the CRM 22.1 acceptance decision, merge evidence and Rob and Priya’s dated confirmation of stable daily use, including the observations supporting that judgment. A staged package or merge alone cannot establish daily stability.
+- **Period and evidence.** Specify the approved stabilization cutoff with date, time and time zone. Identify the permitted repositories, branches, exact revisions, sources and read permissions. Separate the state at the cutoff from later branch tips or corrections. If the earlier state cannot be established, mark that gap.
+- **Delivery.** Confirm the report destination, handoff path, target repository and branch for each authorized write, publication permissions and stopping point. Use the compact appendix in B4 unless a specific retention decision warrants an expressly assigned full inventory.
 
-### Stage A — Challenge the framework before execution
+If a required launch condition is missing, identify it for Rob and Priya and keep Stage B on hold. A calendar target creates no authority. Formal Version 1 completion is unnecessary. January’s full GoGreen mass-send validation remains pending until verified. It is separate from the stabilization gate. Report its status at cutoff. Any follow-up requires separate authorization.
 
-When separately authorized, Codex shall critically assess the framework and this proposed assignment, without conducting the full CRM retrospective:
+## 2. Stages and method
 
-- Determine whether the questions, scope, evidence standard, analytical latitude, and expected deliverables are adequate for discovering useful lessons.
-- Challenge bias, unsupported assumptions, unnecessary constraints or procedures, unclear requirements, inadequate safeguards, missing investigative dimensions, and redundant outputs.
-- Propose specific changes with reasoning and tradeoffs; identify where no change is needed. Distinguish meaningful improvements from stylistic preferences.
-- Review the proposed changes until a complete pass finds no further meaningful improvements. Deliver a concise review to Rob/Priya and stop. Do not self-approve changes to the framework, adopt governance modifications, or proceed automatically to Stage B.
+### Stage A — Independent review completed
 
-The exact instruction, approved publication paths, and permitted operations for Stage A shall be confirmed in the separate controlling assignment. A review of the draft is not approval of that draft.
+The [December 15 review](https://github.com/DarkPiglet/DarkPiglet/blob/e7eebb4f7e1213caceab9719ed0c09cc1368f775/DRACI/Handoff.md#L3-L40) challenged both v0.1 drafts for bias, evidence quality, gaps, investigative freedom, safeguards, effort and practical value. It stopped after publishing recommendations. This revision incorporates those findings for Rob and Priya to consider. Stage A supplied no historical CRM findings or approval to proceed.
 
-### Stage B — Full evidence-backed CRM retrospective
+### Stage B — Proposed CRM retrospective, pending approval and launch
 
-When separately approved and launched, follow the final approved framework and the project-specific assignment. The proposed scope is the full relevant CRM lineage from the earliest Recycle Log / Recycle Contacts–Agreements development through the approved CRM 22.1 stabilization cutoff, including canceled or superseded approaches. Confirm the exact scope and evidence cutoff before starting; if early records are unavailable, explicitly report the coverage limitation rather than inventing a complete history.
+Cover the full relevant lineage from the earliest Recycle Log and Recycle Contacts–Agreements development through the approved CRM 22.1 stabilization cutoff. Include canceled, superseded and abandoned approaches. If early records are unavailable, show where coverage starts and which conclusions the gap limits.
 
 #### B1. Establish coverage and assemble evidence
 
-- Verify the authoritative project repository and refs on the approved cutoff, beginning with `DarkPiglet/Weekly-Logger-Search-Application`, the shared `DarkPiglet/DarkPiglet` documentation, and associated historical branch/commit records. Identify other relevant repositories only where primary evidence establishes their connection; do not search unrelated projects or expand the approved data perimeter.
-- Start from the current project and shared handoffs, the historical handoff index and relevant volumes, approved governance versions/decision records, dated acceptance and investigation reports, source history and prior inventory. Record which artifact or ref is authoritative for which event.
-- Reuse the November 7 [retrospective report](../Shared%20Notes/CRM-22.1-Historical-Retrospective-Report-20261107.md) and [cleanup inventory](../Shared%20Notes/CRM-22.1-Cleanup-Inventory-Report-20261107.md) as prior evidence. Verify any relied-on claims against available primary sources; reconcile changes since that cutoff rather than redoing every earlier investigation.
-- Use a coverage map of branch lineage, meaningful workstreams, evidence and gaps. Preserve the distinction between remote refs, local workspaces and actual deployed artifacts. Codex may inspect more deeply when material findings warrant it, but need not reproduce every routine commit or log.
+- Begin with the approved revisions of `DarkPiglet/Weekly-Logger-Search-Application` and `DarkPiglet/DarkPiglet`. Read the current project and shared handoffs and applicable instructions. When historical handoff evidence is needed, start at the [permanent index](../Shared%20Notes/Handoff-history.md) and follow only relevant volumes, newest first. Only pursue a link to another repository where primary evidence establishes its relevance. Obtain separate authority before accessing any source outside scope.
+- Map milestones, workstreams, branch ancestry, decision records, governance versions, source changes, acceptance reports and gaps. Identify which source supports which event. Keep remote refs, local workspaces, tested packages, deployed versions and actual daily use distinct.
+- Reuse the November 7 [assignment](../Shared%20Notes/CRM-22.1-Historical-Retrospective-ReadOnly-Authorized-20261107.md), [report](../Shared%20Notes/CRM-22.1-Historical-Retrospective-Report-20261107.md) and [inventory](../Shared%20Notes/CRM-22.1-Cleanup-Inventory-Report-20261107.md) as starting evidence within approved scope. Check material claims against available originals, reconcile later changes and preserve earlier failures alongside corrections. These records carry no current execution authority.
+- Apply the framework’s evidence labels to material claims. Record event dates, report dates, contradictions and missing evidence. Identify later corrections separately where permitted. Limit claims of absence to sources examined.
 
-#### B2. Reconstruct and analyze significant decisions
+#### B2. Reconstruct and challenge significant decisions
 
-Build an evidence-linked chronology and assess significant decisions in the information context of the time. Investigate successes, failures, recurring issues, root cause versus contributing factors, costs/benefits, alternatives, and preventable versus unavoidable rework. Consider the roles and decisions of all three participants fairly. Do not assume an abandoned effort was inherently wasteful or a later success proves an earlier approach was wrong.
+Build a chronology around decisions and outcomes. Evaluate Rob’s, Priya’s and Codex’s contributions fairly against the information, rules, authority and alternatives available then. An abandoned approach may have ruled out a costly path. A later success alone cannot establish that an earlier choice was a mistake.
 
-Illustrative lines of inquiry—not predetermined mistakes, required re-execution, or exhaustive categories:
+Use these examples to guide inquiry. They leave room for unexpected findings and carry no presumption of error or requirement to rerun work.
 
-- Application history, architectural changes, protected database/version/audit design, migration and rollback decisions, and original rationale for the major approaches.
-- Branch and workspace strategy; shared handoff practices; changes in scope, authority, execution identity, and communication; publication verification; avoidable approval loops or stale-source confusion.
-- Site/contact layout and designer-generated versus programmatic controls; Designer serialization investigation, manual recovery and what information eventually resolved it; cost and value of alternate approaches.
-- Close-form crash, contact-method display, RCLog export, order-form replacement and mass-email evolution. Distinguish known production observations, controlled technical results, actual hands-on tests, unresolved failures, and corrected attribution.
-- Release/test package readiness, synthetic versus approved disposable real-data test copies, physical work-PC checks, manual versus automation allocation, UI automation latency, logging and trace quality, scope and safety controls. Evaluate which checks were essential, redundant, or insufficient using evidence and actual risk—not an arbitrary preference for fewer checks.
-- Repeated retries and diminishing returns, scope creep, overengineering, and rework. Identify effective checkpoints and practices worth retaining. Quantify demonstrable consequences where possible; do not fabricate elapsed labor, costs, benefits or counts.
-- Cross-project relevance: distinguish CRM-specific business or technical choices from transferable methods, and identify where different project constraints might change a recommendation.
+- Architecture, version and audit design, migration choices and rollback planning.
+- Branch and workspace practices, execution identity, handoffs, approvals, publication checks and stale information.
+- Site and contact layout, Designer serialization, programmatic controls, manual recovery and the evidence that changed the investigation.
+- Form-close failures, contact display, RCLog export, order-form replacement and mass-email behavior. Separate reported production observations, controlled results, hands-on acceptance, corrected attribution and unresolved failures.
+- Package readiness, recorded differences between synthetic and isolated real-data tests, work-PC evidence, automation versus human judgment, UI latency, logging and trace quality. Assess which checks protected users or data and which added avoidable effort.
+- Retries, changes in direction, diminishing returns and practices that prevented rework.
 
-#### B3. Synthesize practical improvements
+Group routine work by milestone. Explore consequential, recurring or uncertain choices in depth. For a material causal claim, look for an exception or comparable success. Weigh plausible alternatives against existing evidence and explain what remains uncertain. Check whether copied reports describe the same incident. Qualify uncertain impacts and distinguish elapsed time from effort. Stop a lead when further evidence is unlikely to change a decision. Record remaining gaps and continue safe, independent work within scope.
 
-Develop a concise prioritization of lessons, recommendations and proposed governance refinements. For each material action include supporting evidence, target failure mode or positive practice, practical change, applicability, tradeoffs, and an effectiveness check. Separate immediate process improvements, future work, project-specific backlog candidates and issues requiring additional evidence. Favor a small set of meaningful conclusions over a long generic checklist.
+#### B3. Turn findings into decisions
 
-#### B4. Assess branch retention without cleanup
+Prioritize a small set of transferable lessons using [framework §4](Retrospective-Analysis-Framework-DRAFT.md#4-findings-and-proposed-improvements). For each, connect evidence to a future decision, proposed owner, trigger and conditions where the lesson applies or may fail. Compare the proposed response with current practice. Identify a baseline or comparable case, evidence source, safeguard and checkpoint for judging use and benefit. Explain what would change the recommendation. Use existing records and flag weak comparisons. Leave effectiveness checks for a later authorized review.
 
-Prepare an evidence-based retention matrix: branch/ref and tip identity, lineage/purpose, merged/superseded or unique work, active dependencies/rollback relevance, available evidence, recommendation (KEEP, ARCHIVE BEFORE REVIEW, CANDIDATE FOR REMOVAL, UNKNOWN), and preservation/recovery requirements. Include relevant workspace classes only where safely authorized and identifiable; unverified or inaccessible local state remains UNKNOWN.
+Separate successful practices to retain, proposed governance refinements, near-term opportunities, longer-term options, CRM backlog candidates and questions requiring more evidence. State where no change is warranted.
 
-Propose a verifiable archive manifest and recovery method where appropriate. Retain unique history, unmerged or dirty work, required test evidence, protected/recovery material, and rollback dependencies. In particular, do not assume CRM 22.0 rollback support or the pending monthly-email validation can be discarded after merging 22.1. No archive, deletion, move, reset, cleanup or history rewrite occurs during this stage. Rob approves exact actions separately after the report is accepted.
+#### B4. Include a proportionate retention appendix
 
-#### B5. Review results and stop
+Recheck the prior inventory where relevant to the approved scope. Group refs only where evidence demonstrates equivalent history, dependencies and disposition. Detail unique, changed, uncertain or rollback-dependent cases. Give the ref or class, known tip and observation date, purpose, ancestry, evidence, dependencies, recommendation and preservation or recovery needs. Identify uncovered areas. Expand to a full inventory only if expressly assigned.
 
-Critically review the report and recommendations against the approved framework, source chronology, documented contradictions, significant omissions, evidence strength, fairness, applicability, proportionality and actionable value. Repeat review and improvements until a complete pass finds no further meaningful improvements. Record residual uncertainty and unresolved questions; avoid artificial review counts or repetitive cosmetic polishing.
+| Recommendation | When to use it |
+| --- | --- |
+| KEEP | Active work or material required for ongoing use. |
+| PRESERVE pending a separate archive decision | Uncertain history or local state, unique or unmerged work, dirty workspaces, required evidence, protected or recovery material, and rollback or pending validation dependencies. |
+| CANDIDATE FOR REMOVAL | A later review may consider it only if evidence establishes equivalence or supersession, preservation of unique evidence and no remaining dependency. A merge alone is insufficient. |
 
-## 3. Proposed reporting and authority boundaries
+Where categories overlap, use **PRESERVE pending a separate archive decision**. Record inaccessible state as **UNKNOWN** and preserve it. Explicitly consider CRM 22.0 rollback and pending GoGreen validation dependencies. Where future archiving might be warranted, propose a manifest mapping refs and evidence to recoverable copies, integrity checks and a way to verify recovery. Any archive or removal requires a separate exact decision by Rob. No disposition authorizes action.
 
-Use one substantive, evidence-linked report with a short executive summary, analysis, decision findings, lessons, actionable recommendations, retention matrix, limitations, and references. A concise pointer/status update in the DRACI handoff is sufficient. Proposed report destination: `DRACI/Reports/CRM-Retrospective-[approved-cutoff].md`. The report delivery format and destination shall be finalized at authorization; do not create a placeholder report or claim completion now.
+#### B5. Review the complete report
 
-The investigation is **read-only research plus expressly approved documentation publication**. Use authorized remote repository inspection in preference to touching existing local checkouts. No application builds, test runs, protected data/database access, external integrations, source modification, package changes, merge, release, deployment or cleanup. If local material is necessary, identify the exact path, provenance, authority and read-only safeguards before access. Report inaccessible evidence honestly; do not bypass a safety boundary, change Git ownership/security settings, or write to a protected checkout. In particular, the currently dirty shared local checkout is not to be repaired, stashed, reset or pulled as part of DRACI planning. Its reconciliation is a separate future decision.
+Apply the [framework’s completion review](Retrospective-Analysis-Framework-DRAFT.md#5-critical-review-and-completion) and current approved review loop. Check the complete report and affected references after substantive changes until a full pass identifies no further meaningful improvement. Can a reader trace each priority recommendation to evidence, recognize a counterexample and decide what to do next? If evidence is missing or review stalls, state unresolved questions, their owners and effects on conclusions. Preserve valid independent findings. Follow the delivery and stop conditions below.
 
-Current approved rules and applicable AGENTS.md continue to control. The future authorized assignment shall specify the exact branch, refs, cutoff, publication paths and permissions. Run Stage A and Stage B only when individually authorized; each stops for review before the next phase. No recommendation automatically modifies governance or authorizes cleanup or product change.
+## 3. Proposed delivery and restrictions
 
-**This document remains a draft. No active Codex work is requested tonight.**
+Use one evidence-linked report with a short executive summary, coverage and limits, decision chronology, findings, prioritized recommendations, retention appendix and references. The proposed destination is `DRACI/Reports/CRM-Retrospective-[approved-cutoff].md`. Put only a short status and link in the [DRACI handoff](Handoff.md). Confirm exact destinations at launch. Publish only authorized documentation and independently retrieve and compare the published content and changed paths. Report the verified commit or precise blocker and stop for Rob and Priya’s review.
+
+The [approved governance rules](../Development%20Governance/Approved-Rules.md) and applicable [repository instructions](../AGENTS.md) apply. Research is read-only. Prefer authorized remote sources. Any necessary local evidence requires explicit authority, exact path, provenance and read-only safeguards. Leave the locally modified shared checkout untouched, including its pending reconciliation. Never bypass access controls or change Git ownership or security settings.
+
+No builds, test runs, protected data or database access, external integrations, application or package changes, merge, release, deployment, archive, move, reset, deletion, cleanup or history rewrite are authorized. Findings cannot adopt governance, approve product changes or start further work.
