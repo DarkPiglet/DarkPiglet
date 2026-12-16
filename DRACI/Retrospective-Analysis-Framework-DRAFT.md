@@ -1,6 +1,8 @@
 # DRACI — Retrospective Analysis Framework
 
-**DRAFT v0.4 | December 15, 2026 | For Rob and Priya to review | Unapproved · No execution authority**
+**APPROVED METHOD v0.4 | December 15, 2026 | Rob approved after Priya’s review | No execution authority**
+
+The historical DRAFT filename is retained to preserve existing links. Approval applies to this reusable method only; each application still requires its own authorized assignment.
 
 Development Retrospective and Continuous Improvement (DRACI) helps Rob, Priya and Codex learn from completed development work. **What should we keep or change the next time we face a similar decision, and how will we know whether it helped?** The primary goal is better decisions across future projects. Project-specific fixes and cleanup are secondary.
 
