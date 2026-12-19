@@ -1,5 +1,42 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 19, 2026 — CRM development-process retrospective
+
+**COMPLETE · STOP for Rob and Priya’s review.** Rob’s [reported daily-use acceptance](https://github.com/DarkPiglet/DarkPiglet/blob/182f73a5398a06bb3fc24c7932eccc8a7100a967/DRACI/Handoff.md#L450-L466) stands. The review verified the linked records through December 19. Results below are as reported. The records do not establish hours lost or saved.
+
+**Main finding (inference).** A recurring source of rework was having to reconstruct which rule, input or build a passing result covered. Recording that link when the decision is made would help the next person reuse the result safely.
+
+### Where effort went
+
+| Evidence | What caused the detour and what helped |
+| --- | --- |
+| [October 14 · Authority](https://github.com/DarkPiglet/DarkPiglet/blob/182f73a5398a06bb3fc24c7932eccc8a7100a967/DRACI/Handoff.md#L335-L340) | Codex read a truncated handoff and implemented an older authentication plan during a documentation-only assignment. Isolation contained the mistake. Reading the complete instruction before acting could have prevented it. |
+| [October 27 · Recovery](https://github.com/DarkPiglet/DarkPiglet/blob/182f73a5398a06bb3fc24c7932eccc8a7100a967/Shared%20Notes/Handoff.md#L4816-L4824) | The corrected copy lacked subsequent edits. Preserving both versions and comparing individual changes exposed a real conflict. Replacing the newer copy would have lost work. |
+| [November 2 · Drafts](https://github.com/DarkPiglet/DarkPiglet/blob/182f73a5398a06bb3fc24c7932eccc8a7100a967/Shared%20Notes/Handoff.md#L4365-L4376) | Three fictional tests passed with follow-up recorded at draft creation. The [November 5](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/CRM-22.1-Nov05-Corrections-Completed-20261105.md#L15-L22) correction removed that write and passed six focused checks. The first tests covered rollback and retry under the earlier assumption. Whether the rule changed or was misunderstood is unknown. |
+| [November 6 · Exports](https://github.com/DarkPiglet/DarkPiglet/blob/182f73a5398a06bb3fc24c7932eccc8a7100a967/Shared%20Notes/Handoff.md#L3587-L3594) | A snapshot predicted 599 RCLog rows against 608 exported. A [replacement snapshot](https://github.com/DarkPiglet/DarkPiglet/blob/182f73a5398a06bb3fc24c7932eccc8a7100a967/Shared%20Notes/Handoff.md#L3541-L3555) reconciled all 608 without changing the workbook. Pairing inputs earlier could have avoided a comparison. Valid structure checks were reused. |
+| [November 7 · Test environment](https://github.com/DarkPiglet/DarkPiglet/blob/182f73a5398a06bb3fc24c7932eccc8a7100a967/Shared%20Notes/Handoff.md#L3330-L3336) | Doubling the timeout from 90 to 180 seconds still ran no tests. The retry was useful because its log exposed a connection failure. The same command passed 6/6 in an approved alternate environment. |
+| [December 3 · Manual work](https://github.com/DarkPiglet/DarkPiglet/blob/182f73a5398a06bb3fc24c7932eccc8a7100a967/Shared%20Notes/Handoff.md#L1930-L1936) and [December 7 · Scale](https://github.com/DarkPiglet/DarkPiglet/blob/182f73a5398a06bb3fc24c7932eccc8a7100a967/DRACI/Handoff.md#L414-L432) | Two proposed manual checks duplicated proven paths. A different test warranted a repeat at realistic volume. After GoGreen closed, contact-card refresh failed on two builds. The one-contact fixture had missed it. |
+| [December 14–15 · Release](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/HANDOFF.md#L59-L65) | A blank ledger left eight passes and one mixed result unmapped to individual cases. The accepted layout was outside Git, so release required [recovering 14 files](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/docs/investigations/2026-12-15-crm221-r5-release-qualification-result.md#L5-L12). The team [verified 315 packaged files](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/HANDOFF.md#L1-L9), checked persistence in isolation and independently verified publication. That established staging readiness but left continuity with earlier local work uncertain. |
+
+### Ranked recommendations for the next project
+
+1. **Connect accepted behavior to the release (high benefit, modest effort).** When combining candidates, Codex should link each affected case ID and result to its tested build in the existing handoff. Reuse proven matches. Flag missing evidence and ask Rob to decide any proposed exclusions before promotion.
+2. **Settle consequential events early (high benefit, low effort).** For a new business rule, Rob names the event permitting a write. Priya challenges one exception, such as cancellation. Codex tests both on fictional data. Reuse settled decisions.
+3. **Give each repeat a purpose (moderate benefit, low effort).** Before requesting another attempt, Codex names the failed prerequisite or missing observation. Use larger fictional datasets only where scale matters. Reserve Rob’s time for judgment and workplace-only checks.
+
+**Suggested decision.** Rob and Priya could try the first proposal at the next integration involving separate candidates. At release review, Priya can check which practices were used and compare unmapped cases, late rule corrections and retries that never reached a test with the examples above. Retain changes that reduce rework without weakening safeguards. Simplify or drop extra work with no benefit. Treat weak comparisons as inconclusive. No governance change is adopted.
+
+### Unconfirmed operational follow-ups
+
+The installed build remains unverified. A later build may already contain corrections. If separately authorized, first compare the installed CRM and GoGreen binaries with the release manifest. Check only remaining gaps.
+
+- **[DT Associate](https://github.com/DarkPiglet/DarkPiglet/blob/182f73a5398a06bb3fc24c7932eccc8a7100a967/DRACI/Handoff.md#L30-L51).** December 3–4 reports describe protections absent from the reviewed R5 paths. In CRM 22.1, the Site’s assigned DT Associate must remain fixed. Ordinary Site saves and Activity recording must preserve it. If needed, reuse fictional cases with a stale Site value and a different Activity actor. Future login-based ownership remains undecided.
+- **[GoGreen](https://github.com/DarkPiglet/DarkPiglet/blob/182f73a5398a06bb3fc24c7932eccc8a7100a967/DRACI/Handoff.md#L68-L109).** The reviewed reader can include replaced addresses. Draft verification leaves the send outcome unknown. Once Rob defines eligibility and send confirmation, check fictional recipient lists and follow-up dates across success, cancellation, failure and retry. January 2027 production validation remains **NOT RUN**.
+
+**Keep** isolation, recovery copies and independent verification. **Change** the handoff to link each consequential result to its rule and build. **Stop** asking for repeats that would add no evidence. No follow-up work is authorized.
+
+---
+
 ## December 19, 2026 — Next Codex assignment: CRM development-process retrospective (analysis only)
 
 **READY FOR ROB'S NORMAL CODEX INSTRUCTION — NOT EXECUTED.** This assignment supersedes the previous *next assignment* for planning purposes, without invalidating its completed analysis. The priority is the original DRACI objective: understand the development process and improve future project execution, **not** reopen CRM 22.1 acceptance or launch a general defect investigation.
