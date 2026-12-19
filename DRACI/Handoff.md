@@ -1,5 +1,19 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 19, 2026 — CRM Stage B read-only investigation authorized; ready for normal Codex launch
+
+**READY FOR ROB'S NORMAL CODEX INSTRUCTION; NOT EXECUTED.** Rob accepted CRM 22.1 for normal daily use on December 19 after consistent work use without observed issues. January 2027's complete GoGreen mass-email production validation remains pending; do not claim it passed. The source and staging record is not proof that the exact deployed executable matches the commit.
+
+**Authorized task:** Perform the CRM Stage B historical retrospective as an **analysis-only, read-only investigation** using [approved DRACI method v0.4](Retrospective-Analysis-Framework-DRAFT.md), [CRM assignment draft v0.3](CRM-Retrospective-Assignment-DRAFT.md) (its investigative method and scope, subject to this explicit authorization), [preliminary source map](CRM-Source-and-Milestone-Map-PRELIMINARY.md), root `AGENTS.md`, approved governance, and relevant shared/project handoffs. Stage A and the preliminary map are already complete; do not rerun them. Follow the CRM assignment's full relevant lineage and source restrictions, including CRM-relevant imported GoGreen work only. Produce a substantive evidence-linked retrospective of decisions, outcomes, successful practices, failures, recurring causes, counterexamples, transferable lessons, prioritized recommendations and a proportionate branch-retention appendix. Distinguish reported acceptance from independently verified evidence.
+
+**Verified source anchor:** `DarkPiglet/Weekly-Logger-Search-Application` remote `master` at `aed51b313311a80d33d5f52174aa56db053633a6` ("Document verified R5 daily staging"). This is the starting CRM source revision, not automatic proof of the exact production build. The other permitted source repositories are `DarkPiglet/DarkPiglet` and `DarkPiglet/GoGreenMonthlyDrafts` within the original assignment's boundaries. Record the exact revisions inspected, chronology and evidence provenance. **Proposed historical cutoff:** December 19, 2026, 05:30 America/Los_Angeles (PST); use only as a proposed cutoff until its historical state and approval can be established. If evidence cannot establish a state at that time, label the gap rather than substituting a later branch tip.
+
+**Execution boundaries:** Investigation and report back to Rob and Priya **in Codex's response only**. No repository publication or file writes are authorized by this handoff. No changes to code, databases, tests, packages, handoffs, branches, worktrees, tags, governance, or repository history; no builds, test runs, merge, push, pull, cleanup, archive, deletion or deployment. Preserve existing local changes and rollback dependencies. Remote evidence may be read within approved access. If an essential source or cutoff remains unresolved, identify the precise limitation and continue only with independent permitted analysis. Do not invent evidence. Stop after presenting findings for review; all recommendations require separate authorization.
+
+**Normal Codex launch:** Rob may use his usual short instruction to read and execute the latest DRACI handoff. This entry is the current task and supersedes older *not launched* notes only as to authorization of this bounded read-only investigation; all other governance and safeguards remain in force.
+
+---
+
 ## December 15, 2026 — Preliminary CRM source map complete
 
 **STOP for Rob and Priya’s review and a usage check.** The [preliminary map](CRM-Source-and-Milestone-Map-PRELIMINARY.md) traces the three sources through December 15 staging. The [CRM draft v0.3](CRM-Retrospective-Assignment-DRAFT.md) separates this preparation from Stage B and limits standalone GoGreen history to work imported into CRM. The approved framework is unchanged. The final review found no further meaningful corrections.
