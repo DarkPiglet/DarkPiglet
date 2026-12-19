@@ -1,5 +1,438 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 19, 2026 — CRM 22.1 development retrospective (original Stage B report)
+
+**DRACI Stage B · December 19, 2026 · For Rob and Priya’s review**
+
+**Investigation complete. Publication intentionally withheld under the controlling assignment.**
+
+I verified the current assignment in [DRACI/Handoff.md](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/DRACI/Handoff.md#L3-L15). It expressly authorizes a read-only historical investigation with delivery exclusively in this response. Its specific restrictions preclude updating handoffs, committing or pushing documentation.
+
+### 1. Executive summary
+
+CRM progressed from workbook-based operations into an integrated application with normalized data, migration and recovery capabilities, substantial workflow automation and increasingly disciplined release verification.
+
+Rob’s December 19 acceptance of CRM 22.1 for daily use is a meaningful milestone. The strongest development practices were preserving recoverable originals, investigating discrepancies before repairing them, testing consequential behavior through the actual application, and independently verifying published source.
+
+The largest opportunities for improvement concern **continuity between tested and released implementations, business-rule verification, and the representativeness of testing**.
+
+Two findings deserve particular attention.
+
+| Priority | Finding | Significance |
+|---|---|---|
+| **1** | The published R5 source contains two DT Associate overwrite paths that an earlier verified local candidate removed. | Earlier successful verification cannot establish that those protections survived into the released source. |
+| **2** | GoGreen can select active email addresses that the CRM contact card no longer displays as current. | January’s mass-email validation needs an explicit recipient-eligibility decision, including historical and secondary addresses. |
+| **3** | Several technically successful tests verified an incomplete workflow, an earlier implementation or an unrepresentative fixture. | Future acceptance decisions should identify exactly what each result proves and where its applicability ends. |
+
+Neither of the first two findings establishes that customer data has been damaged or that an email has been misdirected. Both are consequential enough to warrant separately authorized review.
+
+### 2. Authority, coverage and evidence
+
+I read the complete authoritative shared handoff, the controlling DRACI handoff, applicable repository instructions, approved governance and the current review-loop procedure. I reused the completed preliminary map and November 7 retrospective and inventory, then checked material conclusions against the available original evidence.
+
+| Source | Verified remote revision |
+|---|---|
+| [DarkPiglet/DarkPiglet — main](https://github.com/DarkPiglet/DarkPiglet/commit/1533745ff1424d86884838d3b44e5bbd6ae1f118) | `1533745ff1424d86884838d3b44e5bbd6ae1f118` |
+| [Weekly-Logger-Search-Application — master](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/commit/aed51b313311a80d33d5f52174aa56db053633a6) | `aed51b313311a80d33d5f52174aa56db053633a6` |
+| [GoGreenMonthlyDrafts — main](https://github.com/DarkPiglet/GoGreenMonthlyDrafts/commit/17e40f3d9a70d58c400b12e09fd497bd7b29f1a3) | `17e40f3d9a70d58c400b12e09fd497bd7b29f1a3` |
+
+The standalone GoGreen investigation was restricted to its CRM-related imported work.
+
+I used the [approved framework v0.4](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/DRACI/Retrospective-Analysis-Framework-DRAFT.md), the investigative scope of [CRM assignment v0.3](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/DRACI/CRM-Retrospective-Assignment-DRAFT.md), the [approved governance rules](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Development%20Governance/Approved-Rules.md) and the [current review loop](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff.md#L1962-L1976).
+
+Historical investigation began at the [permanent index](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff-history.md). Relevant numbered volumes were consulted newest first. Overlapping handoff accounts were counted as single events.
+
+#### Cutoff limitation
+
+The proposed cutoff is December 19, 2026, at 5:30 a.m. Pacific. The controlling authorization was committed at 5:33:48 a.m. Pacific, 3 minutes and 48 seconds later.
+
+The December 19 assignment authorizes this investigation despite the remaining cutoff uncertainty. I found no separate approval establishing the proposed historical cutoff, exact branch states at that instant, or independent dated confirmation from Priya of daily-use stability.
+
+Accordingly, this report uses the verified revisions above and distinguishes the later authorization and acceptance record. **The exact cutoff remains provisional.**
+
+Evidence labels throughout this report have the following meaning.
+
+- **VERIFIED** — directly inspected source, Git history or document content.
+- **REPORTED** — recorded test results, operator observations or historical accounts.
+- **INFERRED** — conclusions supported by the evidence, subject to the alternatives discussed.
+- **UNKNOWN** — evidence insufficient to establish the conclusion.
+
+The initial local workspace status and remote metadata were inspected before confirming the execution identity. That workspace was an empty scaffold without a project remote. I subsequently verified `DESKTOP-UH85JC0\Dev` before project research. The investigation used authorized remote evidence and left protected project checkouts untouched.
+
+### 3. The two most consequential findings
+
+#### 3.1 DT Associate protections did not carry through to the published source
+
+**VERIFIED — source discrepancy.**
+
+On December 3, the historical record reports that ordinary Site saves reproduced three stale-value overwrites and direct Activity recording reproduced 18 actor-name overwrites. The isolated correction passed all 21 corresponding checks.
+
+December 4’s configured-operator candidate subsequently passed 49 checks, including those protections. Its implementation remained local.
+
+[December 3 guard results](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/HANDOFF.md#L1881-L1889) · [December 4 candidate](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/HANDOFF.md#L1830-L1838)
+
+I compared the earlier source with the current published source.
+
+| Behavior | Published R5 evidence |
+|---|---|
+| Ordinary Site save | [Form1.vb](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/Form1.vb#L1828-L1834) passes the cached hidden DT Associate value into the save. |
+| Repository persistence | [CRMRepository.vb](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/Data/CRMRepository.vb#L1208-L1225) writes a supplied value, even when the database value has subsequently changed. |
+| Direct Activity recording | [InsertActivity](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/Data/CRMRepository.vb#L1922-L1939) updates the Site DT Associate from the default actor for six Activity types when the required IDs exist. |
+| Date-grid revision | [The separate revision path](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/Data/CRMRepository.vb#L1757-L1759) explicitly suppresses this behavior. |
+
+The repository implementation has the same Git blob identity, `64dc15fe23dd75805db6238e7c85bf7c285f9320`, in the [pre-guard source](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aa89647260c09891c0ef4b9fa65cd774d979e81a/Data/CRMRepository.vb) and the current published source.
+
+The December 15 qualification successfully reconciled the accepted December 13 layout lineage. That comparison did not establish continuity with every December 4 local implementation.
+
+**INFERRED:** Separate successful development candidates allowed an earlier accepted behavioral protection to fall outside the later promotion comparison. A deliberate reversal remains possible, although I found no decision establishing one.
+
+The later responsible-person default for historical Notes concerns business attribution. It does not independently establish permission to overwrite an existing Site assignment.
+
+**UNKNOWN:** Whether Rob’s installed executable contains either behavior, whether either has occurred during daily use, and whether the configured-operator functionality was intentionally superseded.
+
+**Recommended decision:** Rob should confirm the intended persistence rule. If the guards remain required, authorize a narrowly bounded comparison of the preserved December candidate, published source and installed build, followed by only the affected verification.
+
+#### 3.2 CRM display intent and GoGreen recipient eligibility can diverge
+
+**VERIFIED — different selection rules.**
+
+The CRM repository can replace an email by removing its primary designation while leaving it active. A subsequent clear deactivates the primary address.
+
+The GoGreen recipient reader selects active, valid email rows belonging to active linked contacts. It validates and deduplicates addresses without requiring primary status or current CRM selection intent.
+
+[CRM replacement and clear logic](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/Data/CRMRepository.vb#L508-L543) · [GoGreen recipient selection](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/GoGreenMonthlyDrafts/src/GoGreenMonthlyDrafts/Data/CrmRecipientReader.vb#L38-L89)
+
+A consequential sequence is therefore possible.
+
+1. Address A is selected.
+2. Address B replaces A. A remains active.
+3. B is cleared.
+4. The CRM card can appear blank while A remains eligible for monthly drafting, subject to the other recipient and suppression rules.
+
+There is important counterevidence against automatically restricting GoGreen to primary addresses. The design supports multiple valid recipients at a site. Legitimate secondary addresses may be intentional.
+
+Current validation and [pre-creation fingerprint checks](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/GoGreenMonthlyDrafts/src/GoGreenMonthlyDrafts/MainForm.vb#L181-L227) protect against changes after validation. They cannot determine whether a retained historical address is still appropriate.
+
+A second discrepancy concerns follow-up dates. The [CRM GoGreen README](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/GoGreenMonthlyDrafts/README.md#L13-L20) describes recording a follow-up upon draft verification. The [current batch processor](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/GoGreenMonthlyDrafts/src/GoGreenMonthlyDrafts/DraftBatchProcessor.vb#L58-L107) records verified drafts without that follow-up operation, consistent with the [November 5 correction](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/CRM-22.1-Nov05-Corrections-Completed-20261105.md#L15-L23).
+
+**UNKNOWN:** Actual recipient impact and the complete successful-send recording behavior.
+
+**Recommended decision:** Before January production validation, Rob should define eligibility for replaced, cleared, secondary and unconfirmed addresses. The future assignment should distinguish selection, draft creation, confirmed sending, cancellation, failure, retry and the resulting dates.
+
+**January 2027 mass-email production validation remains NOT RUN / NOT VERIFIED.**
+
+### 4. Decision chronology and lessons
+
+#### June–September — Replacing workbook dependence
+
+The earliest located standalone GoGreen evidence describes workbook-based monthly drafting. August CRM history establishes the Weekly Logger search application, normalized database layer and RCLog import. September brought the CRM rename and site-specific agreement behavior.
+
+[Standalone origin](https://github.com/DarkPiglet/GoGreenMonthlyDrafts/commit/c617630aea50bddc07e90f3c8cb19c9bf06ffed6) · [Weekly Logger source](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/291947407ae7c93d4f7ea4ffc231d155fcf1a016/Form1.vb#L21-L102) · [Database layer](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/commit/a18722fbe594f7eafca71abbfbf2fcd5e196832d) · [RCLog import](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/commit/1603291d2346fa88227d8f46ffac766bb3c65d37) · [Site-specific agreements](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/commit/745cca6c39d5c8ffa15f92ad68f01bebd63a1f2f)
+
+The normalized model was a reasonable response to multiple contacts, sites, agreements and histories. Its enduring difficulty was preserving business meaning when translating workbook values into independent records.
+
+September 30’s Test 15 illustrates the distinction. Extensive automated results passed while manual data-preservation acceptance failed. Recovery identified the actual working practice database. Test 16 subsequently established backup, restore and maintenance behavior.
+
+[Historical Volume 002](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff-history-002.md#L1634-L1652)
+
+**Lesson:** Establish the authoritative input and expected business records before treating technical migration success as acceptance.
+
+The original creation dates and complete development history of Recycle Log and Recycle Contacts–Agreements remain unknown. The [import specification](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/4a8f082b7b08b89b651a1778e4d8c608adabab54/GoGreenMonthlyDrafts/RecycleManagement_v1_Import_Specification.md#L3-L14) establishes their relationship to the later architecture without establishing their original development history.
+
+#### October 3–15 — Integration and authority
+
+[CRM PR #3](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/pull/3) integrated the monthly-drafts application while preserving independent execution and introducing CRM-based recipients.
+
+The history describes copying the sibling working tree. Several imported files match the standalone July revision exactly, while the main form and batch processor differed. The exact import base remains unresolved. The current batch processor again matches the standalone July blob, although CRM-specific recipient selection remains.
+
+October 13’s controlled Graph smoke test and single email were reported successful. Larger sends were expressly deferred. Those successful results remain useful within their original scope.
+
+[Historical Volume 001](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff-history-001.md#L27-L40)
+
+October 14 supplied a separate governance lesson. A truncated handoff read led Codex to act on older authentication plans while missing the controlling documentation-only assignment. The implementation remained isolated and unapproved.
+
+[Incident correction](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff-history-002.md#L1480-L1486)
+
+**Lesson:** Identifying the complete current assignment prevents consequential scope errors. Confirmation of a technical assumption cannot substitute for authorization.
+
+#### October 19–27 — Preservation, recovery and containment
+
+The original recovery work uncovered several independent problems.
+
+- A SQLite read-only connection created sidecars on evidence copies.
+- A dry-run harness failed from a stale variable and supplied inadequate diagnostic detail.
+- Contact and Site saves could change fields outside the intended edit.
+- Acceptance repeatedly encountered destination, permissions and settings-routing uncertainty.
+- A verified correction reference contained 216 changes, while a later database contained subsequent work and a genuine conflict.
+
+The [October 27 reconciliation](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff.md#L4816-L4827) demonstrates why replacing the later database with the corrected reference would have lost newer work.
+
+Conversely, [October 25 controlled acceptance](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff.md#L5093-L5102) succeeded when one disposable settings file and the necessary writable destinations were explicitly permitted and contained.
+
+**Lesson:** Preserve strict isolation while identifying the writes a real application requires. A blanket prohibition that prevents normal startup can generate repeated preparation without improving protection.
+
+#### October 27–November 7 — Audit architecture and business semantics
+
+The broad schema-25 audit-ledger implementation encountered a compile failure before any of its nine tests executed. Rob subsequently selected schema-24 Option A under a narrower trust model.
+
+The alternative used application-level transactionally recorded evidence, declared attribution and external assurance. Its limitations included unauthenticated identities and lack of protection against privileged direct edits.
+
+[October 28 design decision](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff.md#L4653-L4668) · [October 30 isolated publication](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff-history-003.md#L439-L446)
+
+The simpler architecture was justified for the narrowed requirement. Stronger requirements could have justified the original complexity. The failed implementation alone does not establish that a schema migration was inherently wrong.
+
+November 2’s migration cancellation is documented. Its rationale remains unknown.
+
+A particularly instructive counterexample followed. Three fictional integration tests successfully verified draft-time follow-up creation, rollback and retry. The November 5 review subsequently rejected draft creation as the business event establishing successful outreach.
+
+[Earlier passing tests](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff.md#L4365-L4378) · [November 7 retrospective](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/CRM-22.1-Historical-Retrospective-Report-20261107.md#L49-L62)
+
+**Lesson:** Tests can faithfully enforce an incorrect business assumption. Agree on the event that creates a business consequence before implementing its audit and recovery mechanics.
+
+#### November 3–17 — Reconciliation, integration and contact intent
+
+Several practices proved especially effective.
+
+- Priya’s workbook comparison supplied useful independent structural and key evidence.
+- A later comparison initially expected 599 RCLog rows against 608 exported rows. A coherent replacement snapshot reconciled all 608 rows and all 161 Agreement rows. Remaining Notes differences were newline representation.
+- Increasing a testhost timeout from 90 to 180 seconds still executed zero tests. Changing the authorized execution context produced a successful connection and focused results.
+- Isolated integration, post-merge verification and remote comparison established stronger publication evidence.
+- A supposedly stale operational seed was traced to a build default that copied it into fresh outputs.
+
+[Workbook reconciliation](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff.md#L3549-L3555) · [Testhost recovery](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff.md#L3330-L3339) · [Seed provenance](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff.md#L2790-L2797)
+
+The later [schema-25 contact-intent ledger](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/Database/CRM_v25.sql#L3-L75) addressed a different problem from October’s abandoned general audit ledger. Explicit selection and clearing required durable evidence that the earlier model could not reliably supply.
+
+That narrower migration was worthwhile. The recorded 47-millisecond resolver benchmark also provided a sound reason to defer speculative optimization.
+
+**Lesson:** Establish coherent comparison inputs and diagnose the failing layer before changing application behavior. Reuse an existing successful result when its identity and conditions still match.
+
+#### December 1–6 — Legacy data, recovery and package readiness
+
+A substantial contact-display investigation found that all 1,154 contact-method rows matched between the compared snapshots. The display discrepancy arose from selection semantics.
+
+The corrected accounting identified 797 affected method groups across 411 contacts, including 791 unconfirmed singleton groups, two historically evidenced clears and four conflicting groups.
+
+Phase 1 displayed eligible singleton values as unconfirmed while preserving clears and conflicts. This avoided inventing current intent or rewriting historical records.
+
+[December 3 investigation](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff.md#L2075-L2083) · [Phase 1 result](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff.md#L2052-L2061)
+
+Importer handling, merge ambiguity and the exact Last Interaction incident remain separate unresolved questions.
+
+Backup verification also exposed a useful distinction. Strict source-file byte comparison failed because of two SQLite header bytes. The recorded restore matched the backup exactly and established logical parity across all 35 tables.
+
+[Backup and restoration evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/docs/investigations/2026-12-03-crm221-mrd01-and-strict-backup-restore-result.md#L27-L36)
+
+December 4’s first staging attempt failed because of incompatible runtime composition. Retry B subsequently passed a 47-file comparison and contained save/reopen verification. It remains a distinct package from December 15’s R5 staging.
+
+**Lesson:** Choose verification criteria suited to the artifact. Byte identity is essential for an unchanged copy. A database backup created through SQLite also requires structural, logical and recovery evidence.
+
+#### December 7–8 — Application termination and representative testing
+
+The December 7 investigation is the clearest example of why fixture representativeness matters.
+
+The synthetic fixture exercised one contact at one site. The larger isolated derivative exercised hundreds of contact rows. Two builds reproduced termination during the return from GoGreen, before the attempted export.
+
+The diagnostic stack identified a window-handle creation failure during reconstruction of the contact cards. The process returned exit code zero. Exit status alone would have missed the failure.
+
+Filtering the reconstruction to the selected site subsequently supported two successful returns in one session with sustained responsiveness.
+
+[Reproduction evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/docs/investigations/2026-12-07-crm221-go-green-exit-return-reproduction-result.md#L36-L54) · [Correction evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/docs/investigations/2026-12-07-crm221-go-green-return-contact-card-refresh-fix-result.md#L50-L66)
+
+Native handle exhaustion remains a plausible explanation for the deeper failure mechanism. It was not independently measured during the failing runs.
+
+The separately reported [108/108 successful supported exit trials](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/Handoff.md#L1324-L1330) retain their value. Their coverage excluded several external or otherwise inaccessible workflows.
+
+December 8’s validation-report containment failure exposed another hidden writable destination. An explicit isolated report directory subsequently resolved the bounded problem.
+
+**Lesson:** Verify the complete user action, account for realistic scale, and observe continued responsiveness, logs and process survival. Retain small fictional fixtures for deterministic behavior and introduce representative fictional volume where scale matters.
+
+#### December 9–13 — Designer recovery and manual layout
+
+The Designer investigation initially encountered missing custom controls and unwanted save prompts. Removing hosted controls and reconstructing them programmatically did not eliminate the prompt.
+
+A broader trace was denied. The permitted independent investigation continued. A matching Debug build restored resolution of six control types, and a targeted `AutoSize=False` change eliminated a separate unwanted size transaction.
+
+[Two-phase reconstruction](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/HANDOFF.md#L875-L880) · [Designer investigation](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/docs/investigations/2026-12-12-crm221-r5-designer-isolated-investigation-broad-result.md#L38-L51)
+
+Rob’s subsequent manual prototype moved the fixed Site fields into the Designer while retaining dynamic contact behavior. The result supported direct visual editing without requiring a wholesale architectural rewrite.
+
+A further startup failure arose from incompatible serialized splitter constraints. Deferring those constraints until usable width existed resolved that separate issue.
+
+[Splitter repair](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/HANDOFF.md#L675-L680) · [Final bounded functional acceptance](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/HANDOFF.md#L322-L338)
+
+**Lesson:** Successful Designer rendering, stable serialization, runtime construction and usable visual layout are distinct acceptance conditions. The abandoned approaches contributed evidence by eliminating plausible explanations. No evidence establishes a Visual Studio update as the root cause.
+
+#### December 14–19 — Workplace evidence and release
+
+The evidence supports the following distinctions.
+
+| Area | Supported conclusion |
+|---|---|
+| December 14 workplace session | **REPORTED** eight passes and one mixed result. Individual WP mappings remain unverified. Contact display passed and the prior close failure did not recur. |
+| RCLog | The corrected attribution identifies a 22.0 user-observed problem. Two controlled 636-row exports passed structural checks on another prebuilt assembly. Rob subsequently reported an initial XML warning, followed by successful fresh and replacement exports. Root cause remains unknown. |
+| Order forms | Controlled production-generator replacement and 12/12 focused tests passed. Cancel and locked-destination preservation passed. Rob subsequently reported successful workplace replacement and cancellation. |
+| Visual acceptance | Rob accepted the R5 appearance with a minor spacing deferral. Final bounded functional checks passed at 1680 × 1050 and 100% scaling. Earlier scaling evidence does not establish every final-build configuration. |
+| December 15 qualification | Fourteen proven files were promoted, 28/28 layout tests passed, application migration and recovery passed, and all 315 staged application files matched the manifest. |
+| Legacy diagnostic | 11/17 passed. Six documented fixture or data-assumption failures remained outside the promoted layout scope. |
+| December 19 daily use | **REPORTED** accepted by Rob after consistent work use without observed issues. Exact cutover date and installed build identity remain unverified. |
+
+[Workplace reconciliation](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/HANDOFF.md#L59-L73) · [December 15 operator observations](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/HANDOFF.md#L29-L37) · [Release qualification](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/docs/investigations/2026-12-15-crm221-r5-release-qualification-result.md) · [Staging closeout](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/HANDOFF.md#L1-L9)
+
+I independently verified the Git ancestry from prior master `0a20afe` through [R5 source `84954771`](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/commit/84954771b5ad7c190bb63196ee650d45cada733b) to `aed51b3`. The final commit changed only the project handoff and release-qualification report.
+
+The source promotion and staging evidence are credible within their documented scopes. The rebuilt binary differed from the earlier accepted package because of build identity and environment differences. An installed-build comparison would be needed to establish exact production identity.
+
+### 5. What Rob, Priya and Codex should retain
+
+| Participant | Effective contribution | Opportunity for improvement |
+|---|---|---|
+| **Rob** | Established operational priorities, identified workplace discrepancies, preserved rollback options and provided essential visual and business acceptance. | Record consequential business rules and the exact accepted build when practical, particularly when requirements change between candidates. |
+| **Priya** | Challenged incomplete evidence, compared independent workbook and database results, and helped refine decision and review procedures. | Continue identifying the minimum missing evidence while keeping independent findings separate from unresolved dependencies. |
+| **Codex** | Performed detailed source tracing, bounded reproductions, isolated verification, recovery comparisons and independently checked publication. | Improve continuity across local candidates, verify business-event assumptions earlier, and distinguish environment failures from product defects sooner. |
+
+The record supports retaining independent review. It does not support requiring every successful check to be repeated by another session.
+
+### 6. Prioritized transferable recommendations
+
+These are proposals for future decisions. Their effectiveness has not been measured.
+
+#### 1. Preserve accepted behavior across candidate changes
+
+**Proposed owner:** Codex, with Rob deciding intentional exclusions and Priya reviewing significant discrepancies.
+
+**Trigger:** A release combines independently developed branches, local candidates or manually reconstructed source.
+
+Use existing acceptance records to identify consequential previously accepted behaviors, their source identities and their disposition in the release candidate. Compare only material differences.
+
+The December 4 DT protections and December 15 R5 promotion provide the baseline. The additional comparison costs some review time but could detect accepted behavior disappearing between candidates.
+
+**Checkpoint:** At the next comparable integration, review whether the comparison was completed, whether it found omissions and whether it reduced post-integration rediscovery. Retain it if it prevents meaningful gaps. Simplify it if unchanged source ancestry already supplies equivalent evidence.
+
+#### 2. Agree on business consequences before implementing automation
+
+**Proposed owner:** Rob defines the business event, Priya challenges exceptions, and Codex translates the decision into focused verification.
+
+**Trigger:** A workflow changes eligibility, sends communications, records responsibility, updates dates or creates audit history.
+
+Establish what should happen on success, cancellation, failure, retry and correction. Reuse the existing assignment and test records.
+
+The baseline is the technically successful draft-time follow-up implementation subsequently rejected on business grounds.
+
+**Checkpoint:** At January’s separately authorized GoGreen review or the next comparable workflow, examine whether the rule was recorded and whether implementation exceptions were discovered before consequential execution. Preserve independent send confirmation and protection against false dates. Revise the approach if exceptional cases remain ambiguous.
+
+#### 3. Match verification to the actual failure risk
+
+**Proposed owner:** Codex for objective coverage, Rob for human acceptance and Priya for evidence review.
+
+**Trigger:** A workflow depends on data volume, nested windows, desktop configuration, migration, integration or application packaging.
+
+Choose the smallest representative fixture and actual interaction sequence. Verify required writable routes before launch. Use existing successful checks for unchanged behavior. Reserve protected-data tests and desktop changes for explicit authorization.
+
+The baseline includes the one-contact synthetic return, the larger-data failure, repeated settings containment stops and the earlier duplicated manual checks.
+
+**Checkpoint:** At the next package review, compare prerequisite blocks, duplicate manual requests, escaped defects and containment failures using existing reports. Keep the approach if it catches material differences with less repetition. A containment failure requires immediate review regardless of apparent efficiency gains.
+
+### 7. Governance and CRM follow-up
+
+#### Governance practices to retain
+
+- Complete authoritative instruction reads and explicit assignment identification.
+- Verified execution identity and isolated workspaces.
+- Separate treatment of data sensitivity and operational role.
+- Evidence-directed retries with a bounded stopping point.
+- Independent publication verification.
+- Automation-first allocation with human business and visual acceptance.
+- Explicit hands-on package readiness and approval-only continuation rules.
+
+The November 7 governance adoption and December refinements address several historical failures. They should be evaluated prospectively. Applying them retroactively would distort the assessment of earlier decisions.
+
+**Proposed governance refinement:** Consider incorporating candidate-to-release continuity into existing release-review guidance after the next comparable integration demonstrates its value. No additional governance framework or tracking system is presently justified.
+
+#### CRM backlog candidates
+
+| Priority | Candidate | Smallest useful next decision |
+|---|---|---|
+| High | DT Associate persistence and configured-operator continuity | Rob confirms intended behavior and authorizes a bounded source/build comparison. |
+| High | GoGreen recipient eligibility and successful-send dates | Rob defines historical and secondary address treatment before January validation. |
+| Medium | RCLog XML warning | Preserve the actual failing workbook, repair evidence and executable identity if available before considering an exporter change. |
+| Medium | Legacy contact migration, importer and merge semantics | Decide how unresolved historical methods should be handled without fabricating current intent. |
+| Medium | Final-build display and outstanding interaction cases | Identify which additional workplace configurations and cases are operationally necessary. |
+| Longer term | Fixture independence, seed exclusion and dated Notes provenance | Consider during separately approved development when the benefit justifies the change. |
+
+There is presently insufficient evidence to justify a broad application rewrite, speculative exporter repair, generalized audit migration, contact-resolver optimization or wholesale removal of programmatically constructed controls.
+
+### 8. Branch-retention appendix
+
+**Observation date — December 19, 2026.**
+
+The [November 7 inventory](https://github.com/DarkPiglet/DarkPiglet/blob/1533745ff1424d86884838d3b44e5bbd6ae1f118/Shared%20Notes/CRM-22.1-Cleanup-Inventory-Report-20261107.md#L18-L41) identified 29 remote CRM branches. The current remote listing contains 32.
+
+I refreshed the seven historical exceptions and three subsequent development branches. Eight of those ten contain commits outside current `master`. Unique commit counts below indicate ancestry differences, without establishing unique functional behavior.
+
+**PRESERVE** in this appendix means **PRESERVE pending a separate archive decision**.
+
+| Ref | Observed tip | Relationship and purpose | Recommendation |
+|---|---|---|---|
+| Shared `main` | `1533745` | Current governance, handoffs and historical evidence | KEEP |
+| CRM `master` | `aed51b3` | Canonical integrated source and closeout | KEEP |
+| GoGreen `main` | `17e40f3` | Independent imported-work origin and pending validation reference | PRESERVE |
+| `crm-22.1-r5-manual-layout-fixes` | `84954771` | Integrated release source and recovery reference | PRESERVE |
+| `codex/crm-22-1-case-only-persistence-20261202` | `3e5da5e` | Integrated, with separate qualification history | PRESERVE |
+| `codex/crm-22-1-contact-method-phase1-20261203` | `f322516` | Three branch-only commits containing later Designer evidence | PRESERVE |
+| `codex/crm-22-1-maintenance-20261103` | `b6ba7fd` | Fifteen branch-only commits, including handoff evidence. Advanced since November 7 | PRESERVE |
+| `codex/crm-audit-ledger-20261027` | `1228cf3` | Seventeen branch-only commits. Abandoned architecture and implementation evidence | PRESERVE |
+| `codex/crm-option-a-p1-20261029` | `e2f33d7` | Fifty-six branch-only commits. Audit implementation and protected workspace dependency | PRESERVE |
+| `codex/crm-contact-save-fix` | `d502271` | One branch-only commit. Functional equivalence unresolved | PRESERVE |
+| `codex/crm-contact-save-focused-follow-up` | `149b4a7` | Two branch-only commits. Functional equivalence unresolved | PRESERVE |
+| `codex/crm-test22-contact-save-synthetic-package-20261021` | `5d25089` | One branch-only validation documentation commit | PRESERVE |
+| `codex/test22-manual-findings-20261026` | `07e779f` | Seven branch-only manual evidence commits | PRESERVE |
+
+The 21 remaining historical merged refs were outside the targeted ancestry refresh. Their present dependency and preservation status remain **UNKNOWN**. Preserve them pending a separate decision.
+
+Additional preservation dependencies include:
+
+- The historically dirty CRM checkout at `2958459` and the locally modified shared checkout.
+- The isolated authentication implementation and its incident record.
+- December’s local DT Associate candidates, tests and build evidence.
+- R5 manual source, accepted packages, manifests and qualification evidence.
+- The CRM 22.0 application/database pair and both settings stores.
+- Both database states after any 22.1 operational edits, pending reconciliation before fallback.
+- January’s GoGreen validation dependencies and historical evidence.
+
+Current local contents were not inspected.
+
+**No branch or workspace is recommended for removal under this assignment.**
+
+A future authorized archive should map exact refs, commit parents, unique evidence, local-only changes, sensitivity classifications and recovery dependencies to restricted recoverable copies. Verify integrity using full commit identities and SHA-256 manifests, then demonstrate recovery in an isolated environment before Rob considers any specific removal.
+
+### 9. Verification, publication and stopping point
+
+| Requirement | Result |
+|---|---|
+| Complete current authoritative shared handoff | **Completed** |
+| DRACI controlling assignment and applicable instructions | **Verified** |
+| Approved governance and review-loop procedure | **Applied** |
+| Three authorized source repositories | **Verified** |
+| Historical index and relevant volumes | **Consulted** |
+| Earlier retrospective and inventory | **Reused and selectively reconciled** |
+| CRM release ancestry and material source discrepancies | **Independently checked** |
+| Complete retrospective review | **Completed with no further necessary corrections identified** |
+| Exact historical cutoff | **Unresolved** |
+| Installed workplace executable identity | **Not verified** |
+| January mass-email production workflow | **Pending** |
+| Builds, tests, protected-data access or application changes | **None performed** |
+| Handoff updates, commits, pushes or archival operations | **None authorized or performed** |
+| Independent verification of new publication | **Not applicable** |
+
+The general completion instruction calls for publication of authorized documentation changes. The controlling December 19 handoff specifically prohibits repository publication and file writes for this investigation. Consequently, there is no new commit or unpublished documentation change awaiting a push.
+
+**My recommendation for Rob and Priya is to review the DT Associate continuity finding first, followed by GoGreen recipient eligibility before January’s production validation.** The three transferable improvements can then be assessed without adopting additional policy prematurely.
+
+**STOP — Stage B investigation complete. Awaiting Rob and Priya’s review.**
+
+---
+
 ## December 19, 2026 — CRM Stage B read-only investigation authorized; ready for normal Codex launch
 
 **READY FOR ROB'S NORMAL CODEX INSTRUCTION; NOT EXECUTED.** Rob accepted CRM 22.1 for normal daily use on December 19 after consistent work use without observed issues. January 2027's complete GoGreen mass-email production validation remains pending; do not claim it passed. The source and staging record is not proof that the exact deployed executable matches the commit.
