@@ -1,5 +1,24 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 19, 2026 — Next Codex assignment: CRM development-process retrospective (analysis only)
+
+**READY FOR ROB'S NORMAL CODEX INSTRUCTION — NOT EXECUTED.** This assignment supersedes the previous *next assignment* for planning purposes, without invalidating its completed analysis. The priority is the original DRACI objective: understand the development process and improve future project execution, **not** reopen CRM 22.1 acceptance or launch a general defect investigation.
+
+**Read and scope.** Read root `AGENTS.md`, the approved development governance, current shared/CRM handoffs, the DRACI framework and the completed Stage B and prioritized follow-up reports below. Reuse existing cited evidence before searching more history. Produce a **concise, evidence-based process retrospective**, focused on:
+1. Where time was lost: repeated attempts, integration/release detours, unclear requirements or business rules, incomplete handoffs, unnecessary checks, test-environment friction, and recovery/reconciliation loops. Distinguish unavoidable complexity from preventable rework; do not invent time estimates.
+2. Why the important detours happened: root causes versus symptoms, with concrete dated examples and source references. Distinguish verified facts, reported observations, inferences and unknowns.
+3. What worked: preservation, isolation, targeted fictional tests, reconciliation, staged release checks, handoff review, and any other practices demonstrably worth retaining.
+4. **Smallest practical improvements** for future work: rank by likely benefit and effort; identify a specific trigger, owner or checkpoint where useful. Prefer changes to existing practice over new bureaucracy. State tradeoffs and avoid treating every historical exception as a new permanent rule.
+5. A brief **keep/change/stop** summary and a suggested next decision for Rob and Priya. Identify which improvements are recommendations rather than adopted governance.
+
+**Separate application-verification track — record, do not investigate here.** Preserve DT Associate continuity and GoGreen recipient eligibility/send-date semantics as **unconfirmed operational follow-ups**. Note that a discrepancy in historical or published source does not establish behavior in Rob's installed executable; a later build may already contain a correction. For each, retain only the known evidence, the build/chronology uncertainty, and the smallest later verification gate. The current agreed CRM 22.1 rule is that a Site's assigned DT Associate remains fixed after assignment; ordinary Site saves and Activity recording must not change it. Future login-based ownership behavior is a separate, undecided project. Do not inspect protected operational data, installed binaries or local candidates under this assignment, and do not classify possible issues as confirmed defects.
+
+**Permissions and limits.** This is documentation/analysis only. Authorized to **edit and publish only `DRACI/Handoff.md`** to add the completed report as a clearly titled section **above this assignment**, preserving the prior reports and history verbatim. No other file edits. No application code, databases, tests, builds, packaging, deployment, emails, branches/worktrees, archives or cleanup. No governance changes or implementation approvals. If publication is blocked, report the exact blocker and deliver the findings in the response; do not bypass protections.
+
+**Continuous review loop and completion gate.** Before publishing, iteratively challenge the report for evidence accuracy, useful root-cause analysis, scope discipline, duplication, proportionality and actionable recommendations; correct meaningful defects until no meaningful improvements remain. Then publish the report, re-fetch and verify the published text and that only the authorized handoff file changed. Report the section title, commit and any remaining uncertainties. **STOP for Rob and Priya's review**; do not initiate follow-up work.
+
+---
+
 ## December 19, 2026 — Prioritized CRM 22.1 retrospective follow-up
 
 **December 19, 2026 · Prioritized analysis for Rob and Priya**
