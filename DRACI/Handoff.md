@@ -1,3 +1,20 @@
+## December 19, 2026 — Proposed development checklist for Rob's review
+
+**RETROSPECTIVE CONSOLIDATION COMPLETE · PROPOSED, NOT ADOPTED.** This checklist distills the completed development-process retrospective. It is not a new investigation or a change to approved governance.
+
+1. **Business-rule decisions:** Before implementing consequential writes, specify which user action or event permits the change, including important cancellation or retry exceptions. Record the decision in the existing handoff.
+2. **Accepted fixes and integration:** When combining candidates, trace each consequential accepted fix and test case to the exact integrated build. Flag missing continuity evidence before release.
+3. **Purposeful testing:** Reuse valid evidence when inputs and behavior are equivalent. Repeat a test only to resolve a named uncertainty or changed prerequisite; use realistic fictional volume where scale affects behavior.
+4. **Release qualification:** Verify that accepted corrections are present in the actual release candidate and that the packaged artifacts match the qualified build.
+5. **Preservation and recovery:** Retain isolated testing, recovery copies, and independent publication checks; preserve unique branch evidence until a separately approved archive decision.
+6. **Lean documentation:** Keep consequential decisions, case results, build identities, and unresolved exceptions in the existing authoritative handoff rather than creating duplicate tracking systems.
+
+**Continuous review loop:** Reviewed for traceability to the retrospective, ambiguity, duplication, proportionality, and scope. Consolidated overlapping test/release items and avoided introducing new approval gates. No further meaningful improvement identified in this draft.
+
+**Review gate:** Rob and Priya decide which proposed practices to adopt. Do not infer adoption or modify governance. DT Associate and GoGreen remain separate, unconfirmed operational verification items. No code, database, build, email, or branch changes authorized. After approval, proceed separately to branch preservation and cleanup planning, then Version 1 baseline.
+
+---
+
 # DRACI — Development Retrospective and Continuous Improvement
 
 ## December 19, 2026 — CRM development-process retrospective
