@@ -1,5 +1,150 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 19, 2026 — Prioritized CRM 22.1 retrospective follow-up
+
+**December 19, 2026 · Prioritized analysis for Rob and Priya**
+
+The authorized analysis is complete. **DT Associate continuity remains the highest priority, followed by GoGreen recipient eligibility before January’s mass-email validation.**
+
+I verified the [controlling DRACI assignment](https://github.com/DarkPiglet/DarkPiglet/blob/08b51f3cecf872b93f7c208928c595bdafe1c8af/DRACI/Handoff.md#L3-L19) on `DarkPiglet/DarkPiglet` `main` at `08b51f3`. CRM `master` remains at `aed51b3`. The shared handoff, applicable instructions and approved governance remain unchanged from the completed review.
+
+### 1. DT Associate continuity — highest priority
+
+#### Verified findings
+
+The published R5 source retains both overwrite mechanisms identified during Stage B.
+
+| Operation | Current published behavior |
+|---|---|
+| Ordinary Site save | Changing another Site field can write the cached, hidden DT Associate value back to the database. |
+| Direct Activity recording | FollowUp, BoxOrder, Pickup, PostersSent, ShippingLabel and Return can replace the Site assignment with the default Activity actor. |
+| Date-field revision | The separate revision path suppresses the actor-based Site update. |
+| New Site creation | Both repository insertion statements omit the explicit DT Associate default described in the December 4 candidate. |
+
+[Site save](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/Form1.vb#L1828-L1834) · [Repository persistence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/Data/CRMRepository.vb#L1207-L1226) · [Activity recording](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/Data/CRMRepository.vb#L1922-L1939) · [Site creation](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/Data/CRMRepository.vb#L1527-L1533)
+
+The December 3 candidate reportedly passed 21 guard checks. The December 4 candidate subsequently passed 49 checks, including those guards, configured-operator attribution and Site creation behavior. Rob accepted the protections. Their implementation remained local.
+
+The December 15 promotion reconciled 14 files against the accepted December 13 layout lineage. I found no documented decision deliberately reversing the earlier protections.
+
+[December 3 acceptance](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/HANDOFF.md#L1868-L1874) · [December 4 results](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/HANDOFF.md#L1830-L1838) · [December 15 qualification](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/docs/investigations/2026-12-15-crm221-r5-release-qualification-result.md#L5-L19)
+
+**Material unknowns:** The installed executable’s behavior, whether operational assignments have changed unintentionally, and the reason for the implementation discrepancy.
+
+#### Decision required from Rob
+
+My recommended business rule, subject to your approval, is:
+
+- A newly created Site receives the configured default associate.
+- An existing Site retains its assignment through ordinary saves, reuse and Activity recording.
+- Recording who performed an Activity remains independent of Site ownership.
+- Only an explicitly authorized correction or reassignment may change an existing assignment, with appropriate audit evidence.
+
+Rob needs to confirm whether any of the six Activity types should intentionally change ownership and whether deliberate reassignment is currently permitted.
+
+**Smallest subsequent check:** Once the rule is confirmed, compare the retained December 4 source and manifests against R5’s affected methods and establish the installed build identity. Reuse the existing fictional guard cases against the applicable release implementation, adding only the necessary new-Site, reuse and deliberate-correction checks.
+
+No operational database inspection is needed to establish the source discrepancy. Establishing historical operational impact would require separate authorization.
+
+### 2. GoGreen eligibility and dates — before January
+
+#### Recipient decisions
+
+CRM records selection and clearing intent. GoGreen reads active, valid email methods across linked active contacts, deduplicates them within each site and applies site suppression rules.
+
+[CRM intent resolution](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/Data/CRMRepository.vb#L284-L423) · [Replacement and clearing](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/Data/CRMRepository.vb#L493-L543) · [GoGreen reader](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/GoGreenMonthlyDrafts/src/GoGreenMonthlyDrafts/Data/CrmRecipientReader.vb#L38-L138)
+
+| Address condition | Demonstrable behavior | Recommended rule requiring Rob’s approval |
+|---|---|---|
+| Replaced address | Previous address can remain eligible. | Exclude unless intentionally retained for delivery. |
+| Explicitly cleared | Current primary becomes inactive. Older active addresses can remain eligible. | Define whether clearing removes all delivery eligibility for that contact. |
+| Intentional secondary | Active, valid secondary addresses can be included. | Preserve explicitly intended multiple recipients. |
+| Unconfirmed legacy | An active, valid legacy address can remain eligible despite uncertain CRM intent. | Require confirmation or explicit approval before use. |
+
+A blanket primary-only filter could exclude legitimate secondary recipients. Contact methods can also be shared across sites, so Rob should decide whether delivery eligibility is contact-wide or site-specific.
+
+#### Draft creation and successful sending
+
+**Verified:** The current monthly processor creates, reads back and verifies drafts. It records draft audit information without updating CRM follow-up or contact dates. The separate Graph send capability does not establish successful monthly sending.
+
+The historical README remains inconsistent with this implementation.
+
+A consequential retry condition also exists. A previously audited draft that cannot be found can be recreated. Its absence alone cannot establish whether somebody deleted, moved or sent it.
+
+[Batch processor](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/GoGreenMonthlyDrafts/src/GoGreenMonthlyDrafts/DraftBatchProcessor.vb#L58-L108) · [Graph retrieval](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/GoGreenMonthlyDrafts/src/GoGreenMonthlyDrafts/GraphApiClient.vb#L330-L366) · [Application behavior](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/GoGreenMonthlyDrafts/src/GoGreenMonthlyDrafts/MainForm.vb#L307-L313)
+
+**Recommended date rule for Rob’s decision**
+
+| Outcome | Proposed treatment |
+|---|---|
+| Draft created or verified | No outreach date change |
+| Confirmed successful send | Record the applicable follow-up once using the actual send date |
+| Cancellation or failed send | Preserve existing dates |
+| Partial success | Update only confirmed successful destinations |
+| Retry or uncertain outcome | Reconcile prior send evidence before recreating or recording anything |
+
+Rob must determine what constitutes sufficient send confirmation, whether both Site Follow Up and Contact Last Interaction should change, and how manually sent drafts are reconciled.
+
+**Smallest subsequent check:** Use fictional contacts covering the four eligibility conditions, duplicate addresses and multiple intended recipients. Exercise draft and send outcomes through controlled substitutes where feasible. Preserve actual production validation as a separate authorized activity.
+
+**January 2027 mass-email production validation remains NOT RUN / NOT VERIFIED.**
+
+### 3. Release and test evidence
+
+| Evidence | Established position |
+|---|---|
+| December 4 candidate | Reported 49/49 fictional checks. Retained local implementation. |
+| December 15 R5 source | Verified integrated application commit `84954771`. |
+| December 15 staged package | Reported 315/315 manifest matches, successful migration, contained startup and persistence checks. |
+| December 19 daily use | Rob reports consistent use without observed issues and accepts 22.1. |
+| Installed executable | Exact identity remains unverified. |
+
+[Staging evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aed51b313311a80d33d5f52174aa56db053633a6/HANDOFF.md#L1-L17) · [Daily acceptance](https://github.com/DarkPiglet/DarkPiglet/blob/08b51f3cecf872b93f7c208928c595bdafe1c8af/DRACI/Handoff.md#L455-L461)
+
+**Minimum evidence needed:** Under separate authorization, identify the executable Rob actually launches and compare its application binaries, including `CRM.dll` and the GoGreen assembly, against the final staged application manifest. Perform this read-only without launching CRM or opening its database. Investigate any mismatch before transferring existing acceptance evidence.
+
+Retain the previous migration, recovery, export, order-form and layout results wherever their inputs remain equivalent. Additional verification should concentrate on the identified DT and recipient risks. If contact-refresh behavior changes, include a representative high-volume fictional fixture and the actual nested return sequence that previously exposed termination.
+
+A broad regression rerun is unwarranted on the evidence currently available.
+
+### 4. Branch retention
+
+**No specific branch can presently be judged safe to remove.**
+
+The [existing Stage B appendix](https://github.com/DarkPiglet/DarkPiglet/blob/08b51f3cecf872b93f7c208928c595bdafe1c8af/DRACI/Handoff.md#L385-L428) remains sufficient for this decision. Eight of the ten previously targeted CRM branches contained commits outside `master`.
+
+Pruning remains blocked by:
+
+- Unique implementation and historical documentation evidence.
+- Unresolved local changes and candidate source continuity.
+- CRM 22.0 rollback dependencies and subsequent data reconciliation requirements.
+- R5 release and recovery evidence.
+- Pending GoGreen validation.
+
+A later archive decision requires exact ref identities, demonstrated equivalence or supersession, preservation of unique material, dependency clearance, integrity-verified recoverable copies, a successful recovery check and Rob’s explicit approval.
+
+### 5. Recommended decision order
+
+1. **Confirm DT Associate ownership rules**, then authorize the bounded continuity and installed-build comparison.
+2. **Confirm GoGreen recipient and successful-send rules** before January validation.
+3. **Defer branch cleanup** until outstanding evidence and recovery dependencies are resolved.
+
+An installed-build mismatch would immediately elevate release identification. Evidence of unintended assignment changes or incorrect live recipients would elevate the corresponding issue to an operational investigation.
+
+### Completion and publication status
+
+- **Authorized analysis:** Complete.
+- **Governance and review loop:** Completed with no further meaningful corrections identified.
+- **Application, database, protected-file and live-email activity:** None.
+- **Handoff edits, commits and pushes:** None. The current controlling assignment expressly prohibits publication.
+- **Independent publication verification:** Not applicable.
+
+All proposed checks and changes require separate authorization.
+
+**STOP — Awaiting Rob and Priya’s review.**
+
+---
+
 ## December 19, 2026 — Next Codex assignment: prioritize CRM retrospective follow-ups (analysis only)
 
 **READY FOR ROB'S NORMAL CODEX INSTRUCTION; NOT EXECUTED.** Rob requested an ordered, read-only follow-up to the completed Stage B retrospective before deciding on any application, data or branch changes. This entry is the current controlling assignment. The [original Stage B report](#december-19-2026--crm-221-development-retrospective-original-stage-b-report) below was copied verbatim into this handoff after that investigation ended. Its original statements that publication was withheld describe the earlier run; the copy was subsequently committed as `d2b2ba9d187de6f07bf3510db286f25942d3c9d1`. Do not rerun or rewrite Stage B.
