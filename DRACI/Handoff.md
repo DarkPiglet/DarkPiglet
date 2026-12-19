@@ -1,3 +1,5 @@
+# DRACI — Development Retrospective and Continuous Improvement
+
 ## December 19, 2026 — Proposed development checklist for Rob's review
 
 **RETROSPECTIVE CONSOLIDATION COMPLETE · PROPOSED, NOT ADOPTED.** This checklist distills the completed development-process retrospective. It is not a new investigation or a change to approved governance.
@@ -14,8 +16,6 @@
 **Review gate:** Rob and Priya decide which proposed practices to adopt. Do not infer adoption or modify governance. DT Associate and GoGreen remain separate, unconfirmed operational verification items. No code, database, build, email, or branch changes authorized. After approval, proceed separately to branch preservation and cleanup planning, then Version 1 baseline.
 
 ---
-
-# DRACI — Development Retrospective and Continuous Improvement
 
 ## December 19, 2026 — CRM development-process retrospective
 
