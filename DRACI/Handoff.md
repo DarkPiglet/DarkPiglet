@@ -1,5 +1,11 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 19, 2026 — CRM branch inventory and retention recommendations complete
+
+**STOP for Rob and Priya’s review.** [CRM branch inventory and retention review](CRM-Branch-Inventory-Review-20261219.md) covers all 32 remote CRM branches against `master` at `aed51b31`. Recommendations total 2 KEEP, 12 PRESERVE PENDING REVIEW, 2 ARCHIVE CANDIDATE and 16 REMOVE CANDIDATE. The report identifies recovery, local evidence and reference dependencies. No cleanup was performed or authorized. Rob decides any later action on exact refs separately.
+
+---
+
 ## December 19, 2026 — Next Codex assignment: CRM branch inventory and retention recommendations
 
 **READY FOR ROB'S NORMAL CODEX INSTRUCTION · NOT EXECUTED.** Rob approved this separate, read-only inventory and documentation task after adopting the four DRACI governance additions in `Development Governance/Approved-Rules.md` (commit `797147de92ed23c33f3032db35e1dee40bf3b169`). The earlier proposed checklist below is historical; this entry records the current assignment. No branch cleanup decision has been made.
