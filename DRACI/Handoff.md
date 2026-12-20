@@ -1,6 +1,8 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
-## December 20, 2026 — Five CRM remote refs: APPROVED CONDITIONAL EXECUTION (READY FOR CODEX AFTER VERIFIED PUBLICATION)
+## December 20, 2026 — Five CRM remote refs: APPROVED CONDITIONAL EXECUTION (COMPLETE · FIVE DELETED)
+
+**STOP for Rob and Priya.** The [execution report](CRM-Five-Branch-Removal-Execution-20261220.md) records five authorized remote deletions and zero blocked rows. Independent Git and GitHub checks confirmed all 16 remaining heads unchanged and zero tags. Local evidence was preserved. Six upstream settings now point to retired names. No additional cleanup is authorized.
 
 **Decision and authorization.** Rob expressly approved executing removal of each of the five exact remote names below **within this Codex run** if, and only if, its final independent safeguards pass. No extra approval is required for a passing row. A blocked row stays intact, with the reason recorded; continue with independent safe rows, but stop the whole batch on shared risk. This supersedes the previous read-only/stop-for-approval instruction **only for these five remote refs**. Do not repeat the completed preflight or earlier cleanup except for necessary execution-time rechecks.
 
