@@ -1,5 +1,17 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 20, 2026 — Z: folder visibility diagnostic (NEXT ACTION · READ ONLY)
+
+**STOP for Rob and Priya after diagnostic.** This instruction supersedes the earlier recursive old-test-releases inventory for the next run only. Rob's Windows VM File Explorer screenshots show `Z:\CRM\Old test releases` and its nested `old Weekly log versions` folder. Codex's previous run reported the lowercase-spelled target absent. Windows ordinarily ignores path capitalization; do not assume case is the cause.
+
+**Perform only a visibility diagnostic.** In the same Windows Dev execution context Codex used for the failed attempt, report Windows identity/session context, whether `Z:\` and `Z:\CRM` are accessible, and list the **immediate child directories only** of `Z:\CRM`, preserving exact displayed names. Check `Z:\CRM\Old test releases` using its exact visible spelling and report its existence/access status. If visible, list only its immediate child directory names and check the nested `old Weekly log versions` directory. If missing, report the exact error, context and observed parent listing; do not guess, remap drives or search elsewhere. No recursion, hashes, ZIP inspection, database access or recovery tests in this run.
+
+**Boundaries.** Read-only metadata listing only. Do not change drive mappings, permissions, files, database contents, Git refs, branches or settings. Preserve all seven held branches (rows 12, 16, 17, 18, 27, 29, 31). No Gate A/B progression or deletion. Publish a concise diagnostic result, independently verify the published result and handoff, then STOP for Rob and Priya. Do not automatically resume inventory even if visibility succeeds.
+
+**Continuous review.** Pass 1: narrowed the action to parent-child visibility rather than another full inventory. Pass 2: checked screenshot spelling, Windows case-insensitivity, execution-context comparison and exact errors. Pass 3: verified read-only boundaries, all seven holds, explicit STOP and no automatic follow-on. No further material instruction gaps identified.
+
+---
+
 ## December 20, 2026 — Focused follow-up: old test releases (BLOCKED · PATH UNAVAILABLE)
 
 **STOP for Rob and Priya.** Windows Dev could not find `Z:\CRM\old test releases`. The [follow-up report](CRM-Old-Test-Releases-Followup-20261220.md) records the folder’s absence during the prior scan and the remaining gaps for rows 12, 29 and 31. No inventory or recovery ran. All seven holds remain. Please confirm the exact accessible Windows path.
