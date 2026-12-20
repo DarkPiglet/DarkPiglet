@@ -1,6 +1,8 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
-## December 20, 2026 — Old test releases targeted inventory (NEXT ACTION · READ ONLY)
+## December 20, 2026 — Old test releases targeted inventory (COMPLETE · SEVEN HELD)
+
+**STOP for Rob and Priya.** The [targeted inventory](CRM-Old-Test-Releases-Inventory-20261220.md) found a distinct Test 14 ZIP and plan, six duplicate ZIPs and four verified files in the extracted row 27 release. Row 12 still needs original archive provenance. Rows 29 and 31 still require independent Git recovery verification. All seven holds remain. Neither gate advanced.
 
 **Authorization and scope.** The visibility diagnostic at commit `1380c22` confirmed `Z:\CRM\Old test releases` and nested `old Weekly log versions` accessible to Windows Dev. This instruction supersedes the completed visibility diagnostic for the next Codex run only. Recursively inventory this specific historical folder, including ZIPs and extracted releases, concentrating on unresolved rows **12, 29 and 31**. Do not repeat the prior broad `Z:\CRM` inventory. The early Weekly Logger files are historical context, not presumed evidence for later contact-save Git branches.
 
