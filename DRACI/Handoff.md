@@ -1,6 +1,40 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
-## December 20, 2026 — Approved staged CRM remote cleanup (READY FOR ROB'S CODEX LAUNCH)
+## December 20, 2026 — Approved staged CRM remote cleanup (COMPLETED WITH TWO BLOCKED)
+
+**COMPLETED WITH TWO BLOCKED · STOP for Rob and Priya.** On December 20, 2026, Codex removed 11 approved remote branch names from [DarkPiglet/Weekly-Logger-Search-Application](https://github.com/DarkPiglet/Weekly-Logger-Search-Application) (ID 1345649290). All 21 remaining branches kept their original tips, including both Batch B names. No tag changed. The 12 previously blocked candidates remain outside this run.
+
+### Execution manifest
+
+[Approved instruction](https://github.com/DarkPiglet/DarkPiglet/blob/11efde43aff64b32d3a4fb76d3f62f28497af51c/DRACI/Handoff.md#L3-L17) · [Local verification](https://github.com/DarkPiglet/DarkPiglet/blob/11efde43aff64b32d3a4fb76d3f62f28497af51c/DRACI/CRM-Branch-Local-Evidence-Verification-20261220.md#L13-L44) · [Preparation plan](https://github.com/DarkPiglet/DarkPiglet/blob/11efde43aff64b32d3a4fb76d3f62f28497af51c/DRACI/CRM-Branch-Cleanup-Preparation-20261220.md#L15-L46)
+
+Names are relative to `refs/heads/`. Every observed SHA matched both manifests. Before each Batch A deletion, I checked the repository ID, default branch and expected heads. GitHub reported no protected flags, open pull requests or published releases. No new dependency surfaced. Git checked all advertised heads and tags, then required the exact SHA with `--force-with-lease`. A dry run rejected a stale lease and accepted the correct one. After each deletion, fresh Git and GitHub API reads confirmed absence and exact agreement on every remaining head. Batch A postchecks ran from 16:05:48 through 16:07:29 UTC.
+
+| Row | Remote branch | Expected = observed SHA | Preflight | Action | Independent postcheck |
+|---|---|---|---|---|---|
+| 08 | `codex/integrate-monthly-drafts-maintenance` | `4a8f082b7b08b89b651a1778e4d8c608adabab54` | PASS | Deleted | Absent · 31 remain |
+| 09 | `codex/independent-gogreen-db` | `4164b9362c6c538197c0ed426aa6ae66ac933588` | PASS | Deleted | Absent · 30 remain |
+| 10 | `codex/box-order-workflow` | `b88b2f1da52dae5008f2947c59795fc167b9c90a` | PASS | Deleted | Absent · 29 remain |
+| 11 | `codex/crm-v10-test-13-site-agreements` | `745cca6c39d5c8ffa15f92ad68f01bebd63a1f2f` | PASS | Deleted | Absent · 28 remain |
+| 13 | `codex/business-rule-guardrails` | `90d6a102d5eb97aeb17af7f90641e1d79a0bdc0b` | PASS | Deleted | Absent · 27 remain |
+| 14 | `codex/deployment-path-portability` | `78970947ea657dce4f3044ee94eebc007392d3d0` | PASS | Deleted | Absent · 26 remain |
+| 15 | `codex/deployment-update-safety` | `17a62e4a6f3378908b63020a5270f2fc0982129e` | PASS | Deleted | Absent · 25 remain |
+| 21 | `codex/crm-test22-five-coverage-tests-20261021` | `89c70f57eca668f4e4459ddb6c6d080f8cb9498b` | PASS | Deleted | Absent · 24 remain |
+| 24 | `codex/stage4-backup-path-validation-20261025` | `5557fd15d6a412861629062a4bca6563c087d2ac` | PASS | Deleted | Absent · 23 remain |
+| 25 | `codex/crm-22-1-ui-test-assertions-20261107` | `7d959edcdd63830b88c244668a37977b6498fcc3` | PASS | Deleted | Absent · 22 remain |
+| 28 | `codex/october13-crm-work` | `3db33ca6ad96ecf72075dc2428069c2d8918ba0c` | PASS | Deleted | Absent · 21 remain |
+| 30 | `codex/crm-contact-save-fix` | `d502271dd66fa5b0a9491c7ec67e54b51cdbd0c6` | BLOCKED | Skipped | Present · unchanged |
+| 32 | `codex/test22-manual-findings-20261026` | `07e779f161671d509ef60622072605f461aa2af7` | BLOCKED | Skipped | Present · unchanged |
+
+**Batch A recovery.** All 11 tips remain reachable from [unchanged master](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/commit/aed51b313311a80d33d5f52174aa56db053633a6). Codex verified local branches at each exact tip, ten in the primary checkout and row 25 in `CRM221TestFix1` without an upstream. The ten primary branches were not checked out. Their tracking settings may become stale. No local branch, checkout or tracking configuration was changed.
+
+**Preservation checks.** Under `DESKTOP-UH85JC0\Dev`, the [row 24 log, UI evidence and isolated history](https://github.com/DarkPiglet/DarkPiglet/blob/11efde43aff64b32d3a4fb76d3f62f28497af51c/DRACI/CRM-Branch-Local-Evidence-Verification-20261220.md#L52-L56) passed recheck. The Stage 5 log and both UI source hashes matched. The staged previews still contained one and 81 paths respectively. All 37 UI evidence files were present, nonempty and hashed (D2/F1/I1/P1 · 5/14/9/9). All 16 TRX hashes matched the local verification run. The isolated chain remained `02bad2fa → 86a1dffc → 3db33ca6`. No evidence, application, package or database was modified.
+
+**Batch B recovery gate.** The [existing local copies](https://github.com/DarkPiglet/DarkPiglet/blob/11efde43aff64b32d3a4fb76d3f62f28497af51c/DRACI/CRM-Branch-Local-Evidence-Verification-20261220.md#L58-L69) share one VM. No independently durable destination with existing authorization for these Git objects was established. Both remote names remain in place. No preservation write or restore test ran. A later attempt needs an approved off-VM location with create-only write and readback access, followed by isolated recovery of each exact commit and tree. No other ref or tag was created.
+
+Any restoration of a deleted name requires separate authorization. Check that the name is still absent and recover only its recorded SHA. Never overwrite a replacement. No subsequent cleanup phase was launched.
+
+### Original approved instructions
 
 **Rob's decision.** Rob authorized a controlled attempt to remove up to 13 exact CRM remote branch names today, with no pressure to reach 13: Batch A (11) first, Batch B (2) only if independent durable recovery and a successful restore test are demonstrated. After the completed execution report, return to the 12 previously blocked REMOVE candidates in a *new, separately authorized* assignment. This entry records the approved scope; it does not itself launch Codex. The previous read-only assignment is completed, not renewed.
 
