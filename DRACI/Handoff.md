@@ -1,6 +1,8 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
-## December 20, 2026 — Five verified CRM removal candidates: execution preparation (READY FOR CODEX READ-ONLY PREFLIGHT; NO DELETION AUTHORITY)
+## December 20, 2026 — Five verified CRM removal candidates: execution preparation (PREFLIGHT COMPLETE · NO DELETION AUTHORITY)
+
+**STOP for Rob and Priya.** The [conditional five-row proposal](CRM-Five-Branch-Removal-Preflight-20261220.md) records five exact tip and ancestry matches. All five passed for separate approval only. Detailed private rules and external automation remain unverified. Approval would need to cover six stale upstream settings and the exact-SHA safeguards. No CRM changes were made.
 
 **Authorization and boundary.** Rob approved preparing the five PASS candidates from the completed twelve-branch report at commit `fd24d5e3e5ea249e03a48038516801f2611b6d14`. This authorizes a focused read-only execution-preparation assignment and publication of DRACI findings only. It does **not** authorize removal of any GitHub branch. Codex must stop for Rob and Priya to approve the exact removal manifest before any remote deletion. Do not repeat the retrospective, the prior eleven-branch deletion, or the full twelve-branch verification.
 
