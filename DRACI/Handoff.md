@@ -890,3 +890,9 @@ This handoff is separate from the [active CRM/shared handoff](../Shared%20Notes/
 ## December 20, 2026 — CRM branch retention review complete
 
 The [CRM branch retention follow-up](CRM-Branch-Retention-Followup-20261220.md) covers all 32 branches and records four revised recommendations. Ten branches remain on hold pending evidence checks. No cleanup was authorized or performed. **STOP for Rob and Priya’s review.**
+
+---
+
+## December 20, 2026 — Governance refinement approved
+
+Rob approved the [section 9 refinement](../Development%20Governance/Approved-Rules.md#9-evidence-retention-and-proportionate-retrospective) to keep investigation, decisions and cleanup separate and avoid reopening settled work. No cleanup was authorized.
