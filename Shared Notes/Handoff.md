@@ -1,3 +1,15 @@
+# December 20, 2026 — CRM 22.1 DT Associate and Salesperson investigation complete
+
+**Source review complete. Current data NOT VERIFIED. Version 1 certification pending. STOP for Rob/Priya.** Rob's standard launch covered only the [December 20 assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/afbfeed23dacf345552ffdca93067e3eea23ff64/HANDOFF.md#L1-L13) on CRM `master`. [Report with source references and correction proposal](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/08c81e0e3fc4bd67fbf09eb44456ddcf1261db27/docs/investigations/2026-12-20-crm221-dt-associate-salesperson-integrity.md) · [Project closeout](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/8458c79ba1fc0194e8d7ae4f003fee3b872bbc05/HANDOFF.md). The December 15 R5 dispatch remains retired.
+
+The published source can replay cached DT text on a Site edit and overwrite it from the default actor for six direct activity types. Both paths predate R5. The earlier 21/21 guard and 49/49 configured-operator results apply to separate fictional candidates. Site text, legacy Company text and dated salesperson assignments can diverge. Agreement exports may change, and History can show a current name for an older event.
+
+No offline copy was expressly authorized for this assignment. Counts, transpositions and installed behavior remain unverified. Rob must confirm the Herd/Hurd and Chelsea/Chelsie identities, September 18 boundary and site versus agreement authority. Preserve Jeff's history, documented exceptions and later edits. Reconcile and test the missing protections on fictional data before considering an audited correction. A reviewed test plan and separate approval are required.
+
+Both current handoffs, applicable AGENTS, approved governance and the canonical review loop were reconciled. The final review found no further required change. Documentation only, December 20 afternoon PST under the verified Dev identity in isolated Git copies. The older CRM checkout and divergent shared checkout with unpublished work remain untouched. No database, runtime, build, tests, code change, migration, package, branch switch, cleanup or cutover.
+
+---
+
 # December 15, 2026 — CRM 22.1 R5 DAILY STAGING COMPLETE
 
 **STAGED FOR ROB'S CUTOVER REVIEW; NOT CUT OVER. DISPATCH `CRM221-R5-DAILY-20261215` RETIRED.** The accepted R5 source was recovered and qualified, then published as application commit `84954771b5ad7c190bb63196ee650d45cada733b`. That exact reviewed result was fast-forwarded into `DarkPiglet/Weekly-Logger-Search-Application` `master`; the sanitized project closeout is remote commit `aed51b313311a80d33d5f52174aa56db053633a6`. Independent fetches matched the published branch/master commits and trees. The prior master was preserved in history; no force, reset, cleanup, conflict expansion, or branch deletion occurred.
