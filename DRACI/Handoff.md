@@ -1,6 +1,8 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
-## December 20, 2026 — Z: folder visibility diagnostic (NEXT ACTION · READ ONLY)
+## December 20, 2026 — Z: folder visibility diagnostic (COMPLETE · VISIBLE)
+
+**Result.** Windows Dev listed 17 immediate directories under `Z:\CRM` and 27 under `Z:\CRM\Old test releases`. The nested `old Weekly log versions` directory was visible. The [diagnostic report](CRM-Folder-Visibility-20261220.md) preserves the exact names and session context. The earlier failure remains unexplained. All seven holds remain. No inventory resumed.
 
 **STOP for Rob and Priya after diagnostic.** This instruction supersedes the earlier recursive old-test-releases inventory for the next run only. Rob's Windows VM File Explorer screenshots show `Z:\CRM\Old test releases` and its nested `old Weekly log versions` folder. Codex's previous run reported the lowercase-spelled target absent. Windows ordinarily ignores path capitalization; do not assume case is the cause.
 
