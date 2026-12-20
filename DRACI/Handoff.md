@@ -1,6 +1,8 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
-## December 20, 2026 — Focused follow-up: old test releases (READY FOR CODEX · READ ONLY)
+## December 20, 2026 — Focused follow-up: old test releases (BLOCKED · PATH UNAVAILABLE)
+
+**STOP for Rob and Priya.** Windows Dev could not find `Z:\CRM\old test releases`. The [follow-up report](CRM-Old-Test-Releases-Followup-20261220.md) records the folder’s absence during the prior scan and the remaining gaps for rows 12, 29 and 31. No inventory or recovery ran. All seven holds remain. Please confirm the exact accessible Windows path.
 
 **Decision.** Rob copied a previously separate historical test-release folder into `Z:\CRM\old test releases` after the prior inventory. This is the last likely additional source among the material Rob has gathered, not proof that no other evidence exists. This assignment supersedes the earlier broad `Z:\CRM` inventory instruction for the next run only. Do not repeat the broad inventory or resume recovery/deletion.
 
