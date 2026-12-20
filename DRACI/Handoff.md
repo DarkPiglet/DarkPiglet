@@ -896,3 +896,9 @@ The [CRM branch retention follow-up](CRM-Branch-Retention-Followup-20261220.md) 
 ## December 20, 2026 — Governance refinement approved
 
 Rob approved the [section 9 refinement](../Development%20Governance/Approved-Rules.md#9-evidence-retention-and-proportionate-retrospective) to keep investigation, decisions and cleanup separate and avoid reopening settled work. No cleanup was authorized.
+
+---
+
+## December 20, 2026 — CRM branch retention reconciliation complete
+
+The [reconciliation](CRM-Branch-Retention-Reconciliation-20261220.md) identifies which lessons and technical records are already preserved and revises nine branch recommendations. Four refs remain pending review. No cleanup was authorized or performed.
