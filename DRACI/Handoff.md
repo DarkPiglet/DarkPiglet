@@ -1,5 +1,29 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 20, 2026 — Five verified CRM removal candidates: execution preparation (READY FOR CODEX READ-ONLY PREFLIGHT; NO DELETION AUTHORITY)
+
+**Authorization and boundary.** Rob approved preparing the five PASS candidates from the completed twelve-branch report at commit `fd24d5e3e5ea249e03a48038516801f2611b6d14`. This authorizes a focused read-only execution-preparation assignment and publication of DRACI findings only. It does **not** authorize removal of any GitHub branch. Codex must stop for Rob and Priya to approve the exact removal manifest before any remote deletion. Do not repeat the retrospective, the prior eleven-branch deletion, or the full twelve-branch verification.
+
+**Authoritative scope.** Target only repository `DarkPiglet/Weekly-Logger-Search-Application` (ID `1345649290`) and these five remote `refs/heads/` names at their recorded full tips:
+
+| Row | Exact branch | Recorded SHA |
+|---|---|---|
+| 19 | `codex/test22` | `ae4f91f2001da3e722d5223ac6456dd2063383df` |
+| 20 | `codex/crm-test22-contact-save-integration-20261021` | `bc537a415d2bd622b27a38f38579b4d1d7889dca` |
+| 22 | `codex/t22-m2-agreement-doc-correction-20261021` | `6301f0cb91174047f52781767492421aafe49ff3` |
+| 23 | `codex/t22-m1-upgrade-audit` | `26ceb24a77b25b4d44dabed31db1b5465d70f2b4` |
+| 26 | `codex/t22-m1-semantic-verification-fix-20261022` | `03815c673c09062fa8a1b064d31ef31f5fb7b166` |
+
+**Required preflight.** Recheck the live repository ID/default branch, exact remote names and full tips, protection/private rules to the extent accessible, open PRs, current consumers, and reachability of the exact tips from `master`. Reconcile local checkout and tracking evidence from [the focused report](CRM-Branch-Blocked-Candidates-Verification-20261220.md) and [earlier local verification](CRM-Branch-Local-Evidence-Verification-20261220.md). Specifically preserve row 19's portable output, row 20's build/test output, row 22's historical handoff-only differences, row 23's audit checkout, and row 26's two trackers, diagnostic evidence, detached `t22-synthetic-preparation` folder, 313 untracked preparation paths and two run logs. Local branches, worktrees, ignored files, databases, packages, test results, logs and untracked evidence must remain untouched. Check that no new external dependency needs the remote names; report unobservable private automation as a limitation rather than claiming its absence.
+
+**Deliverable.** Publish an exact five-row conditional deletion proposal with current SHA, ancestry, remote-name dependency, preserved evidence, identified custodian, PASS/BLOCKED, stop reason and final execution-time guard. State that stale upstream links can result from remote deletion and that later pushes could recreate names. Propose a guarded atomic expected-SHA/lease operation for a *future separately approved* execution; if that guard cannot be enforced, block the proposal. Independently verify published documentation and stop for Rob and Priya's decision. A PASS here means only eligible for separate approval, not permission to delete.
+
+**Hard stops.** No branch deletion/creation/rename, tags, archival, Git ref or upstream edits, checkout/reset/clean/stash, source/test changes, local evidence or database changes, recovery writes, or changes outside DRACI documentation. Keep the seven still blocked rows (12, 16–18, 27, 29, 31), the two Batch B recovery-blocked names (30, 32), four pending-review branches, audit-ledger archive, two KEEP refs and eleven already removed names outside scope. Stop a row on drift, missing evidence, unverified preservation, new consumers, or inadequate access; stop the group on shared risk. No target count overrides safeguards.
+
+**Instruction continuous-improvement review.** Pass 1 checked the five exact full SHAs against Codex's published PASS manifest, kept all seven blocked cases and other held categories outside scope, and distinguished proposal preparation from deletion authority. Pass 2 rechecked worktree/ignored evidence retention, row 26's second tracker and untracked preparation material, stale upstream effects, live preflight, guarded deletion as a future gate, publication verification and stop conditions; no further meaningful instruction correction identified. This is instruction review, not proof of future execution safety.
+
+---
+
 ## December 20, 2026 — Twelve blocked CRM removal candidates: focused verification (VERIFICATION COMPLETE)
 
 **STOP for Rob and Priya.** The [twelve-branch verification](CRM-Branch-Blocked-Candidates-Verification-20261220.md) matched every expected tip. Rows 19, 20, 22, 23 and 26 passed for future remote-only consideration. Rows 29 and 31 lack verified independent Git recovery. Rows 12, 16–18 and 27 remain blocked on recovery evidence. No CRM change was made or authorized.
