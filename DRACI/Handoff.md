@@ -1,6 +1,8 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
-## December 20, 2026 — Twelve blocked CRM removal candidates: focused verification (READY FOR ROB'S CODEX LAUNCH)
+## December 20, 2026 — Twelve blocked CRM removal candidates: focused verification (VERIFICATION COMPLETE)
+
+**STOP for Rob and Priya.** The [twelve-branch verification](CRM-Branch-Blocked-Candidates-Verification-20261220.md) matched every expected tip. Rows 19, 20, 22, 23 and 26 passed for future remote-only consideration. Rows 29 and 31 lack verified independent Git recovery. Rows 12, 16–18 and 27 remain blocked on recovery evidence. No CRM change was made or authorized.
 
 **Authorization and boundary.** Rob approved preparation of this next focused assignment after the independently verified 11-branch remote cleanup recorded at commit `3ae14d6c3c5832cd0ddbbf448046cfbab224ae43`. This handoff is **documentation and read-only verification only**. Launch occurs only through Rob's separate standard Codex prompt. The previous 11 deletions are complete; do not repeat them, restore them, or restart the retrospective. Do not assume that an earlier read-only PASS grants deletion authority.
 
