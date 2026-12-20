@@ -1,5 +1,11 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 20, 2026 — CRM branch cleanup weekend closure (PAUSED UNTIL VERSION 1.1 STAMP)
+
+**Decision recorded:** [CRM-Branch-Weekend-Closure-20261220.md](CRM-Branch-Weekend-Closure-20261220.md). Sixteen remote heads remain: keep 2, retain 7 historical recovery holds, retain 7 other pending-review branches. Five prior deletions were verified. No further branch deletion, inventory, archive operation or recovery work is authorized. Reassess after Version 1.1 is formally stamped; that milestone is not automatic deletion authority.
+
+---
+
 ## December 20, 2026 — Old test releases targeted inventory (COMPLETE · SEVEN HELD)
 
 **STOP for Rob and Priya.** The [targeted inventory](CRM-Old-Test-Releases-Inventory-20261220.md) found a distinct Test 14 ZIP and plan, six duplicate ZIPs and four verified files in the extracted row 27 release. Row 12 still needs original archive provenance. Rows 29 and 31 still require independent Git recovery verification. All seven holds remain. Neither gate advanced.
