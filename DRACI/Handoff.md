@@ -1,5 +1,11 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 20, 2026 — Focused CRM branch-retention follow-up prepared
+
+**READY FOR ROB'S SEPARATE CODEX LAUNCH · NOT EXECUTED.** Rob approved publication of the [focused follow-up assignment](CRM-Branch-Retention-Followup-Assignment-20261220.md) and the corresponding cross-project governance refinement in [Approved-Rules.md](../Development%20Governance/Approved-Rules.md). The December 19 32-branch inventory remains the baseline, not a cleanup authorization. The preliminary review agreed to retain `master` and `crm-22.1-r5-manual-layout-fixes`; several pending branches require evidence checks, with review paused at Option A P1. Codex should resolve all reasonably accessible read-only evidence questions before returning only genuine blockers and decisions. No Codex run, protected access, archive, branch change or removal has been authorized or performed by this documentation publication.
+
+---
+
 ## December 19, 2026 — CRM branch inventory and retention recommendations complete
 
 **STOP for Rob and Priya’s review.** [CRM branch inventory and retention review](CRM-Branch-Inventory-Review-20261219.md) covers all 32 remote CRM branches against `master` at `aed51b31`. Recommendations total 2 KEEP, 12 PRESERVE PENDING REVIEW, 2 ARCHIVE CANDIDATE and 16 REMOVE CANDIDATE. The report identifies recovery, local evidence and reference dependencies. No cleanup was performed or authorized. Rob decides any later action on exact refs separately.
