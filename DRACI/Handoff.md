@@ -1,5 +1,29 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 20, 2026 — Seven recovery-blocked CRM refs: focused recovery gates (READY FOR CODEX; NO DELETION OR PRESERVATION WRITES)
+
+**Current decision.** The five-ref deletion run at commit `789ea6860bb4985b24e6d84807fb1a17c5b2d629` is complete, leaving 16 remote refs. Rob directed the next cleanup step. This assignment is the **seven previously blocked rows only**, with one continuous verification-and-eligibility workflow; it does not authorize deleting these seven or creating/copying/altering protected recovery artifacts. Once actual independent recovery is verified, Codex may prepare an exact conditional deletion manifest for a separately authorized execution. Do not interpret prior five-ref conditional approval as authority for these seven.
+
+**Authoritative evidence.** Reuse [the twelve-branch verification](CRM-Branch-Blocked-Candidates-Verification-20261220.md) and [earlier local evidence](CRM-Branch-Local-Evidence-Verification-20261220.md); no repeat broad archaeology. Repository `DarkPiglet/Weekly-Logger-Search-Application`, ID `1345649290`. Verify current exact tips before relying on historical results:
+
+| Row | Exact remote name | Expected SHA | Unresolved gate |
+|---|---|---|---|
+| 12 | `codex/crm-v10-test-14-acceptance-fixes` | `c8b93283fb27a55b371da1d85cc48da19df75134` | Practice ZIP provenance and independent recovery of working snapshot |
+| 16 | `codex/test20-october7` | `4eff2ffde6084be88a7bea7a7302b15814413c70` | October 7 ZIP pair authenticated against historical digest |
+| 17 | `codex/test20-october8-recovery` | `1c7faaa7cda0397607110af2c9f1392688f0c53c` | October 8 recovery pair and provenance |
+| 18 | `codex/test20-october12-recovery` | `359d9b15f694f14e92e812eec20e60eeb7320f48` | October 12 ZIP pair and schema-24 recovery |
+| 27 | `codex/stage7-post-visible-backup-20261025` | `5df327a0539e224e1283590f47cd716502760a70` | Portable ZIP, coherent database copies and isolated recovery proof |
+| 29 | `codex/crm-test22-contact-save-synthetic-package-20261021` | `5d250890226cc1560158e57f5836cfde7f5df47e` | Original validation Git commit independently recoverable off VM |
+| 31 | `codex/crm-contact-save-focused-follow-up` | `149b4a7d7513ac11bf26780c9ef0f3b97b58cd12` | Both original Git commits independently recoverable off VM |
+
+**One focused workflow.** For each row, check only the documented missing evidence using already authorized read access; identify actual storage custodian, authentic hashes/manifest, distinct failure domains and proof of restoration. Distinguish size/existence checks from content verification and successful recovery. Do not assume that two paths on the same VM constitute independent storage. Do not inspect live/working databases or their WAL/SHM, modify packages, or conduct new preservation writes without separately granted authority. Where authorized non-destructive verification is insufficient, report the **minimum specific permission**, path, custodian and test needed; do not improvise. For 29/31, a ZIP or replay is not a substitute for preserving original Git objects and testing restoration of exact commit and tree. For 27, preserve all sidecars and avoid any recovery test against production or staging files.
+
+**Deliverable.** Publish one seven-row DRACI report with exact ref/SHA, evidence checked, current PASS/BLOCKED, independently verified recovery location and restore result (or explicit unknown), custodian, next action, and exact execution-time guard. Combine all feasible verification and conditional *preparation* in this single run, but do not delete branches, change local upstreams, or create archives. A PASS is eligibility for a future separately approved guarded remote-only deletion; no count target. If permissions are needed, group them into one narrowly scoped approval request rather than multiple speculative tasks. Preserve all other nine refs and all local evidence. Independently refetch the published report and updated handoff, then stop for Rob and Priya.
+
+**Continuous-improvement instruction review.** Pass 1 checked seven exact rows and hashes, their split into five package/database cases plus two Git-history cases, and no overlap with the five completed removals. Pass 2 checked independent recovery versus mere metadata, minimal permission boundaries, protected database sidecars, separate deletion authority, and a single consolidated output. No further meaningful corrections identified.
+
+---
+
 ## December 20, 2026 — Five CRM remote refs: APPROVED CONDITIONAL EXECUTION (COMPLETE · FIVE DELETED)
 
 **STOP for Rob and Priya.** The [execution report](CRM-Five-Branch-Removal-Execution-20261220.md) records five authorized remote deletions and zero blocked rows. Independent Git and GitHub checks confirmed all 16 remaining heads unchanged and zero tags. Local evidence was preserved. Six upstream settings now point to retired names. No additional cleanup is authorized.
