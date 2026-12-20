@@ -1,6 +1,8 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
-## December 20, 2026 — Seven recovery-blocked CRM refs: combined Gate A / Gate B (CONDITIONAL REMOTE EXECUTION)
+## December 20, 2026 — Seven recovery-blocked CRM refs: combined Gate A / Gate B (COMPLETE · SEVEN BLOCKED)
+
+**STOP for Rob’s review.** The [seven-row recovery report](CRM-Seven-Branch-Recovery-Gates-20261220.md) records seven Gate A holds and zero deletions. Independent recovery and successful isolated restoration remain unverified. Gate B did not run. Git and GitHub agreed on every original tip. The report lists the evidence and narrow permissions needed for each row.
 
 **Authorization.** Rob requested one continuous assignment with Gate A verification and Gate B conditional removal, rather than two Codex round trips. This replaces the earlier seven-ref Gate-A-only instruction. **Remote deletion is permitted only for an exact row whose independent recovery evidence and every execution safeguard actually pass.** No new backup, archive, restore-test write, protected-file inspection or local cleanup is implicitly authorized. If such action is necessary, BLOCK that row and request its narrow permission; do not assume consent. No target number overrides recovery.
 
