@@ -1,6 +1,8 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
-## December 20, 2026 — CRM history inventory at Z:\CRM (READY FOR CODEX · READ ONLY)
+## December 20, 2026 — CRM history inventory at Z:\CRM (INVENTORY COMPLETE · READ ONLY)
+
+**STOP for Rob and Priya.** The [working collection inventory](CRM-History-Inventory-20261220.md) confirms exact ZIP matches for rows 16–18 and 27. Row 12 lacks original archive provenance. Supporting files cannot establish Git recovery for 29 or 31. All seven holds remain. Gate B stayed closed. No restore, cleanup or CRM ref change occurred.
 
 **Decision and scope.** Rob identified `Z:\CRM` as the reorganized working collection of CRM and earlier Weekly Logger materials, including historical ZIP packages, extracted folders, manual acceptance plans and related spreadsheets. For this assignment inspect `Z:\CRM` only; do not assume the Z drive is a recovery destination. This focused inventory supersedes any suggestion to resume the stopped recovery/deletion assignment at commit `cb8e8fc2cc90861b3f2f3c27377caf8386318a5c`. Keep all seven refs unchanged.
 
