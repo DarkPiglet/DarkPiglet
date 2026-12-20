@@ -1,5 +1,29 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 20, 2026 — Five CRM remote refs: APPROVED CONDITIONAL EXECUTION (READY FOR CODEX AFTER VERIFIED PUBLICATION)
+
+**Decision and authorization.** Rob expressly approved executing removal of each of the five exact remote names below **within this Codex run** if, and only if, its final independent safeguards pass. No extra approval is required for a passing row. A blocked row stays intact, with the reason recorded; continue with independent safe rows, but stop the whole batch on shared risk. This supersedes the previous read-only/stop-for-approval instruction **only for these five remote refs**. Do not repeat the completed preflight or earlier cleanup except for necessary execution-time rechecks.
+
+**Source of truth.** [Five-row preflight](CRM-Five-Branch-Removal-Preflight-20261220.md) at commit `241e8c88f596361e22632dd48fe7515dcb41dcc0`. Target exclusively `DarkPiglet/Weekly-Logger-Search-Application`, repository ID `1345649290`, default `master`. Exact remote ref and mandatory expected tip:
+
+| Row | Remote ref | Expected full SHA |
+|---|---|---|
+| 23 | `refs/heads/codex/t22-m1-upgrade-audit` | `26ceb24a77b25b4d44dabed31db1b5465d70f2b4` |
+| 20 | `refs/heads/codex/crm-test22-contact-save-integration-20261021` | `bc537a415d2bd622b27a38f38579b4d1d7889dca` |
+| 19 | `refs/heads/codex/test22` | `ae4f91f2001da3e722d5223ac6456dd2063383df` |
+| 22 | `refs/heads/codex/t22-m2-agreement-doc-correction-20261021` | `6301f0cb91174047f52781767492421aafe49ff3` |
+| 26 | `refs/heads/codex/t22-m1-semantic-verification-fix-20261022` | `03815c673c09062fa8a1b064d31ef31f5fb7b166` |
+
+**Execution gates, one row at a time in listed order.** Immediately before each deletion, independently confirm canonical repo identity, default branch, unchanged expected tip, reachability from master, open PRs, protections/rules and consumers (including private automation as far as available), preservation of all row-specific local evidence and unaffected other refs/tags. Private rule/API restrictions are **not** proof of safety: if any applicable enforcement or consumer risk cannot be adequately resolved, block that row; if it affects all rows, halt the batch. Treat the six stale local upstream settings as an acknowledged consequence, **not** authority to modify them. Stop on drift, new consumers, missing evidence, inadequate access or unclear protection. No target count overrides these gates.
+
+For each passing row, use only the canonical CRM remote and a single atomic deletion with explicit `--force-with-lease=<full-ref>:<exact-40-character-SHA>` and deletion refspec `:<full-ref>`; reject if lease semantics cannot be guaranteed. No unguarded deletion, force, extra refspec, tags, implicit push, or overwrite. After each operation independently check Git and GitHub for absence, unchanged remaining heads/tags and preserved local evidence. If any check disagrees, stop and report; do not automatically restore or overwrite. Record exact PASS/DELETED or BLOCKED status, observed tip, checks and reasons in a DRACI execution report, then independently refetch published results.
+
+**Hard boundary.** Remote-only deletion of the five names above. Preserve every local branch, checkout, worktree, upstream configuration, database, package, ignored/untracked path, log, test artifact and historical evidence. No local cleanup, retargeting, pruning, recovery writes, source edits, or operations on the seven other blocked candidates, two recovery-held branches, four pending-review branches, archive, KEEP branches or previously removed refs. Publish only DRACI execution documentation. Do not interpret access as broader authorization.
+
+**Continuous-improvement instruction review.** Pass 1: checked exact five names/SHAs against published preflight, distinguished this new conditional authorization from prior read-only work, and retained local-evidence boundaries. Pass 2: checked execution-time lease, independent postchecks, inaccessible private controls, row-versus-shared stop conditions, stale upstream consequences and no unauthorized cleanup. No further meaningful instruction corrections identified. These are instruction checks, not proof of execution success.
+
+---
+
 ## December 20, 2026 — Five verified CRM removal candidates: execution preparation (PREFLIGHT COMPLETE · NO DELETION AUTHORITY)
 
 **STOP for Rob and Priya.** The [conditional five-row proposal](CRM-Five-Branch-Removal-Preflight-20261220.md) records five exact tip and ancestry matches. All five passed for separate approval only. Detailed private rules and external automation remain unverified. Approval would need to cover six stale upstream settings and the exact-SHA safeguards. No CRM changes were made.
