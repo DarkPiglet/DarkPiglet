@@ -1,5 +1,19 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 20, 2026 — CRM history inventory at Z:\CRM (READY FOR CODEX · READ ONLY)
+
+**Decision and scope.** Rob identified `Z:\CRM` as the reorganized working collection of CRM and earlier Weekly Logger materials, including historical ZIP packages, extracted folders, manual acceptance plans and related spreadsheets. For this assignment inspect `Z:\CRM` only; do not assume the Z drive is a recovery destination. This focused inventory supersedes any suggestion to resume the stopped recovery/deletion assignment at commit `cb8e8fc2cc90861b3f2f3c27377caf8386318a5c`. Keep all seven refs unchanged.
+
+**Read-only inventory.** Reuse [the seven-row execution report](CRM-Seven-Branch-Recovery-Execution-20261220.md), [earlier recovery evidence](CRM-Seven-Branch-Recovery-Gates-20261220.md) and the exact seven-ref manifest below. Confirm the accessible Windows path is `Z:\CRM` before reading. Inventory filenames, relative paths, sizes and dates for relevant historical packages, extracted folders, acceptance plans and spreadsheets. Focus on rows 12, 16, 17, 18, 27, 29 and 31. Match candidate packages and records to authenticated historical names, manifests and SHA-256 digests where available; compute read-only hashes for specific candidates when needed. Preserve the old source path if a prior record identifies it; a new path after Rob's reorganization is not historical provenance. Distinguish confirmed exact identity, possible match, missing item and unavailable original provenance. Do not claim that a ZIP, an extracted folder or a same-size copy proves an independently restorable backup. Do not inspect live or working databases or WAL/SHM, open sensitive records unnecessarily, or expose private data in the report.
+
+**Hard boundaries.** No move, rename, copy, extraction, archive/restore test, database open, source/test edit, local Git change, remote ref/tag edit, branch deletion, cleanup or write within `Z:\CRM`. Do not treat GitHub or the Z drive as a newly designated backup. Existing Gate A remains incomplete and Gate B remains closed. If a specific file cannot be safely read, record the gap without improvising.
+
+**Deliverable and exit.** Publish one concise DRACI inventory report, documentation only, mapping the seven held rows to exact found paths and verified identities, noting uncertainties, original provenance and the minimum next verification. Independently refetch the published report and this handoff. Stop for Rob and Priya's review; do not resume the older recovery/deletion run or assume further authorization. An independent restore requires a separate scoped instruction.
+
+**Instruction review.** Pass 1 checked the Z working-set role against Rob's clarification and excluded it as a recovery destination. Pass 2 checked the changed paths, seven-row scope, read-only boundaries and the earlier stop gate. Final pass found no further material changes to this inventory instruction.
+
+---
+
 ## December 20, 2026 — Seven CRM recovery holds: authorized recovery work and conditional removal (STOPPED AT GATE A · SEVEN RETAINED)
 
 **STOP for Rob and Priya.** The [recovery execution report](CRM-Seven-Branch-Recovery-Execution-20261220.md) records seven unchanged refs. No verified independent destination with restricted custody was available. Row 12 also lacks original ZIP provenance. No copy, restore or deletion ran. The next decision is the recovery location and custodian.
