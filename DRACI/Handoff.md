@@ -1,8 +1,10 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
-## December 20, 2026 — CRM branch cleanup preparation assignment (PENDING CODEX LAUNCH)
+## December 20, 2026 — CRM branch cleanup preparation assignment (COMPLETED)
 
-**READY FOR ROB'S STANDARD THREE-PARAGRAPH CODEX LAUNCH · NOT EXECUTED. REVIEWED IN TWO PASSES.** This is the authoritative assignment for the next documentation/read-only preparation stage, not permission to clean up. Rob and Priya reviewed the 32-branch reconciliation and agreed on the disposition approach, subject to the evidence and execution gates below. Use [the December 20 reconciliation](CRM-Branch-Retention-Reconciliation-20261220.md), [the focused follow-up](CRM-Branch-Retention-Followup-20261220.md), and existing governance as settled evidence; do not restart the retrospective or branch-by-branch review.
+**COMPLETED · December 20, 2026.** The [32-branch action plan](CRM-Branch-Cleanup-Preparation-20261220.md) was published and independently verified in [ed898cdb](https://github.com/DarkPiglet/DarkPiglet/commit/ed898cdb9ed8a189a08ae99c626a0be2232e12d5). No cleanup was authorized or performed. **STOP for Rob and Priya’s review.**
+
+**Original instruction (reviewed in two passes).** This is the authoritative assignment for the next documentation/read-only preparation stage, not permission to clean up. Rob and Priya reviewed the 32-branch reconciliation and agreed on the disposition approach, subject to the evidence and execution gates below. Use [the December 20 reconciliation](CRM-Branch-Retention-Reconciliation-20261220.md), [the focused follow-up](CRM-Branch-Retention-Followup-20261220.md), and existing governance as settled evidence; do not restart the retrospective or branch-by-branch review.
 
 **Objective.** Prepare one exact, evidence-linked cleanup action plan for the 32 reviewed CRM remote branches in `DarkPiglet/Weekly-Logger-Search-Application`. Confirm repository identity, current remote refs and full SHAs; compare them with the recorded cutoff. A changed tip or newly discovered dependency is an exception to investigate narrowly, not automatic clearance. Distinguish classification decisions now from safeguards to perform only after separate cleanup approval.
 
