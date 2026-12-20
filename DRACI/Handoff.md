@@ -1,6 +1,8 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
-## December 20, 2026 — Seven CRM recovery holds: authorized recovery work and conditional removal (READY FOR CODEX)
+## December 20, 2026 — Seven CRM recovery holds: authorized recovery work and conditional removal (STOPPED AT GATE A · SEVEN RETAINED)
+
+**STOP for Rob and Priya.** The [recovery execution report](CRM-Seven-Branch-Recovery-Execution-20261220.md) records seven unchanged refs. No verified independent destination with restricted custody was available. Row 12 also lacks original ZIP provenance. No copy, restore or deletion ran. The next decision is the recovery location and custodian.
 
 **New authorization and scope.** Rob explicitly authorized creation of verified recovery copies and isolated restoration tests for the same seven held rows (12, 16, 17, 18, 27, 29, 31) documented in [the latest recovery report](CRM-Seven-Branch-Recovery-Gates-20261220.md). This supersedes the prior prohibition on *necessary recovery writes only* for these exact rows. The earlier combined Gate A / Gate B safeguards, exact seven-ref manifest, original 40-character expected SHAs, canonical repository ID 1345649290 and exclusion of all other refs remain binding. Do not repeat the already completed broad investigation. Do not interpret this as permission to touch live/working databases, source files, originals, local worktrees/branches/upstreams, or unrelated packages.
 
