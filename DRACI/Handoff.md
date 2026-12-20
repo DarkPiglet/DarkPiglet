@@ -1,6 +1,8 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
-## December 20, 2026 — CRM local-evidence verification follow-up (READY · NOT LAUNCHED)
+## December 20, 2026 — CRM local-evidence verification follow-up (COMPLETED)
+
+**COMPLETED · STOP for Rob and Priya’s review.** The [local verification report](CRM-Branch-Local-Evidence-Verification-20261220.md) proposes 13 names for separate removal approval. Twelve other removal candidates remain blocked. No CRM refs were changed or archived. The original launch instructions follow for the record.
 
 **Authorization and objective.** Rob approved publication of this documentation-only follow-up instruction. Rob reports that Codex has GitHub and local VM workspace access; Codex must verify actual readable paths and permissions before relying on that access. On Rob's separate normal three-paragraph launch, perform a focused **read-only** verification of the remaining CRM branch-cleanup safeguards, using [the completed 32-ref action plan](CRM-Branch-Cleanup-Preparation-20261220.md), reconciliation and earlier handoffs as authoritative evidence. Do not repeat the broad GitHub investigation or the retrospective. This handoff publication does not launch Codex or authorize cleanup.
 
