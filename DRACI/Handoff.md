@@ -884,3 +884,9 @@ Rob and Priya established DRACI as a separate, reusable project for development 
 4. Review the retrospective and proposed lessons before deciding any governance adoption, source changes, archive or branch cleanup.
 
 This handoff is separate from the [active CRM/shared handoff](../Shared%20Notes/Handoff.md). It does not supersede any CRM testing or release restriction and is not a launch instruction. Follow the root [AGENTS.md](../AGENTS.md) and [approved governance](../Development%20Governance/Approved-Rules.md). Do not infer permission to access protected data, execute tests, edit application code, merge, deploy, remove branches or archive/delete files. Stop for Rob/Priya approval before a new assignment.
+
+---
+
+## December 20, 2026 — CRM branch retention review complete
+
+The [CRM branch retention follow-up](CRM-Branch-Retention-Followup-20261220.md) covers all 32 branches and records four revised recommendations. Ten branches remain on hold pending evidence checks. No cleanup was authorized or performed. **STOP for Rob and Priya’s review.**
