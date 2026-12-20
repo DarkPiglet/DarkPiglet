@@ -1,5 +1,19 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 20, 2026 — Old test releases targeted inventory (NEXT ACTION · READ ONLY)
+
+**Authorization and scope.** The visibility diagnostic at commit `1380c22` confirmed `Z:\CRM\Old test releases` and nested `old Weekly log versions` accessible to Windows Dev. This instruction supersedes the completed visibility diagnostic for the next Codex run only. Recursively inventory this specific historical folder, including ZIPs and extracted releases, concentrating on unresolved rows **12, 29 and 31**. Do not repeat the prior broad `Z:\CRM` inventory. The early Weekly Logger files are historical context, not presumed evidence for later contact-save Git branches.
+
+**Evidence method.** Reuse the prior CRM history inventory and seven-row recovery records. Identify new candidates versus duplicates and unmatched items using original names, labels, versions, manifests, sizes, and read-only SHA-256 where relevant. Compare package/application identity independently from mutable database files. Database contents may reflect synthetic or actual usage; report only metadata if safely available without opening databases, never reject an otherwise plausible release solely because its database hash differs. Preserve exact source paths and distinguish authenticated historical digest matches from current-only hashes and tentative matches. For row 12, seek original Test 14 archive provenance; for rows 29 and 31, seek relevant release/test evidence, while explicitly recognizing that ZIPs cannot replace original Git commit, tree and parent-history preservation and isolated verification.
+
+**Hard boundaries.** Read-only inventory only: no file copy, extraction, modification, deletion, relocation, database or WAL/SHM access, CRM execution, migration, restore tests, permission changes, drive remapping or Git changes. Preserve all seven held branches (12, 16, 17, 18, 27, 29, 31). No Gate A PASS or Gate B deletion from this inventory. If the folder becomes inaccessible, report exact error and stop rather than expanding scope.
+
+**Deliverable and stop.** Publish a concise follow-up with precise new evidence, duplicates, row-specific remaining gaps and minimum next verification; link earlier evidence without repeating it. Independently refetch report and handoff. STOP for Rob and Priya; do not automatically run recovery or cleanup.
+
+**Continuous review.** Pass 1 verified confirmed access and narrow three-row focus. Pass 2 verified provenance versus package identity, mutable database/privacy separation, and Git-history requirements. Pass 3 verified read-only scope, seven branch holds, Gate A/B stop and no repeated broad inventory. No further material instruction gaps identified.
+
+---
+
 ## December 20, 2026 — Z: folder visibility diagnostic (COMPLETE · VISIBLE)
 
 **Result.** Windows Dev listed 17 immediate directories under `Z:\CRM` and 27 under `Z:\CRM\Old test releases`. The nested `old Weekly log versions` directory was visible. The [diagnostic report](CRM-Folder-Visibility-20261220.md) preserves the exact names and session context. The earlier failure remains unexplained. All seven holds remain. No inventory resumed.
