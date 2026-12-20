@@ -1,5 +1,21 @@
 # DRACI — Development Retrospective and Continuous Improvement
 
+## December 20, 2026 — Focused follow-up: old test releases (READY FOR CODEX · READ ONLY)
+
+**Decision.** Rob copied a previously separate historical test-release folder into `Z:\CRM\old test releases` after the prior inventory. This is the last likely additional source among the material Rob has gathered, not proof that no other evidence exists. This assignment supersedes the earlier broad `Z:\CRM` inventory instruction for the next run only. Do not repeat the broad inventory or resume recovery/deletion.
+
+**Scope and method.** Confirm `Z:\CRM\old test releases` exists and was not included in the prior scan; if it was included, identify exactly what was already checked and avoid repeating it. Recursively inventory relevant ZIPs, extracted application folders, original labels/naming, manifests and acceptance plans in this subfolder. Compare only relevant candidates to [the prior inventory](CRM-History-Inventory-20261220.md) and existing seven-row evidence, concentrating on unresolved rows **12, 29 and 31**. Classify exact historical digest match, new plausible version evidence, duplicate of an already inventoried file, unmatched candidate, or missing. Record precise paths, versions, file sizes and read-only SHA-256 where useful. Do not call same name, size or current-only hash proof of historical provenance. Do not treat a newly found package as original Git history: rows 29 and 31 still require independent preservation and isolated verification of original Git commits, trees and parentage.
+
+**Database distinction and privacy.** These are historical releases Rob used and tested. Databases may contain synthetic or real customer data and legitimate record changes. Database hash inequality is **not** a reason to reject an otherwise matching application release. Keep each database associated with its original release folder, but report only file metadata and hashes if safely obtainable without opening or altering databases. Do not inspect database contents, WAL/SHM, run CRM, migrate, attach or copy databases, expose records, or attempt a restore. Compare executable/package identity separately from database content. A ZIP identity is not an independent recovery PASS.
+
+**Absolute boundaries.** Read-only filesystem inventory only. Do not move, rename, copy, extract, edit, delete or reorganize any files; no CRM source, database, local/remote Git ref, branch, tag or upstream changes. Preserve all seven held branches (rows 12, 16, 17, 18, 27, 29, 31). No Gate A pass or Gate B deletion may be inferred from this search. No Linux copy in scope. If path/access or safe inspection is unavailable, record the blocker and stop rather than improvise.
+
+**Deliverable and stop.** Publish a concise DRACI follow-up report identifying new evidence versus duplicates and the exact remaining gap per unresolved row, referencing the prior inventory instead of restating it. Note explicitly whether the subfolder was absent during the prior inventory. Independently refetch the published report and handoff. STOP for Rob and Priya; no recovery tests, branch cleanup or follow-on actions.
+
+**Continuous review of instruction.** Pass 1: checked folder path, newly added scope, three unresolved rows and no broad re-inventory. Pass 2: checked duplicate classification, historical identity versus mutable databases, customer-data privacy, Git object preservation and all seven branch holds. Pass 3: checked Gate A/B separation, read-only boundaries and report/STOP requirement. No further material wording gaps identified; these are instruction reviews, not proof Codex has run.
+
+---
+
 ## December 20, 2026 — CRM history inventory at Z:\CRM (INVENTORY COMPLETE · READ ONLY)
 
 **STOP for Rob and Priya.** The [working collection inventory](CRM-History-Inventory-20261220.md) confirms exact ZIP matches for rows 16–18 and 27. Row 12 lacks original archive provenance. Supporting files cannot establish Git recovery for 29 or 31. All seven holds remain. Gate B stayed closed. No restore, cleanup or CRM ref change occurred.
