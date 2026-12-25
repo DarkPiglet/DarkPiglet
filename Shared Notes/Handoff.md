@@ -1,3 +1,9 @@
+# December 25, 2026 — CRM 22.1 revised business decisions · APPROVED PLANNING SCOPE · AWAIT LAUNCH
+
+Rob approved the revised business rules in the [controlling private project handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/ed90d4862edfe8c87ffa166a813622d8ff709cf8/HANDOFF.md). Start only on his normal three-paragraph launch. Company/site sales roles independent; missing roles blank and flagged, not a salesperson-only blocker for agreement exports or otherwise valid box orders. Request missing roles in the generated Order Processing email. Preserve explicit legacy email confirmation and phone eligibility. Private DT identity proposals and provisional current roster rules are in the controlling handoff; preserve history. Prepare focused implementation/test plan and private roster/mapping proposals from retained evidence; no code, new tests, database access, actual correction, order, Settings change or deployment. Preserve unrelated integrity holds. Continuous review then STOP for Rob/Priya and separate implementation/test authorization. BLOCKED for hands-on testing and Version 1 certification.
+
+---
+
 # December 25, 2026 — CRM 22.1 three-item review complete · STOP for Rob/Priya
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob's normal launch activated the matching review dispatch below. [Private findings, grouped decisions and lookup requirements](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/c6305c89d499f2dfffbec0335627d1ed302363a4/HANDOFF.md). Personnel names and record details remain out of this public summary.
