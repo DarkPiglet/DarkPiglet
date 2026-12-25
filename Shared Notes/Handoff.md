@@ -1,3 +1,11 @@
+# December 25, 2026 — CRM 22.1 Order Boxes email decision · STOP for Rob/Priya
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob authorized this review continuation and resolved the pending decision. A displayed unconfirmed legacy alternative email requires explicit operator confirmation before it can satisfy Order Boxes. Preserve legacy contact display. Phone eligibility is unchanged by this decision.
+
+The December display correction left an older text-only order check in place. The two negative eligibility expectations remain valid. The gap predates the personnel candidate. [Project findings, evidence and recommendations](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/18baf5a11abd2d6760483b86950c110229c4a69e/HANDOFF.md). Prior export, mapping and certification holds remain. No order, application change, database access, correction or new phase. Stop for review.
+
+---
+
 # December 25, 2026 — CRM 22.1 personnel follow-up · STOP for Rob/Priya
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob's launch activated the review-only dispatch below, now complete. [Private project findings and evidence references](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/ceea71862ebc59f45974f7fd1423f0a38c9e5030/HANDOFF.md). Version 1 certification remains pending.
