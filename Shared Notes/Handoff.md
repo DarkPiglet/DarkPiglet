@@ -1,3 +1,13 @@
+# December 25, 2026 — CRM 22.1 three-item review complete · STOP for Rob/Priya
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob's normal launch activated the matching review dispatch below. [Private findings, grouped decisions and lookup requirements](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/c6305c89d499f2dfffbec0335627d1ed302363a4/HANDOFF.md). Personnel names and record details remain out of this public summary.
+
+Agreement exports require verified company authority whether the site representative matches or differs. The candidate can substitute an account representative. Preserve the export hold. Legacy display works as intended, but the Order Boxes text check can count an unconfirmed alternative email before explicit operator confirmation. Preserve existing phone eligibility.
+
+Review and proposals only. Reused prior evidence. No new tests, order, database access, mapping, correction, product edit or deployment. The December 15 ZIP remains the user-confirmed baseline. R5 diagnostics remain 11/17. Mapping holds and Version 1 certification remain unresolved. No further execution authorized.
+
+---
+
 # December 25, 2026 — CRM 22.1 three-item follow-up · APPROVED REVIEW SCOPE · AWAIT LAUNCH
 
 Rob approved the [controlling project handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/5fee26ab84efda40ddc0956c7229c7b45c1361fd/HANDOFF.md). Start only on his normal three-paragraph launch. Review company-only agreement export source (company/site may match or differ); reconcile Order Boxes confirmation evidence including working-as-intended if supported; publish privacy-minimized grouped personnel approvals and lookup lists. Review/proposal only; no code, database access, actual correction, order, new tests, deployment or new phase. Preserve prior holds and evidence. Continuous review then STOP for Rob/Priya. BLOCKED for hands-on testing and Version 1 certification.
