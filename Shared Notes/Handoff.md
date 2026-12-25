@@ -1,3 +1,21 @@
+# December 25, 2026 — CRM 22.1 review follow-up — AWAIT ROB'S NORMAL LAUNCH
+
+**READY FOR BOUNDED REVIEW/REPORT ONLY; BLOCKED FOR IMPLEMENTATION AND HANDS-ON TESTING.** Start only on Rob's normal three-paragraph instruction. December 15 ZIP remains the confirmed daily baseline; R5 11/17; Version 1 certification pending.
+
+Rob approved the proposed box-order behavior, legacy email confirmation and provisional roster approach. H4 remains site-only; independent company/site roles; missing roles warn and remain blank without blocking otherwise valid orders or exports; request only missing roles in opted-in Order Processing drafts, preserving edits and retry behavior. Unconfirmed legacy email requires explicit order-context confirmation. Preserve existing phone eligibility pending review. DT Associate proposals remain approved subject to directory verification; no corrections authorized. Eight roster candidates remain provisional, not enabled solely by directory activity; Jeff Cook excluded from current choices, history preserved; all 144 undated assignments remain on hold.
+
+**Open decision:** Review the proposed evidence threshold for existing salesperson assignments. Contrast saved current site/company values with independently dated authority, eligible roster identity and conflicting evidence. Explain concrete cases where legitimate assignments would be blanked and propose the simplest safe operational rule without releasing historical holds, introducing cross-role fallback or inventing authority. Do not implement or assume approval of a threshold.
+
+**New authorized deliverable:** Read-only legacy contact phone review from the approved disposable database copy only. Identify legacy contact phone numbers presented or treated as current/confirmed, distinguishing stored classification, display and actual eligibility; do not assume a defect. Produce a local Excel workbook with one row per relevant contact phone record, company, contact name, existing phone number (text preserving formatting), current database classification, and blank Review Result, Corrected Phone Number and Notes columns. Include site or stable record reference only if needed to distinguish otherwise identical records. Explain selection criteria, counts, and any limitations; if no matches, provide headers and a zero-result summary. Save in the existing authorized writable local folder, report exact path, and verify workbook opens and row counts reconcile. Do not change permissions, access the live/master database, publish customer/contact data to GitHub, or modify any database records. If approved copy or writable folder is unavailable, stop that portion and report blocker; do not substitute a live source. No application changes, Settings changes, new application tests, orders, sends, deployment or operational corrections. Review report generation only is authorized upon launch.
+
+Run the continuous review loop over the proposal and report until no further justified improvements remain; preserve evidence and prior handoffs. Publish only non-sensitive findings, counts, local artifact path and remaining decisions to both handoffs, independently verify remote contents, then STOP for Rob/Priya. Implementation and isolated application testing require separate explicit authorization.
+
+---
+
+Controlling private handoff: https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/a58fa43c3f75b69741113580d985b4e4a863fe58/HANDOFF.md
+
+---
+
 # December 25, 2026 — CRM 22.1 revised rules · planning complete · STOP for Rob/Priya
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob's launch activated the matching planning dispatch below. [Private plan, proposed automated checks and personnel review](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/6766f309deec95ed01a60039565a269aec76e52e/HANDOFF.md). The December 15 ZIP remains the user-confirmed baseline. R5 remains 11/17. Version 1 certification is pending.
