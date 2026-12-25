@@ -1,3 +1,15 @@
+# December 25, 2026 — CRM 22.1 personnel integrity · STOP for Rob/Priya
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob's standard launch activated CRM221-PERSONNEL-20261225. The bounded local implementation and focused review are complete. This closes the launch-pending dispatch below. [Private project closeout and evidence references](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/6ad9f56afd0b34aa033c070ee24d18d9c95ba0a9/HANDOFF.md).
+
+The isolated candidate protects activity performers and typed edit history, separates company/account and site sales, excludes Return, guards imports, merges and exports, and supports reviewed single-record corrections. Rob directed a hold for independent confirmation of undated assignments. No actual correction was approved. Keep the record-level preview and evidence private.
+
+Codex passed 100/100 application checks and 1/1 separate data regression after repairing a missing fictional fixture table. The initial failure was retained. All 31 disposable real-data derivatives across runs passed scoped comparisons and were restored. Protected source and recovery bytes matched. No source publication, operational change, application schema migration, live action, package or deployment. Only the handoff updates are authorized for publication.
+
+Version 1 remains pending. Rob and Priya should review the private mapping holds first, then the installed build evidence and six conditional legacy diagnostic exceptions (11/17). Application audit checks do not establish independent database immutability. Future UI, login, dual order fields and general refactoring remain deferred. No repeatable manual cases assigned. No further execution without separate authorization.
+
+---
+
 # December 25, 2026 — CRM 22.1 personnel integrity (NEXT ASSIGNMENT · APPROVED SCOPE · AWAIT LAUNCH)
 
 **CRM221-PERSONNEL-20261225** — Rob approved bounded implementation and verification scope; await his normal three-paragraph Codex launch in the existing CRM project. [Controlling private project handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/3c9cc4c5fdd710556e697dc7b323b793d3e9791a/HANDOFF.md) · [Reviewed private implementation and test plan](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/91f16369f06340e84d4e46de590d126838646a2f/docs/investigations/2026-12-25-crm221-personnel-integrity-implementation-test-handoff.md). This dispatch supersedes only proposed next steps of the completed December 20 investigation; do not repeat that assignment. Verify both handoffs and apply AGENTS, approved governance, and canonical review loop.
