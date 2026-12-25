@@ -1,3 +1,13 @@
+# December 25, 2026 — CRM 22.1 revised rules · planning complete · STOP for Rob/Priya
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob's launch activated the matching planning dispatch below. [Private plan, proposed automated checks and personnel review](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/6766f309deec95ed01a60039565a269aec76e52e/HANDOFF.md). The December 15 ZIP remains the user-confirmed baseline. R5 remains 11/17. Version 1 certification is pending.
+
+Missing or conflicting sales authority alone now calls for a blank and visible warning. Preserve unrelated integrity, account-link and output safeguards. Agreement F uses company sales only. RCLog uses site sales only. Rob clarified that Order Form H4 stays site-only with no second salesperson field. Check both roles independently and request only missing roles once in the existing opted-in Order Processing draft. Preserve explicit confirmation for unconfirmed legacy email, existing phone eligibility and send controls.
+
+Planning only. No new tests, database access, orders, sends, operational corrections, Settings or application changes, release or deployment. Mapping holds remain. Stop for Rob and Priya. Implementation and testing require separate explicit authorization.
+
+---
+
 # December 25, 2026 — CRM 22.1 revised business decisions · APPROVED PLANNING SCOPE · AWAIT LAUNCH
 
 Rob approved the revised business rules in the [controlling private project handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/ed90d4862edfe8c87ffa166a813622d8ff709cf8/HANDOFF.md). Start only on his normal three-paragraph launch. Company/site sales roles independent; missing roles blank and flagged, not a salesperson-only blocker for agreement exports or otherwise valid box orders. Request missing roles in the generated Order Processing email. Preserve explicit legacy email confirmation and phone eligibility. Private DT identity proposals and provisional current roster rules are in the controlling handoff; preserve history. Prepare focused implementation/test plan and private roster/mapping proposals from retained evidence; no code, new tests, database access, actual correction, order, Settings change or deployment. Preserve unrelated integrity holds. Continuous review then STOP for Rob/Priya and separate implementation/test authorization. BLOCKED for hands-on testing and Version 1 certification.
