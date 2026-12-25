@@ -1,3 +1,13 @@
+# December 25, 2026 — CRM 22.1 personnel follow-up · STOP for Rob/Priya
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob's launch activated the review-only dispatch below, now complete. [Private project findings and evidence references](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/ceea71862ebc59f45974f7fd1423f0a38c9e5030/HANDOFF.md). Version 1 certification remains pending.
+
+Rob confirmed the December 15 staged 22.1 ZIP as his daily baseline. No independent installation hash was required or claimed. The unchanged local candidate failed two company-only export cases by using an account representative. Keep agreement exports and undated mappings held. Review the export rule first, then order eligibility and the private grouped proposals. The six earlier diagnostic failures remain recorded separately.
+
+Codex verified the preview, isolated candidate probes and rollback evidence. All four new actual-data test copies were restored and the protected source and recovery files matched. No actual correction, product change, source publication, migration, live operation or deployment. Only handoff summaries may be published. No further execution without explicit authorization.
+
+---
+
 # December 25, 2026 — CRM 22.1 personnel review follow-up (APPROVED — AWAIT LAUNCH)
 
 [Controlling private handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aa8db55fb3c24a7610a9f901d7ffd2989c4dd618/HANDOFF.md). Rob approved review-only follow-up: bounded historical backfill, all verified Jeff assignments transfer to Dan from September 18 only, independent company/site sales and company-level agreement exports, administrative DT blank defaults, grouped name review and consolidated work lookups. Investigate six legacy exceptions and installed identity; automate isolated real-copy-first tests. No actual corrections, deployment or source publication. Prior blocked readiness remains; await normal launch and stop for independent review. Keep record-level evidence private.
