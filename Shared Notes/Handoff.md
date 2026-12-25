@@ -1,3 +1,15 @@
+# December 25, 2026 — CRM 22.1 phone review and salesperson proposal complete · STOP for Rob/Priya
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** [Review and proposal](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/fa482807889480fc9eadc7d48d4eb8e9c48dd2a3/HANDOFF.md). The December 15 ZIP remains user-confirmed. R5 remains 11/17 and Version 1 certification is pending.
+
+The restricted local workbook is at `C:\Users\Dev\AppData\Local\PI-20261225\Followup\Legacy-contact-phones-20261225.xlsx`. The approved read-only derivative yielded 569 phone methods for 495 contacts at 109 companies. Of these, 126 are provisional primaries and 443 are unconfirmed alternatives. Both display and can meet the phone requirement. Office takes priority. An unconfirmed alternative would supply the phone for 386 contacts if other requirements were met. This does not establish confirmation, complete order eligibility or a defect. Phone policy is unchanged. Separate legacy email confirmation still applies. Independent selections matched. The workbook reopened and all rows reconciled. Copy unchanged. No contact data uploaded.
+
+**Proposal only.** For current output, accept a unique effective dated assignment or a saved same-scope value Rob designates as authoritative, with one approved eligible identity and no conflicts or unresolved exceptions. Requiring duplicate dated proof can hide legitimate older selections. Keep unresolved roles blank and flagged, all 144 undated holds, history, site-only H4, independent roles and unrelated integrity checks. Rob to decide the threshold and review phone policy.
+
+Review only. No live database access, corrections, application or Settings changes, new application tests, orders, sends or deployment. Stop for Rob and Priya. Implementation and isolated testing require separate authorization.
+
+---
+
 # December 25, 2026 — CRM 22.1 review follow-up — AWAIT ROB'S NORMAL LAUNCH
 
 **READY FOR BOUNDED REVIEW/REPORT ONLY; BLOCKED FOR IMPLEMENTATION AND HANDS-ON TESTING.** Start only on Rob's normal three-paragraph instruction. December 15 ZIP remains the confirmed daily baseline; R5 11/17; Version 1 certification pending.
