@@ -1,3 +1,9 @@
+# December 25, 2026 — CRM 22.1 personnel review follow-up (APPROVED — AWAIT LAUNCH)
+
+[Controlling private handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/aa8db55fb3c24a7610a9f901d7ffd2989c4dd618/HANDOFF.md). Rob approved review-only follow-up: bounded historical backfill, all verified Jeff assignments transfer to Dan from September 18 only, independent company/site sales and company-level agreement exports, administrative DT blank defaults, grouped name review and consolidated work lookups. Investigate six legacy exceptions and installed identity; automate isolated real-copy-first tests. No actual corrections, deployment or source publication. Prior blocked readiness remains; await normal launch and stop for independent review. Keep record-level evidence private.
+
+---
+
 # December 25, 2026 — CRM 22.1 personnel integrity · STOP for Rob/Priya
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob's standard launch activated CRM221-PERSONNEL-20261225. The bounded local implementation and focused review are complete. This closes the launch-pending dispatch below. [Private project closeout and evidence references](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/6ad9f56afd0b34aa033c070ee24d18d9c95ba0a9/HANDOFF.md).
