@@ -1,3 +1,11 @@
+# December 26, 2026 — CRM 22.1 Build 10 targeted corrections · AWAIT ROB'S NORMAL LAUNCH
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob authorizes dispatch `CRM221-20261226-B10-TARGETED-CORRECTIONS`: implement the two confirmed workbook identity and fixture isolation corrections, focused regressions, and native Excel feasibility assessment only. Start once on Rob's fresh normal three-paragraph instruction after matching both current handoffs. Earlier dispatches are fulfilled. [Private controlling instructions](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/f72745a9ae3c33a94bd4d2376b8a0310083f3188/HANDOFF.md) specify scope, routine permissions, safeguards, tests and STOP. Follow approved governance and continuous review loop.
+
+Preserve Build 10 unchanged; reuse verified existing isolated development branch, distinct candidate identity, no new branches without Rob's decision. Actual-data-first within previously authorized verified disposable derivatives; synthetic for missing scenarios and fictional isolation probes only. No new protected-data access, live integrations, template caching, unrelated fixes, refactoring, native Excel launch, business corrections, ZIP, merge or deployment. Personnel evidence and V1 certification remain pending. Publish scoped verified changes and sanitized evidence to the private development branch, update and verify both handoffs, then STOP for independent review and Rob's decision. No automatic relaunch.
+
+---
+
 # December 26, 2026 — CRM 22.1 Build 10 investigation complete · STOP for Priya and Rob
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Codex completed `CRM221-20261226-B10-INVESTIGATION`. The launch below is fulfilled. The [private consolidated report](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/ba3b7e486df6be470f3e963d51ed9673a713b551/HANDOFF.md) records two priority findings, isolated reproductions, remaining acceptance gates and the personnel evidence checklist. Native Excel remains blocked. Prior acceptance counts are unchanged.
