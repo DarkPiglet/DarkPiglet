@@ -1,3 +1,11 @@
+# December 26, 2026 — CRM 22.1 Build 11 partial qualification · STOP for Priya and Rob
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** The launch below for `CRM221-20261226-B11-QUALIFICATION` is closed. [Private controlling handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/21592e7e7c0d98f5d57f8c7a9e7af692993e632f/HANDOFF.md) links the independently verified evidence and decision needed.
+
+Seven of 18 planned functional cases ran and passed, covering fictional native Excel operation and exact publication of an edited order. A separate Excel shutdown timing check failed. No Excel process remained at follow-up. Automatic approval review blocked all 11 protected cases before execution. No protected database was copied or modified. No application changes, live actions, package, merge or deployment. Personnel verification, hands-on acceptance, release checks and V1 remain pending. STOP for Priya's independent review and Rob's decision. No automatic relaunch.
+
+---
+
 # December 26, 2026 — CRM 22.1 Build 11 qualification · AWAIT ROB'S NORMAL LAUNCH
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob authorizes dispatch `CRM221-20261226-B11-QUALIFICATION` for qualification only. Start once on Rob's fresh normal three-paragraph instruction after matching both current handoffs. All earlier dispatches are fulfilled. [Private controlling instructions](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/93d7718e096dce732bb1a39e175f6797d26deb14/HANDOFF.md) define scope, safeguards, tests and STOP. Follow approved governance and continuous review loop.
