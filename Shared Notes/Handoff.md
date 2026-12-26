@@ -1,3 +1,11 @@
+# December 26, 2026 — CRM 22.1 R5 diagnostic decision · CLOSED for Build 10
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob approved closing all six supplementary contact-save findings for Build 10 without reruns. Priya independently verified the six matching passes in both Builds 08 and 10. The [case comparison](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/9150abcdd9021c7373a2ffe3395894ca7f9786bc/HANDOFF.md) documents the evidence for `CRM221-20261226-R5-DIAGNOSTIC-REVIEW`.
+
+December 15 results remain **11/17** for the supplementary diagnostic and **28/28** for layout. The original missing-table cause, exact filter and test binary identity remain unverified. These historical limits require no further investigation for this decision. Existing testing and release holds remain separate. V1 certification is pending. No new assignment or relaunch.
+
+---
+
 # December 26, 2026 — CRM 22.1 R5 diagnostic review · STOP for Rob and Priya
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** The evidence review for `CRM221-20261226-R5-DIAGNOSTIC-REVIEW` is complete. The launch entry below is fulfilled. Rob decides closure. No automatic relaunch.
