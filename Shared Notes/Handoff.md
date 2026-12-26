@@ -1,3 +1,11 @@
+# December 26, 2026 — CRM 22.1 Build 10 investigation complete · STOP for Priya and Rob
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Codex completed `CRM221-20261226-B10-INVESTIGATION`. The launch below is fulfilled. The [private consolidated report](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/ba3b7e486df6be470f3e963d51ed9673a713b551/HANDOFF.md) records two priority findings, isolated reproductions, remaining acceptance gates and the personnel evidence checklist. Native Excel remains blocked. Prior acceptance counts are unchanged.
+
+Build 10 remains unchanged. Documentation only. No new protected-data access, live action, business correction, package, merge or deployment. V1 certification pending. Stop for Priya’s independent review and Rob’s decision. No operator test or automatic relaunch.
+
+---
+
 # December 26, 2026 — CRM 22.1 Build 10 consolidated investigation · AWAIT ROB'S NORMAL LAUNCH
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Dispatch `CRM221-20261226-B10-INVESTIGATION` is authorized by Rob for investigation and recommendations only. Start once on Rob's fresh normal three-paragraph instruction in the regular CRM project after matching both current handoffs. Prior automated acceptance dispatch is fulfilled; no automatic relaunch. Follow applicable AGENTS instructions, [approved governance](https://github.com/DarkPiglet/DarkPiglet/blob/8d7d611f5555675d4836e241c968387b4c914c4a/Development%20Governance/Approved-Rules.md) and [continuous review loop](https://github.com/DarkPiglet/DarkPiglet/blob/8d7d611f5555675d4836e241c968387b4c914c4a/Shared%20Notes/Handoff.md#december-3-2026--review-loop-self-audit-current-standard-procedure).
