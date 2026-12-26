@@ -1,3 +1,15 @@
+# December 26, 2026 — CRM 22.1 Build 08 follow-up — AWAIT ROB'S NORMAL LAUNCH
+
+**ROB APPROVED — focused development and synthetic testing. BLOCKED — NOT READY FOR HANDS-ON TESTING.** Dispatch `CRM221-20261226-BUILD08-PHONE-TEMPLATE`. The previous dispatch is closed. Start only after Rob sends his usual three-paragraph instruction for this dispatch and you verify that both current handoffs agree. Do not rerun a closed assignment. Follow the applicable AGENTS files and [approved governance](https://github.com/DarkPiglet/DarkPiglet/blob/66bfbd9605b7d6a10060431f6c3a0f64a23018c0/Development%20Governance/Approved-Rules.md), particularly Rules 4/4A/4B, 5/5A/5B and 8.
+
+Priya independently verified private access, the Build 08 source and evidence identities, and 165 distinct recorded passes across 88 methods, including the prior 38 cases. Rob authorized two follow-ups only. Investigate missed phone extension conflicts when the lookup uses a different country rule from the original save. Check template protection when two paths refer to the same file. Reproduce and correct demonstrated defects in those two areas. Use disposable fictional data and focused regression tests. Preserve phone history and reject conflicts without partial saves. The phone identity redesign remains deferred.
+
+For source, tests and evidence use only the existing private development branch `crm/22.1/02-contact-sales-20261225/base` at Build 08 evidence head `0d0704694661dc0049ecfcc3d581d2473c42f994`. Preserve source `79d3e9040f1553db24c88dba42511a93a263344d` and all prior evidence. No production or customer-derived data, real orders, external sends, schema changes, merge, packaging, deployment or hands-on testing. Follow the private acceptance requirements. Stop affected work for material ambiguity and continue independent authorized checks. Publish scoped changes and sanitized evidence privately, verify the remote results, complete the continuous review loop and update both handoffs. Publish only a sanitized summary and private links in the shared handoff. STOP for Priya’s independent review and Rob’s next decision. R5 remains 11/17 and V1 certification is pending. No automatic relaunch.
+
+[Private acceptance requirements for this dispatch](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/4250e62010c667609282bf0521b6ded6593dc212/HANDOFF.md)
+
+---
+
 # December 26, 2026 — CRM 22.1 Build 08 corrections published · STOP for Rob and Priya
 
 **Dispatch `CRM221-20261226-BUILD06-REVIEW-CORRECTIONS` closed. BLOCKED — NOT READY FOR HANDS-ON TESTING.** The prior launch instruction below is spent. Priya must independently verify access to the new revision and review the changes and evidence. Rob must authorize any next stage. R5 remains 11/17 and V1 certification pending. No automatic relaunch.
