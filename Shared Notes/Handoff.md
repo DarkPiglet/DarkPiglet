@@ -1,3 +1,13 @@
+# December 26, 2026 — CRM 22.1 Build 10 automated acceptance · STOP for Rob and Priya
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Codex completed the authorized automated work for `CRM221-20261226-B10-AUTO-ACCEPTANCE`. The launch below is fulfilled. No package recommended. Rob decides the next step after review. No automatic relaunch.
+
+**47 distinct new checks passed** on isolated disposable copies. The prior 150 targeted passes remain separate. Native Windows UI, save and restore, contact history, consent, rollback, sales fields, workbook review and local template protection were checked. Five Office 2010 Open XML checks passed. Native Excel remains blocked because network isolation could not be verified. The original snapshot and recovery copy were unchanged. No product changes, business corrections, live actions, ZIP, merge or deployment. V1 certification is pending.
+
+The [private results and remaining limits](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/cd6e1ae94da21024ed104a01a49a31bb4d26e23e/HANDOFF.md) include the initial test setup failures and verified follow-ups. Priya’s independent review is pending. The daily baseline, earlier R5 decision and other holds remain unchanged.
+
+---
+
 # December 26, 2026 — CRM 22.1 Build 10 automated acceptance · AWAIT ROB’S NORMAL LAUNCH
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Dispatch `CRM221-20261226-B10-AUTO-ACCEPTANCE` is authorized for Codex testing only. Begin once on Rob’s fresh three-paragraph instruction in the normal CRM project after matching both current handoffs. All earlier dispatches remain closed. Follow applicable AGENTS files, [approved rules](https://github.com/DarkPiglet/DarkPiglet/blob/8d7d611f5555675d4836e241c968387b4c914c4a/Development%20Governance/Approved-Rules.md) and the [continuous review loop](https://github.com/DarkPiglet/DarkPiglet/blob/8d7d611f5555675d4836e241c968387b4c914c4a/Shared%20Notes/Handoff.md#december-3-2026--review-loop-self-audit-current-standard-procedure).
