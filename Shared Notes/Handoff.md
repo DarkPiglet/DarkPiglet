@@ -1,3 +1,18 @@
+# December 25, 2026 — CRM 22.1 phone audit coverage and legacy save removal · STOP for Rob/Priya
+
+**Dispatch `CRM221-20261225-PHONE-AUDIT-LEGACY-REMOVAL` closed. BLOCKED — NOT READY FOR HANDS-ON TESTING.** R5 remains 11/17. V1 certification pending. See the [project record with evidence, build hashes, filters and scope](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/952b662f77d32862762acbaf212a9c35b766fea2/HANDOFF.md).
+
+**Caller gate and local work.** Verified isolated base `84954771`, 14-path input manifest and preserved builds 04 and 05. All 32 direct legacy calls were tests. Source, scripts, project references, compiled evidence and accessible sibling projects identified no required external consumer. An unknown binary bound to the removed method could break. Installed systems were outside scope. Removed only UpdateContact and its exclusive inference helper from `Data/CRMRepository.vb`. Migrated 23 UI and nine data calls in `ContactSaveRegressionTests.cs` and `CRMDatabaseTests.vb`. Linked the existing required sales partial in `CRM.Data.Tests.vbproj`. No shim, schema or audit mechanism change.
+
+**Build 06 focused PASS 38/38.** Offline Debug, zero errors and three existing warnings. CRM.dll SHA-256 `5F22FA9CC40E0F2A993BF35855F5CE3494BD52F864A229CCC677FA7A142FCFD5`. No legacy definition or references remained in executable source or the four inspected assemblies. Exact filters under `PhoneIntent-25/logs` matched UI 27/27, migrated data 6/6 and intent controls 5/5. Zero failed or skipped. Fresh fictional fixtures, integrity, foreign keys, rollback and WAL checks passed. No residual SQLite files or sidecars in test scratch directories.
+
+- Office and mobile each reused the correct method. One Selected event preserved source and reason, with a transition only for invalid history. Separate event and activity failures rolled back flags, timestamps and history. The integrated 637 email controls passed.
+- The migrated 727 title-only case preserved both methods, unconfirmed display and prior history on reopen. Both order negatives passed with a confirmed phone. Deliberate Clear was separately audited and suppressed display. No order was executed. Original 43/45 and 7/7 results remain separate.
+
+**Review and stop.** Only documentation published. The uncommitted four-file delta, binaries and raw evidence require local access. Priya should first compare `PhoneIntent-25/SourceManifest.json` and the four before/after pairs with the project record. If unavailable locally, a scoped review copy requires Rob's approval. No further justified in-scope changes. No protected or customer-derived data access, database corrections, full suite, source publication, merge, package, deployment or hands-on test. Historical R5 checks, incomplete fixture, territory warnings and workbook cleanup remain separate. Terminal STOP for Rob/Priya independent review. No automatic relaunch.
+
+---
+
 # December 25, 2026 — CRM 22.1 phone audit coverage and legacy save removal — AWAIT ROB'S NORMAL LAUNCH
 
 **ROB APPROVED — SCOPED CODEX LAUNCH ONLY AFTER BOTH HANDOFFS MATCH; BLOCKED — NOT READY FOR HANDS-ON TESTING.** Dispatch CRM221-20261225-PHONE-AUDIT-LEGACY-REMOVAL. Rob approved one combined round: phone revalidation coverage and removal of the unsafe unused legacy save routine, with affected test migration. Start only on Rob's fresh normal three-paragraph instruction; do not relaunch closed dispatches. Read applicable AGENTS and [approved governance](https://github.com/DarkPiglet/DarkPiglet/blob/main/Development%20Governance/Approved-Rules.md), especially amended Rule 4. This identical assignment must be present at both active handoff heads; stop on mismatch.
