@@ -1,3 +1,15 @@
+# December 26, 2026 — CRM 22.1 Build 10 phone and template follow-up · STOP for Rob and Priya
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Dispatch `CRM221-20261226-BUILD08-PHONE-TEMPLATE` is complete and closed. The launch instructions below have been fulfilled. Priya must independently confirm access and review this revision. Rob decides the next step. No automatic relaunch. R5 remains 11/17 and V1 certification pending.
+
+Fictional tests reproduced both missed phone extension conflicts and template replacement through an alternate path. Build 10 rejects conflicts without partial saves, protects the original workbook and preserves a new file that appears during review, as Rob directed. **150/150 distinct targeted cases passed across 78 methods, zero skipped and no new warnings.** The earlier Build 08 results remain separate.
+
+The private [source and tests](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/commit/807827351da85f1349c00a76618501d52fbcc5a4) at `807827351da85f1349c00a76618501d52fbcc5a4` and [sanitized evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/c03abb8eda2ce31cec5e74f195ef603681c0f8ae/docs/reviews/CRM221-20261226-BUILD08-PHONE-TEMPLATE/README.md) at `c03abb8eda2ce31cec5e74f195ef603681c0f8ae` were pushed and independently fetched. GitHub matched both changes and all 30 file versions. Binaries were checked locally only. Short-name, hard-link and network aliases remain unverified. No operational data, real orders, external sends, schema changes, full suite, merge, package or deployment.
+
+[Private completion handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/d29ed48b961403473f5ce9600801e602e9eb231d/HANDOFF.md) records the exact scope, decision, verification and outstanding follow-ups.
+
+---
+
 # December 26, 2026 — CRM 22.1 Build 08 follow-up — AWAIT ROB'S NORMAL LAUNCH
 
 **ROB APPROVED — focused development and synthetic testing. BLOCKED — NOT READY FOR HANDS-ON TESTING.** Dispatch `CRM221-20261226-BUILD08-PHONE-TEMPLATE`. The previous dispatch is closed. Start only after Rob sends his usual three-paragraph instruction for this dispatch and you verify that both current handoffs agree. Do not rerun a closed assignment. Follow the applicable AGENTS files and [approved governance](https://github.com/DarkPiglet/DarkPiglet/blob/66bfbd9605b7d6a10060431f6c3a0f64a23018c0/Development%20Governance/Approved-Rules.md), particularly Rules 4/4A/4B, 5/5A/5B and 8.
