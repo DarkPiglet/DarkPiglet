@@ -1,3 +1,15 @@
+# December 25, 2026 — CRM 22.1 local implementation complete · STOP for Rob/Priya
+
+**CRM221-20261225-CONTACT-SALES-IMPLEMENT closed. Do not rerun. BLOCKED for hands-on testing.** Matched both launch records. The [project handoff and exact file list](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/64506fe002d7925e231c887ce5cb4d6fd5eb9b4a/HANDOFF.md) identify the local working tree and preserved evidence. Branch `crm/22.1/02-contact-sales-20261225/base` starts at `84954771b5ad7c190bb63196ee650d45cada733b`, the December 15 user-confirmed release baseline. The intervening 21 master commits changed documentation only. Source remains local and uncommitted. Only the handoffs are published. R5 remains 11/17. V1 certification is pending.
+
+The isolated change distinguishes displayed contact details from order consent. Email consent lasts one order. Explicit phone saves are audited and survive later cancellation. The reviewed H14 must match the approved phone. Company and site roles use their own saved values, H4 stays site-only, and missing or conflicting assignments warn without automatic reassignment. Missing-role requests stay in opted-in Order Processing drafts. All existing roster, history, undated and directory holds remain.
+
+**Focused evidence.** Seed-excluded build passed. Final fictional run 43/45, including 38/38 contact persistence, review and sales cases. Both original negative email checks passed before later failures on audit wording and explicit blank versus unchanged intent. Keep the separate incomplete fixture and historical audit diagnostics open. Reused 15/15 fake-email and 12/12 workbook generator component results on unchanged paths. Approved disposable comparison found zero projection mismatches and no data change. No live/master access, real orders, sends, corrections, workbook cleanup, application publication, merge or deployment.
+
+**Review complete within scope.** Independent review remains required before Rob's separate hands-on gate. No new phase authorized.
+
+---
+
 # December 25, 2026 — CRM 22.1 isolated implementation and verification — AWAIT ROB'S NORMAL LAUNCH
 
 **AUTHORIZED BY ROB; READY FOR SCOPED CODEX LAUNCH ONLY. NOT READY FOR ROB'S HANDS-ON TESTING, MERGE OR DEPLOYMENT.** Dispatch CRM221-20261225-CONTACT-SALES-IMPLEMENT. Start only on Rob's normal three-paragraph instruction after matching both active dispatches; do not rerun a completed dispatch. Follow applicable AGENTS and approved governance. Verify current project and shared heads, December 15 user-confirmed ZIP baseline and relationship to current master; preserve R5 11/17 and pending V1 certification. Create a separate clearly named CRM 22.1 development branch from the verified baseline; report exact base and branch. Do not modify master application code or daily-use installation. Stop if baseline/isolation cannot be established.
