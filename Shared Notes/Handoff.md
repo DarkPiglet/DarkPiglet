@@ -1,3 +1,13 @@
+# December 26, 2026 — CRM 22.1 Build 10 consolidated investigation · AWAIT ROB'S NORMAL LAUNCH
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Dispatch `CRM221-20261226-B10-INVESTIGATION` is authorized by Rob for investigation and recommendations only. Start once on Rob's fresh normal three-paragraph instruction in the regular CRM project after matching both current handoffs. Prior automated acceptance dispatch is fulfilled; no automatic relaunch. Follow applicable AGENTS instructions, [approved governance](https://github.com/DarkPiglet/DarkPiglet/blob/8d7d611f5555675d4836e241c968387b4c914c4a/Development%20Governance/Approved-Rules.md) and [continuous review loop](https://github.com/DarkPiglet/DarkPiglet/blob/8d7d611f5555675d4836e241c968387b4c914c4a/Shared%20Notes/Handoff.md#december-3-2026--review-loop-self-audit-current-standard-procedure).
+
+Rob explicitly chose one consolidated investigation rather than speculative fix branches. Preserve Build 10 unchanged. No new branches, product or tracked-test changes, implementation of proposed fixes, refactoring, business-data corrections, ZIP, merge, deployment or live integrations. Return one evidence-backed prioritized report; STOP for independent review and Rob's decision. Personnel verification awaits authoritative work records. V1 certification remains pending.
+
+[Private controlling investigation instructions](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/61f541f1232aff6ca67a9e166108930f2ec9a196/HANDOFF.md). Scope: native Excel feasibility, fixture override, attachment consistency, remaining test gaps, personnel checklist and baseline-blocker triage. Use prior verified evidence, safe isolated tests and routine temporary harnesses only; no new protected-data access. Report evidence, root cause or uncertainty, prioritized recommendations and validation requirements. No implementation. Priya reviewed the previous published acceptance ledger (47 new checks separate from 150 prior); local execution was not independently reproduced.
+
+---
+
 # December 26, 2026 — CRM 22.1 Build 10 automated acceptance · STOP for Rob and Priya
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Codex completed the authorized automated work for `CRM221-20261226-B10-AUTO-ACCEPTANCE`. The launch below is fulfilled. No package recommended. Rob decides the next step after review. No automatic relaunch.
