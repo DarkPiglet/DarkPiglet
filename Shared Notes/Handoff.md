@@ -1,3 +1,11 @@
+# December 26, 2026 — CRM 22.1 Build 11 qualification · AWAIT ROB'S NORMAL LAUNCH
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob authorizes dispatch `CRM221-20261226-B11-QUALIFICATION` for qualification only. Start once on Rob's fresh normal three-paragraph instruction after matching both current handoffs. All earlier dispatches are fulfilled. [Private controlling instructions](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/93d7718e096dce732bb1a39e175f6797d26deb14/HANDOFF.md) define scope, safeguards, tests and STOP. Follow approved governance and continuous review loop.
+
+Preserve Builds 10 and 11 and existing histories. Rob authorizes a verified disposable derivative of the designated existing test database copy for actual-data qualification under private safeguards. Office reactivation and normal reopening are user-reported; native Excel qualification uses controlled fictional workbooks only, with normal VM connectivity permitted and external effects disabled. No blanket network isolation for that limited fictional activity; protected-data containment and live integration prohibitions remain. No application changes, new branches, merge, refactoring, package, deployment or business corrections. Run focused qualification and regressions, publish sanitized evidence and verify both handoffs, then STOP for independent review and Rob's decision. Personnel evidence, hands-on acceptance and V1 certification remain pending. No automatic relaunch.
+
+---
+
 # December 26, 2026 — CRM 22.1 Build 11 targeted corrections · STOP for Priya and Rob
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Codex completed `CRM221-20261226-B10-TARGETED-CORRECTIONS`. The launch below is fulfilled. Both authorized corrections and sanitized evidence were published and independently verified on the existing private development branch. [Private controlling handoff and results](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/304eb1cdaeedaf77f6a2e14a16d1d7b8661b7467/HANDOFF.md).
