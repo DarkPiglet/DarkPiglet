@@ -1,3 +1,11 @@
+# December 26, 2026 — CRM 22.1 Build 11 targeted corrections · STOP for Priya and Rob
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Codex completed `CRM221-20261226-B10-TARGETED-CORRECTIONS`. The launch below is fulfilled. Both authorized corrections and sanitized evidence were published and independently verified on the existing private development branch. [Private controlling handoff and results](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/304eb1cdaeedaf77f6a2e14a16d1d7b8661b7467/HANDOFF.md).
+
+Build 10 remains preserved. Actual-data qualification and native Excel remain blocked. No new protected-data access, live integrations, business corrections, package, merge or deployment. Personnel evidence and V1 certification remain pending. Stop for Priya’s independent review and Rob’s decision. No operator launch or automatic relaunch.
+
+---
+
 # December 26, 2026 — CRM 22.1 Build 10 targeted corrections · AWAIT ROB'S NORMAL LAUNCH
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob authorizes dispatch `CRM221-20261226-B10-TARGETED-CORRECTIONS`: implement the two confirmed workbook identity and fixture isolation corrections, focused regressions, and native Excel feasibility assessment only. Start once on Rob's fresh normal three-paragraph instruction after matching both current handoffs. Earlier dispatches are fulfilled. [Private controlling instructions](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/f72745a9ae3c33a94bd4d2376b8a0310083f3188/HANDOFF.md) specify scope, routine permissions, safeguards, tests and STOP. Follow approved governance and continuous review loop.
