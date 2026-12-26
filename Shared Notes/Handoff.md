@@ -1,3 +1,15 @@
+# December 26, 2026 — CRM 22.1 Build 10 automated acceptance · AWAIT ROB’S NORMAL LAUNCH
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Dispatch `CRM221-20261226-B10-AUTO-ACCEPTANCE` is authorized for Codex testing only. Begin once on Rob’s fresh three-paragraph instruction in the normal CRM project after matching both current handoffs. All earlier dispatches remain closed. Follow applicable AGENTS files, [approved rules](https://github.com/DarkPiglet/DarkPiglet/blob/8d7d611f5555675d4836e241c968387b4c914c4a/Development%20Governance/Approved-Rules.md) and the [continuous review loop](https://github.com/DarkPiglet/DarkPiglet/blob/8d7d611f5555675d4836e241c968387b4c914c4a/Shared%20Notes/Handoff.md#december-3-2026--review-loop-self-audit-current-standard-procedure).
+
+Reuse the 150 verified targeted passes. Identify and execute all remaining relevant, safely automatable Build 10 acceptance checks in the isolated Windows VM. Use disposable copies of the designated actual-data snapshot first. Use synthetic scenarios only for documented gaps in those records. The six R5 findings stay closed. No ZIP, product changes, refactoring, operational work, live integrations, merge or deployment. V1 certification remains pending.
+
+Rob grants routine permissions for this dispatch under the private instructions, including the specified protected-copy operations. Do not ask again for covered steps. Mandatory platform approvals and safeguards remain in force. Stop affected work on unsafe conditions, unexpected scope or missing authority. Continue safe independent work unless a shared risk requires stopping. Publish verified, sanitized results, then STOP for Rob and Priya. No automatic relaunch.
+
+[Private scope, permissions and acceptance checks](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/064fdcecba0882c00b05e552185bb5a7e0403b47/HANDOFF.md) control this dispatch. Verify access before execution. Report only a sanitized summary and private link here.
+
+---
+
 # December 26, 2026 — CRM 22.1 R5 diagnostic decision · CLOSED for Build 10
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob approved closing all six supplementary contact-save findings for Build 10 without reruns. Priya independently verified the six matching passes in both Builds 08 and 10. The [case comparison](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/9150abcdd9021c7373a2ffe3395894ca7f9786bc/HANDOFF.md) documents the evidence for `CRM221-20261226-R5-DIAGNOSTIC-REVIEW`.
