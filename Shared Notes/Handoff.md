@@ -1,3 +1,13 @@
+# December 25, 2026 — CRM 22.1 private branch publication — AWAIT ROB'S NORMAL LAUNCH
+
+**ROB APPROVED — publication only; BLOCKED — NOT READY FOR HANDS-ON TESTING.** New dispatch CRM221-20261225-BUILD06-PUBLISH. Rob confirms no other application requires the removed legacy routine. Prior dispatch remains closed. Follow applicable AGENTS and amended [Rule 8](https://github.com/DarkPiglet/DarkPiglet/blob/66bfbd9605b7d6a10060431f6c3a0f64a23018c0/Development%20Governance/Approved-Rules.md). Start only after Rob's fresh normal launch and matching handoffs.
+
+Verify existing isolated branch crm/22.1/02-contact-sales-20261225/base, pinned base 84954771, build 06 manifest, four authorized changed paths and preserved prior work against the preceding completion record. Confirm the intended remote repository and private visibility before any push; do not push source to the public shared notes repository. Check remote drift and exact staged diff; exclude unrelated work, credentials, customer/protected data, operational databases and unsafe logs. Commit existing authorized changes only and push normally to the isolated private development branch; no force push, merge, reset, further application/test changes, deployment, packaging or hands-on testing. Publish proportionate sanitized review evidence (manifest, before/after identity, exact filters, raw test/build/caller-check evidence and hashes) to the private branch or report a safe alternative if evidence cannot be published. Do not commit binaries unnecessarily; identify any remaining artifact verification gap. Preserve original 43/45, 7/7 and 38/38 evidence separately; no full-suite rerun or new testing authorized.
+
+Verify remote branch/commit and contents by fresh server retrieval; report exact URLs, commit SHA, evidence locations, exclusions and blockers in both handoffs. Priya independently verifies access and reviews actual diff and evidence before any readiness decision. Stop on material mismatch, unsafe disclosure or unresolved dependency; continue independent safe checks only. R5 remains 11/17, V1 pending. Terminal STOP after publication report; no automatic relaunch.
+
+---
+
 # December 25, 2026 — CRM 22.1 phone audit coverage and legacy save removal · STOP for Rob/Priya
 
 **Dispatch `CRM221-20261225-PHONE-AUDIT-LEGACY-REMOVAL` closed. BLOCKED — NOT READY FOR HANDS-ON TESTING.** R5 remains 11/17. V1 certification pending. See the [project record with evidence, build hashes, filters and scope](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/952b662f77d32862762acbaf212a9c35b766fea2/HANDOFF.md).
