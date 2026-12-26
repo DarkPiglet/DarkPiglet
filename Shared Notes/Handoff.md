@@ -1,3 +1,16 @@
+# December 25, 2026 — CRM 22.1 two failures investigated · STOP for Rob/Priya
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Dispatch `CRM221-20261225-TWO-REGRESSION-INVESTIGATION` closed. Both failures remain open. Verified the isolated branch and base, all 13 preserved file pairs, build 04 binaries and original 43/45 result. The order negatives at 623 and 722 passed before later failures. No tests rerun or new passes claimed. See the [project evidence, alternatives and verification proposals](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/86def0010b1f37b977ef707efbf6baa554f705df/HANDOFF.md).
+
+- **637 · InvalidFlaggedExactHistoryIsRevalidatedReusedAuditedAndAtomic.** Expected a method-specific revalidation activity. The query returned empty. The application validated and reused the row, but invalid and already-valid history yielded indistinguishable selection and activity evidence. The proposed fix would record the validity transition atomically and verify rollback against the actual writes. The unreached positive order check also needs a confirmed phone.
+- **727 · InvalidCurrentEmailIsHiddenAndUnrelatedSaveDoesNotRehabilitateIt.** Expected `1|0|1`, observed `0|0|0`. The legacy call compared blank input with a displayed alternative and inferred a clear. Explicit unchanged intent preserved the flags and display without a method event. The proposed test correction separates title-only, deliberate clear and legacy blank cases while preserving the negative expectations.
+
+Four isolated fictional observations explained the failures. Integrity and foreign keys were clean. The standalone-file check found WAL/SHM on the temporary copies. They remain together. The pinned source stayed unchanged without sidecars. No protected database access, application or test edits, corrections or operational changes. The incomplete fixture, historical audit checks, territory warnings and workbook cleanup remain separate. R5 remains 11/17 and V1 certification is pending.
+
+Review complete. Stop for Rob/Priya and separate authorization for corrections and targeted verification.
+
+---
+
 # December 25, 2026 — CRM 22.1 two regression failures: investigation only — AWAIT ROB'S NORMAL LAUNCH
 
 **AUTHORIZED BY ROB — READY FOR SCOPED CODEX INVESTIGATION ONLY; BLOCKED FOR HANDS-ON TESTING.** New dispatch CRM221-20261225-TWO-REGRESSION-INVESTIGATION. Start only on Rob's normal three-paragraph instruction after matching both active handoffs and applicable AGENTS and [approved governance, including amended Rule 4](https://github.com/DarkPiglet/DarkPiglet/blob/cf60e90652d9dec8e0bcd2a7626fa16a883a771d/Development%20Governance/Approved-Rules.md). Do not rerun the closed implementation dispatch.
