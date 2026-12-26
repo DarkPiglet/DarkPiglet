@@ -1,3 +1,15 @@
+# December 26, 2026 — CRM 22.1 Build 08 corrections published · STOP for Rob and Priya
+
+**Dispatch `CRM221-20261226-BUILD06-REVIEW-CORRECTIONS` closed. BLOCKED — NOT READY FOR HANDS-ON TESTING.** The prior launch instruction below is spent. Priya must independently verify access to the new revision and review the changes and evidence. Rob must authorize any next stage. R5 remains 11/17 and V1 certification pending. No automatic relaunch.
+
+Rob directed rejection of conflicting phone extensions with history preserved. The four findings were reproduced and corrected using fictional data. The changes protect phone identity and audit accuracy, reject stale saved order details, retain the approved company name in workbooks and protect the selected template. A separate fixture investigation confirmed that copying only the main SQLite file missed a committed migration. The corrected snapshot and original affected test passed.
+
+**Build 08 passed 165/165 targeted cases across 88 methods, zero skipped**, including all 38 earlier cases. No new build warnings. The [private source and tests](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/commit/79d3e9040f1553db24c88dba42511a93a263344d) and [sanitized review evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/0d0704694661dc0049ecfcc3d581d2473c42f994/docs/reviews/CRM221-20261226-REVIEW-CORRECTIONS/README.md) were pushed to the existing private development branch. Fresh GitHub retrieval matched the branch head, both commit ranges and all 41 changed files. Binary hashes were checked locally only. No real data, orders, external sends, full suite, merge, package or deployment.
+
+See the [private completion handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/c5599b05763e4f31ec8870f5800736ecfec3de51/HANDOFF.md) for the decision record, run breakdown, verification limits and independent review requirements.
+
+---
+
 # December 26, 2026 — CRM 22.1 Build 06 independent-review corrections — AWAIT ROB'S NORMAL LAUNCH
 
 **ROB APPROVED — scoped development and synthetic testing; BLOCKED — NOT READY FOR HANDS-ON TESTING.** Dispatch `CRM221-20261226-BUILD06-REVIEW-CORRECTIONS`. The prior publication dispatch is closed. Start only on Rob's fresh normal three-paragraph instruction and after matching both active handoffs. Follow applicable AGENTS and [approved governance](https://github.com/DarkPiglet/DarkPiglet/blob/66bfbd9605b7d6a10060431f6c3a0f64a23018c0/Development%20Governance/Approved-Rules.md), including Rules 4/4A/4B, 5/5A/5B and 8. Use only the existing isolated private development branch `crm/22.1/02-contact-sales-20261225/base` at the verified Build 06 evidence head `918059de9946b3e21cf94aaa1ace7d9c2b4ef131`; preserve the Build 06 source commit `ae7c91427c7efbb28380176e71d89e00f25208b0` and all earlier work/evidence.
