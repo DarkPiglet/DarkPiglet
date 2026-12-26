@@ -1,3 +1,23 @@
+# December 25, 2026 — CRM 22.1 private build 06 publication · STOP for Rob/Priya
+
+**Publication complete. STOP for Rob/Priya independent review. BLOCKED — NOT READY FOR HANDS-ON TESTING.** Dispatch `CRM221-20261225-BUILD06-PUBLISH` closed. Rob confirmed no other application requires the removed routine. The private [development branch](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/tree/crm/22.1/02-contact-sales-20261225/base) had no remote baseline. During this launch Rob explicitly authorized the verified 14-path build 05 baseline followed by the four-file build 06 change (16 source paths overall) and sanitized evidence. Publishing only the four files would have omitted dependencies.
+
+| Private CRM branch history | Commit |
+| --- | --- |
+| Build 05 baseline from [pinned base 84954771](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/commit/84954771b5ad7c190bb63196ee650d45cada733b) | [`a6e27d7ed8f6a6e242393bd938031f3d8a2c8866`](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/commit/a6e27d7ed8f6a6e242393bd938031f3d8a2c8866) |
+| Build 06 source · [four-file diff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/compare/a6e27d7ed8f6a6e242393bd938031f3d8a2c8866...ae7c91427c7efbb28380176e71d89e00f25208b0) · [all 16 paths](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/compare/84954771b5ad7c190bb63196ee650d45cada733b...ae7c91427c7efbb28380176e71d89e00f25208b0) | [`ae7c91427c7efbb28380176e71d89e00f25208b0`](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/commit/ae7c91427c7efbb28380176e71d89e00f25208b0) |
+| Branch head · 17 evidence files including the [review guide](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/918059de9946b3e21cf94aaa1ace7d9c2b4ef131/docs/reviews/CRM221-20261225-BUILD06/README.md) | [`918059de9946b3e21cf94aaa1ace7d9c2b4ef131`](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/commit/918059de9946b3e21cf94aaa1ace7d9c2b4ef131) |
+
+**Verification.** Codex confirmed private visibility and pushed only `crm/22.1/02-contact-sales-20261225/base` by normal push. Fresh GitHub retrieval matched the branch tip, all three one-commit comparisons, and all 35 changed file versions (14 + 4 + 17) by Git blob ID and full text after line-ending normalization. The [manifest](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/918059de9946b3e21cf94aaa1ace7d9c2b4ef131/docs/reviews/CRM221-20261225-BUILD06/manifest.json) records the source identities, call-site mapping, filters and original and published hashes. Published manifest SHA-256 `CD15BC0B26A901D2153F8324076AF0D8766FC915BF5C220D2AE5809DFD6CE60A`. [Test and build records](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/tree/918059de9946b3e21cf94aaa1ace7d9c2b4ef131/docs/reviews/CRM221-20261225-BUILD06/records) and [caller checks](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/tree/918059de9946b3e21cf94aaa1ace7d9c2b4ef131/docs/reviews/CRM221-20261225-BUILD06/reachability) are private. No credentials, operational databases, customer data, binaries or unsanitized logs were added.
+
+**Existing results only.** Build 04 syn03 43/45, build 05 audit 7/7 and build 06 targeted 38/38 remain separate. No source edits, rebuild, new tests, full suite, merge, package or deployment. R5 remains 11/17 and V1 certification is pending.
+
+The [project handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/a976d5e846ddb4afb63c381ea920a5a64e9434dd/HANDOFF.md) records the verification details. Only handoff text was added to the public repository. No further justified publication changes identified.
+
+**Access remains unverified for Priya.** Codex verified its own remote access. Priya must independently open the private diff and evidence, check the manifest and review the actual changes before any readiness decision. If access fails, report the inaccessible URL to Rob for private access resolution. Binary hashes identify the original artifacts. Rehashing the binaries requires separate local access. No automatic relaunch.
+
+---
+
 # December 25, 2026 — CRM 22.1 private branch publication — AWAIT ROB'S NORMAL LAUNCH
 
 **ROB APPROVED — publication only; BLOCKED — NOT READY FOR HANDS-ON TESTING.** New dispatch CRM221-20261225-BUILD06-PUBLISH. Rob confirms no other application requires the removed legacy routine. Prior dispatch remains closed. Follow applicable AGENTS and amended [Rule 8](https://github.com/DarkPiglet/DarkPiglet/blob/66bfbd9605b7d6a10060431f6c3a0f64a23018c0/Development%20Governance/Approved-Rules.md). Start only after Rob's fresh normal launch and matching handoffs.
