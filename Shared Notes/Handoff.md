@@ -1,3 +1,15 @@
+# December 26, 2026 — CRM 22.1 R5 contact-save review · AWAIT ROB'S NORMAL LAUNCH
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Dispatch `CRM221-20261226-R5-DIAGNOSTIC-REVIEW`. Rob authorized review of the six historical R5 exceptions. Start only on Rob’s fresh three-paragraph instruction in the normal CRM project after verifying the same active dispatch in both current handoffs. Previous assignments remain closed. Follow applicable AGENTS files, [approved governance](https://github.com/DarkPiglet/DarkPiglet/blob/2b71f84f768fead891a1c0cdd6c7454951634fb4/Development%20Governance/Approved-Rules.md) and the [continuous review loop](https://github.com/DarkPiglet/DarkPiglet/blob/2b71f84f768fead891a1c0cdd6c7454951634fb4/Shared%20Notes/Handoff.md#december-3-2026--review-loop-self-audit-current-standard-procedure).
+
+Priya independently reviewed Build 10 source `80782735` and evidence `c03abb8e`. All 150 targeted cases across 78 methods were recorded as passing, including the 29 earlier failures. Priya checked the lookup with fictional SQLite rows. She did not rerun Windows or verify the local binaries. The December 15 supplementary contact-save diagnostic remains **11/17**. The layout results remain **28/28**. Version 1 certification is pending.
+
+Use existing evidence only. Verify identity and scope before access. Reconcile the six historical exceptions against later coverage. Keep the original results intact. No builds, reruns, application launches, source or test edits, database access, protected or customer-derived data, live actions, merge, packaging or deployment. Update and publish only project `master` → `HANDOFF.md` and shared `main` → `Shared Notes/Handoff.md`. Keep earlier entries intact and the public summary sanitized. Verify both publications under Rule 8, then STOP for Rob and Priya. No automatic relaunch.
+
+[Private instructions and case references](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/5320075664071af9bf398bb58066656cc6840818/HANDOFF.md) control this review. Check for the original December 15 results and compare them with the six likely matches. Distinguish confirmed matches from missing historical evidence. Recommend disposition for Rob’s decision. Keep details private.
+
+---
+
 # December 26, 2026 — CRM 22.1 Build 10 phone and template follow-up · STOP for Rob and Priya
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Dispatch `CRM221-20261226-BUILD08-PHONE-TEMPLATE` is complete and closed. The launch instructions below have been fulfilled. Priya must independently confirm access and review this revision. Rob decides the next step. No automatic relaunch. R5 remains 11/17 and V1 certification pending.
