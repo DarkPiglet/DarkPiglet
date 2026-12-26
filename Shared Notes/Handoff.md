@@ -1,3 +1,17 @@
+# December 25, 2026 — CRM 22.1 contact phone workbook and salesperson review complete · STOP for Rob/Priya
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** [Project findings and decision matrix](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/d0de9705fc75f8e71633d160aeb568103a5a0c06/HANDOFF.md). December 15 ZIP user-confirmed, R5 11/17, Version 1 certification pending.
+
+Restricted local revision at `C:\Users\Dev\AppData\Local\PI-20261225\Followup\Contact-phone-review-20261225-revised.xlsx`. Preserved all 569 methods for 495 contacts at 109 companies. Two company/name pairs each represented two contacts. Verified links with the approved read-only derivative. Both sources unchanged. Reopened and reconciled all rows, classifications, references, text phone fields, blank inputs, filters and linked dispositions. No contact records uploaded.
+
+Rob chooses up to one main office and one main mobile per contact. Additional current numbers belong in contact notes. Only confirmed outdated or superseded numbers are legacy. Unverified numbers remain pending. Phone order eligibility stays unchanged. Preserve explicit legacy email confirmation.
+
+**Proposal only.** Use one reliable source for each independent role, with an eligible identity and no conflict. Rob to decide which saved site and company fields can establish current authority, which exceptions require confirmation and who is eligible. Keep missing roles blank with independent warnings and scoped requests, site-only H4, historical protections, all 144 undated holds and unrelated integrity stops.
+
+Review only. No live access, corrections, application or Settings changes, new application tests, orders, sends or deployment. Stop for Rob and Priya. Implementation and isolated testing require separate authorization.
+
+---
+
 # December 25, 2026 — CRM 22.1 phone workbook refinement and salesperson evidence review — AWAIT ROB'S NORMAL LAUNCH
 
 **READY FOR BOUNDED REVIEW/REPORT ONLY; BLOCKED FOR IMPLEMENTATION AND HANDS-ON TESTING.** Start only upon Rob's normal three-paragraph instruction. December 15 ZIP remains confirmed baseline; R5 11/17; Version 1 certification pending.
