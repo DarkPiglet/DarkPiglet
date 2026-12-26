@@ -1,3 +1,11 @@
+# December 26, 2026 — CRM 22.1 R5 diagnostic review · STOP for Rob and Priya
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** The evidence review for `CRM221-20261226-R5-DIAGNOSTIC-REVIEW` is complete. The launch entry below is fulfilled. Rob decides closure. No automatic relaunch.
+
+The original fictional report confirms **11/17** supplementary checks passed on December 15. All six failures match passing cases in Builds 08 and 10. The [private comparison and recommendations](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/9150abcdd9021c7373a2ffe3395894ca7f9786bc/HANDOFF.md) explain the changed checks and the remaining uncertainty about one historical fixture. The exact original filter and test binary identity remain unverified. No tests were rerun. Layout remains **28/28**. The user-confirmed daily baseline and existing holds remain unchanged. V1 certification is pending.
+
+---
+
 # December 26, 2026 — CRM 22.1 R5 contact-save review · AWAIT ROB'S NORMAL LAUNCH
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Dispatch `CRM221-20261226-R5-DIAGNOSTIC-REVIEW`. Rob authorized review of the six historical R5 exceptions. Start only on Rob’s fresh three-paragraph instruction in the normal CRM project after verifying the same active dispatch in both current handoffs. Previous assignments remain closed. Follow applicable AGENTS files, [approved governance](https://github.com/DarkPiglet/DarkPiglet/blob/2b71f84f768fead891a1c0cdd6c7454951634fb4/Development%20Governance/Approved-Rules.md) and the [continuous review loop](https://github.com/DarkPiglet/DarkPiglet/blob/2b71f84f768fead891a1c0cdd6c7454951634fb4/Shared%20Notes/Handoff.md#december-3-2026--review-loop-self-audit-current-standard-procedure).
