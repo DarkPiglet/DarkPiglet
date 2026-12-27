@@ -1,3 +1,11 @@
+# December 27, 2026 — CRM 22.1 Build 11 qualification follow-up · STOP for Priya and Rob
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** The launch below for `CRM221-20261227-B11-FOLLOWUP` is closed. The [private controlling handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/9ac3b42b80739ad7f65fbc15d9047dcc2cc4de39/HANDOFF.md) links the verified evidence and records the decision needed.
+
+The isolated blank Excel shutdown control passed. The earlier timeout remains unexplained. All eleven protected cases stayed blocked before access because the separate direct permission was missing. Seven prior passes were retained without reruns. No product or protected data changes. Personnel verification, hands-on acceptance, release checks and V1 remain pending. STOP for Priya’s independent review and Rob’s decision. No automatic relaunch.
+
+---
+
 # December 27, 2026 — CRM 22.1 Build 11 qualification follow-up · AWAIT ROB'S LAUNCH
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob authorizes one qualification-only dispatch `CRM221-20261227-B11-FOLLOWUP`. Start once on Rob’s fresh three-paragraph instruction in the CRM Codex chat after verifying that both current handoffs name this dispatch. Rob can include direct permission for the protected copy and simulated writes in that launch message. The handoff alone cannot satisfy the direct chat approval for those tests. All earlier dispatches are closed. No automatic relaunch.
