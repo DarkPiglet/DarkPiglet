@@ -1,3 +1,11 @@
+# December 27, 2026 — CRM 22.1 Build 11 · Prepared D1–D11 · AWAIT ROB'S LAUNCH
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob approved one bounded test preparation and D1–D11 under `CRM221-20261227-B11-PREP-D`. Earlier assignments remain closed. No automatic launch or repeat. Verify matching newest entries in both handoffs. Await Rob’s fresh three-paragraph CRM Codex launch with explicit permission for the copy, preparation, test operations and cleanup in the same message. GitHub alone cannot grant direct chat permission. If unclear or missing, pause before access and ask visibly in chat under Rule 4B. Honor platform review and stop on denial.
+
+Use the [private controlling handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/37417d151c7dc79b6e939048fcd6fbc303aa0724/HANDOFF.md) for the exact limits and evidence. Audit the single approved preparation on a fresh isolated copy and establish a new baseline before D1. Count setup separately. Preserve all safeguards, seven prior passes and both shutdown findings. No Excel rerun, product changes or live actions. Complete the review loop, verify sanitized publication and both handoffs, then STOP for Priya and Rob.
+
+---
+
 # December 27, 2026 — CRM 22.1 Build 11 D1–D11 · STOP for Priya and Rob
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** The launch below for `CRM221-20261227-B11-DONLY` is closed. The [private controlling handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/f55357ea5437460c6bf6626561670f3e493ae24c/HANDOFF.md) links verified results and the decision needed.
