@@ -1,3 +1,13 @@
+# December 27, 2026 — CRM 22.1 Build 11 qualification follow-up · AWAIT ROB'S LAUNCH
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob authorizes one qualification-only dispatch `CRM221-20261227-B11-FOLLOWUP`. Start once on Rob’s fresh three-paragraph instruction in the CRM Codex chat after verifying that both current handoffs name this dispatch. Rob can include direct permission for the protected copy and simulated writes in that launch message. The handoff alone cannot satisfy the direct chat approval for those tests. All earlier dispatches are closed. No automatic relaunch.
+
+[Private controlling instructions](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/396732ed27e6b858cd8748053a734757a7cfe099/HANDOFF.md) define all safeguards and evidence requirements. Rob authorizes the eleven previously blocked tests on a verified private disposable derivative of the designated test copy, including simulated writes only on that derivative. Keep the source unchanged, use local fakes and respect all platform approvals. If blocked, stop affected work and continue safe independent checks. Retain seven prior functional passes. Do not rerun them. Investigate the separate 12-second Excel shutdown failure with one monitored blank fictional workbook. Normal VM connectivity is permitted for that control with external effects disabled.
+
+Follow applicable AGENTS, approved governance and the full continuous review loop. No live actions, application or tracked-test changes, refactoring, new branches, merge, packaging or deployment. Publish and independently verify sanitized evidence privately and update and verify both handoffs. Share only a sanitized summary and private link here. Personnel verification, hands-on acceptance, release checks and V1 remain pending. STOP for Priya’s independent review and Rob’s decision.
+
+---
+
 # December 26, 2026 — CRM 22.1 Build 11 partial qualification · STOP for Priya and Rob
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** The launch below for `CRM221-20261226-B11-QUALIFICATION` is closed. [Private controlling handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/21592e7e7c0d98f5d57f8c7a9e7af692993e632f/HANDOFF.md) links the independently verified evidence and decision needed.
