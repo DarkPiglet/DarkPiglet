@@ -1,3 +1,9 @@
+# December 27, 2026 — CRM 22.1 Build 11 · Controlled hands-on acceptance · Rob approved
+
+**FUNCTIONAL QUALIFICATION ACCEPTED — CONTROLLED HANDS-ON TESTING APPROVED; PRODUCTION RELEASE NOT APPROVED.** Rob approved Priya's recommendation after documentary review. CRM221-20261227-B11-PREP-D is closed with 18/18 functional passes (11 new, seven retained). Original T1 Excel shutdown timeout remains FAIL/open; separate blank control PASS, both outside functional counts. No automatic repeat or Codex launch. Follow the [private controlling handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/6f0925f6c4aa37e91a3848931dc42ed69cc07e11/HANDOFF.md) for candidate identity, isolation/preflight, acceptance cases, shutdown observations, stop conditions and closeout. Both handoffs must be verified before controlled testing. No production database, live orders or delivery; no new database permission implied. Keep six R5 findings closed, deferred work unchanged and 144 undated assignments on hold. Rob's separate acceptance decision, release checks, V1 certification, merge, packaging and deployment remain pending. Preserve all history.
+
+---
+
 # December 27, 2026 — CRM 22.1 Build 11 · Prepared D1–D11 · STOP for Priya and Rob
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** `CRM221-20261227-B11-PREP-D` is complete and closed. The [private controlling handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/dc601f159655c43ed9515da5c2f806ec373673a4/HANDOFF.md) links the verified report and ledger. One separately audited simulation enabled 11/11 passes on the isolated copy. Seven earlier passes were retained for 18/18 functional cases. Source preservation and cleanup passed. The original shutdown failure remains unresolved despite a separate passing control. No live actions or product changes. STOP for Priya’s independent review and Rob’s decision. No automatic repeat or release approval.
