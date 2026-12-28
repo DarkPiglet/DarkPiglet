@@ -10,6 +10,13 @@
 
 Priya independently retrieved the shared commit, private handoff, Markdown plan and case review; Word rendering and VM execution were not independently verified. The prior packaging hold remains until the new candidate meets the gates above.
 
+## Assignment-specific unattended authorization — Rob approved December 28, 2026
+
+For this one manually launched CRM221-20261228-B11-TESTMODE run, Rob explicitly grants project-governance permission to edit/build the isolated candidate, run scoped automated and desktop Excel tests, read and byte-copy only the designated closed actual-data copy at Z:\CRM\CRM.sqlite, validate and modify disposable derivatives, create and verify the restricted test ZIP on Z:, and publish sanitized evidence to both authorized GitHub repositories. This is the fresh project-level protected-copy grant referenced in item 3; no additional project-level approval is needed for these exact operations. All provenance, isolation, integrity, source-preservation and qualification gates remain mandatory. No access to original, USB master or daily database; no live transactions, external delivery, protected-data publication, deployment or unrelated changes.
+
+This grant does not change Codex sandbox settings, waive platform approvals, authorize privilege escalation or bypass any technical safety gate. If a mandatory platform approval or material out-of-scope decision is needed, pause the affected operation and wait for Rob to return; do not circumvent, substitute another source, or automatically retry. Continue only independent authorized work that does not depend on the blocked operation. Report any remaining blocker and preserve evidence. No automatic launch or repeat.
+
+
 ---
 
 # December 28, 2026 — CRM 22.1 Build 11 · Hands-on plan review · STOP for Priya and Rob
