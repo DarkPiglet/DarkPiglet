@@ -1,3 +1,13 @@
+# December 28, 2026 — CRM 22.1 Build 11 · Hands-on plan review · STOP for Priya and Rob
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Documentation and publication only. The original is unchanged. Codex independently fetched and compared the four private documents. Authorized repository access is required.
+
+[Sanitized Word plan](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/0c6561f77f5fd3812b03b681b0b46e4649d56e51/docs/reviews/CRM221-20261228-B11-HANDS-ON/CRM_22.1_Build11_Test_Plan.docx) · [Complete Markdown plan](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/0c6561f77f5fd3812b03b681b0b46e4649d56e51/docs/reviews/CRM221-20261228-B11-HANDS-ON/CRM_22.1_Build11_Test_Plan.md) · [Case-by-case findings](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/0c6561f77f5fd3812b03b681b0b46e4649d56e51/docs/reviews/CRM221-20261228-B11-HANDS-ON/README.md) · [Proposed review for Rob](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/0c6561f77f5fd3812b03b681b0b46e4649d56e51/docs/reviews/CRM221-20261228-B11-HANDS-ON/Manual-review.md)
+
+Retain prior functional results, the open Excel shutdown finding and the separate passing control. No routine manual reruns recommended. Keep usability judgment and Rob’s decision separate from business information collection. The isolation hold stands. No new tests or package. See the [private controlling handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/de3f2eb198f730666e64f50720219c88633d1750/HANDOFF.md). STOP for Priya’s independent access check and review, then Rob’s decision.
+
+---
+
 # December 28, 2026 — CRM 22.1 Build 11 · Test ZIP blocked · STOP for Priya and Rob
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** `CRM221-20261228-B11-TESTZIP` stopped before database access. The unchanged desktop workflow could not guarantee the required isolation or local-only simulation. No test ZIP or launcher was issued. The private editable plan and final collection checklist were reviewed separately. Prior functional evidence stands and the original shutdown finding remains open. See the [private controlling handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/e7679cab803056f3a21aee6a97781e8b520c761a/HANDOFF.md) for verified scope, remaining checks and options. STOP for independent review and Rob’s decision. No automatic repeat or production approval.
