@@ -1,3 +1,15 @@
+# December 28, 2026 — CRM 22.1 · CRM221-20261228-B11-TESTMODE · AWAITING PERMISSION
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Automatic approval review rejected creation of the isolated candidate branch and working tree before execution. It treated the prior direct documentation-only limit as controlling. Neither was created. No bypass or automatic retry.
+
+[Case status and hold record](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/e3b5ac218e6555335880016abe923b4d20103f1b/docs/reviews/CRM221-20261228-B11-TESTMODE/README.md) · [Editable usability and decision sheet](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/e3b5ac218e6555335880016abe923b4d20103f1b/docs/reviews/CRM221-20261228-B11-TESTMODE/Build11-Usability-Decision.docx)
+
+Private links require repository access. Codex independently fetched and compared both documents. No candidate, tests, protected database access or package. The prior isolation hold, qualification results and open shutdown finding stand. See the [private controlling handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/7c3cbd3b3e9bd02739d611dd97e0f31b124e77be/HANDOFF.md).
+
+**Rob’s decision.** Please confirm directly in chat that the matched TESTMODE assignment supersedes the earlier documentation-only limit for this isolated candidate, its build and bounded tests. Platform review and every later gate still apply. Rule 4B permits continuation only in a still-active assignment after verified approval. A closed run requires a fresh manual launch. No automatic restart.
+
+---
+
 # December 28, 2026 — CRM 22.1 · Controlled test mode and qualification · CRM221-20261228-B11-TESTMODE
 
 **AUTHORIZED FOR ONE CODEX RUN ON ROB'S MANUAL LAUNCH; HANDS-ON AND PRODUCTION REMAIN BLOCKED.** Rob approved Priya's independent documentary review and recommendation following shared commit 189cba4 and private handoff de3f2eb. Verify matching current handoffs before starting. No automatic rerun.
