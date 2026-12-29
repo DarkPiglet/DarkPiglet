@@ -1,3 +1,15 @@
+# December 28, 2026 — CRM 22.1 · CRM221-20261228-B11-EXCEL-RECOVERY · STOP for Priya and Rob
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** The outstanding H02 Excel session was positively identified and closed normally. Native qualification remains incomplete.
+
+[Recovery findings](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/566b1a1cacc165d5224c8b6ba6d33abde00fed25/docs/reviews/CRM221-20261228-B11-EXCEL-RECOVERY/README.md) · [Recovered receipt](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/566b1a1cacc165d5224c8b6ba6d33abde00fed25/docs/reviews/CRM221-20261228-B11-EXCEL-RECOVERY/README.md#recovered-receipt) · [Prior case results](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/47b2253708487cdee0e61882b72636962f04152f/docs/reviews/CRM221-20261228-B11-TESTMODE/README.md)
+
+The single default workbook was verified empty and unchanged. A normal close succeeded without saving or forcing termination. An independent process check found no remaining Excel instance. The recovered diagnostic showed a launch-stage failure before workbook review or Quit. It does not establish a T1 recurrence. Prior results and holds stand. The [private controlling handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/b76b61a47f39e4595732f8e93cfa02e2de49209b/HANDOFF.md) and evidence links require project access.
+
+No new session, test, code or timeout change, protected database access, ZIP or deployment. **STOP for Priya’s independent review and Rob’s decision.** No automatic retry.
+
+---
+
 # December 28, 2026 — CRM 22.1 · CRM221-20261228-B11-EXCEL-RECOVERY
 
 **AUTHORIZED FOR ONE MANUAL CODEX LAUNCH — DIAGNOSTIC RECOVERY ONLY. HANDS-ON AND PRODUCTION REMAIN BLOCKED.** Rob is ready for the next diagnostic step. Prior shared commit 59d8f1b and private controlling handoff bd4b97e remain the evidence baseline.
