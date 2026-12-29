@@ -1,3 +1,15 @@
+# December 28, 2026 — CRM 22.1 · CRM221-20261228-B11-HARNESS-FOLLOWUP · STOP for Priya and Rob
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** All six fictional diagnostics passed. Excel’s document-recovery check blocked native qualification before launch. Hands-on and production remain blocked.
+
+[Follow-up findings](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/49b4512865404c8da05fb8f663f5c4a4939a476c/docs/reviews/CRM221-20261228-B11-HARNESS-FOLLOWUP/README.md) · [Dependency matrix](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/49b4512865404c8da05fb8f663f5c4a4939a476c/docs/reviews/CRM221-20261228-B11-HARNESS-FOLLOWUP/README.md#dependency-matrix) · [Native stop](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/49b4512865404c8da05fb8f663f5c4a4939a476c/docs/reviews/CRM221-20261228-B11-HARNESS-FOLLOWUP/README.md#native-stop) · [Decision for Rob](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/49b4512865404c8da05fb8f663f5c4a4939a476c/docs/reviews/CRM221-20261228-B11-HARNESS-FOLLOWUP/README.md#decision-for-rob)
+
+H02 preflight detected recovery state. No Excel session started. H03 lacked the saved edit and T1 shared the failed safety prerequisite. Both were NOT RUN. Zero fixture, test-host or Excel processes remained. No recovery changes or retries. The candidate, prior results, holds and deferrals stand.
+
+The [private controlling handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/c0bd8e672672d1a6d30d6d96beb2cfd72df20904/HANDOFF.md) and report require project access. No protected access, live transaction, ZIP, merge, certification or deployment. **STOP for Priya’s independent review and Rob’s decision.** Preserve potential recovery work. No further launch is authorized.
+
+---
+
 # December 28, 2026 — CRM221-20261228-B11-HARNESS-FOLLOWUP
 
 **AUTHORIZED FOR ONE FRESH MANUAL CODEX LAUNCH — fictional diagnostic and conditional native Excel qualification. Hands-on and production remain BLOCKED.**
