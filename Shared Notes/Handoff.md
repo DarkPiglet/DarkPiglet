@@ -1,3 +1,15 @@
+# December 28, 2026 — CRM 22.1 · CRM221-20261228-B11-TESTMODE · Native Excel STOP
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob’s fresh direct launch superseded the earlier documentation-only restriction for the isolated candidate, build and qualification. Platform review allowed this work. The prior permission hold is resolved. A separate technical stop now controls.
+
+[Case results and limitations](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/47b2253708487cdee0e61882b72636962f04152f/docs/reviews/CRM221-20261228-B11-TESTMODE/README.md) · [Candidate changes](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/commit/e4233ba6c7f8a564cc043f0b2de2982631214dc9) · [Editable decision sheet](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/e3b5ac218e6555335880016abe923b4d20103f1b/docs/reviews/CRM221-20261228-B11-TESTMODE/Build11-Usability-Decision.docx)
+
+The isolated fictional workflow has verified local results. Native review stopped with an unresolved Excel session. No forced closure. The six-open timing test and protected copying did not run. No ZIP or launcher was issued. Prior functional evidence and the original shutdown finding stand. The links require private access. See the [private controlling handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/bd4b97e459e87f56a8e6d933a853c48de896e09c/HANDOFF.md).
+
+**STOP for Priya’s independent access check and review, then Rob’s decision.** Verify the affected session before any intervention. No automatic retry, hands-on approval or production release.
+
+---
+
 # December 28, 2026 — CRM 22.1 · CRM221-20261228-B11-TESTMODE · AWAITING PERMISSION
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Automatic approval review rejected creation of the isolated candidate branch and working tree before execution. It treated the prior direct documentation-only limit as controlling. Neither was created. No bypass or automatic retry.
