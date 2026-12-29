@@ -1,3 +1,18 @@
+# December 28, 2026 — CRM221-20261228-B11-HARNESS-CORRECTION
+
+**AUTHORIZED FOR ONE FRESH MANUAL CODEX LAUNCH — isolated diagnostic harness correction and qualification only. HANDS-ON AND PRODUCTION REMAIN BLOCKED.** Rob approved this narrow scope after independent review of shared dc2f5d3, private b76b61a and [recovery evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/566b1a1cacc165d5224c8b6ba6d33abde00fed25/docs/reviews/CRM221-20261228-B11-EXCEL-RECOVERY/README.md).
+
+1. Verify matching active handoffs, candidate identity, clean isolated workspace and absence of unrelated Excel work. Follow existing governance and platform permissions. Preserve original Build 11, candidate source and prior evidence.
+2. Correct only the qualification probe/launcher: guard ownership immediately after process creation, record PID/start time before optional module lookup, bound image checks within existing startup limit, fail closed on uncertain identity, and ensure normal owned-session cleanup covers every post-launch failure. Never force-close or dismiss unexpected prompts. Persist sanitized stage markers and inner exception/source location where available; separate process exit from redirected stream completion and prevent unintended handle inheritance. Treat suspected null module and pipe inheritance as hypotheses, not established causes.
+3. Verify failure paths using fictional data before native observation. If safe, repeat unresolved H02-to-H03 sequence with independent observation. Separately run original T1 protocol (six opens across five files, one final Quit, unchanged 12-second shutdown limit) only after H02/H03 complete and containment is verified. Stop on unexpected failure, uncertain ownership, residual process or permission blocker; no automatic retry. Record exact results and limitations, including native versus local evidence.
+4. Preserve original T1 FAIL, blank PASS, 18/18 accepted functional passes, six closed R5 findings, 144 undated holds and deferred work. No retroactive credit or claim of full normal Form1 qualification. Run continuous review until no further justified improvements; publish sanitized evidence and direct links in both handoffs, verify accessibility and consistency, and STOP for Priya and Rob.
+
+No CRM application changes, timeout relaxation, protected database access, real external transactions, work ZIP, merge, certification or deployment. No automatic launch. This assignment supersedes the recovery stop only within the stated scope.
+
+---
+
+[Private controlling assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/7045db7e7ec925e2d44d724ec70f24a2610b0395/HANDOFF.md)
+
 # December 28, 2026 — CRM 22.1 · CRM221-20261228-B11-EXCEL-RECOVERY · STOP for Priya and Rob
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** The outstanding H02 Excel session was positively identified and closed normally. Native qualification remains incomplete.
