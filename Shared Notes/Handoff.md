@@ -1,3 +1,15 @@
+# December 28, 2026 — CRM 22.1 · CRM221-20261228-B11-HARNESS-CORRECTION · STOP for Priya and Rob
+
+**BLOCKED — NOT READY FOR HANDS-ON TESTING.** The fictional startup check failed. No new Excel session or automatic retry. Hands-on and production remain blocked.
+
+[Harness findings](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/7718d70f08c24920e5a5d3e721b0d3bbe9c42237/docs/reviews/CRM221-20261228-B11-HARNESS-CORRECTION/README.md) · [Case evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/7718d70f08c24920e5a5d3e721b0d3bbe9c42237/docs/reviews/CRM221-20261228-B11-HARNESS-CORRECTION/README.md#case-evidence) · [Decision for Rob](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/7718d70f08c24920e5a5d3e721b0d3bbe9c42237/docs/reviews/CRM221-20261228-B11-HARNESS-CORRECTION/README.md#decision-for-rob)
+
+The diagnostic stopped before native observation. The guard declined to act when it could not verify the process image, as intended. The fixture host then exited unexpectedly. No fixture process remained. The cause and pipe isolation are unresolved. Native H02, H03 and T1 were NOT RUN. All previous results, limitations and holds stand. The candidate is unchanged.
+
+[Private controlling handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/2fa40577ee1cd0594e3b8aa3dba49cb4da8c6781/HANDOFF.md) and report require project access. No protected access, real transaction, work ZIP, merge, certification or deployment. **STOP for Priya’s independent review and Rob’s decision.** A fictional-only follow-up requires fresh authorization.
+
+---
+
 # December 28, 2026 — CRM221-20261228-B11-HARNESS-CORRECTION
 
 **AUTHORIZED FOR ONE FRESH MANUAL CODEX LAUNCH — isolated diagnostic harness correction and qualification only. HANDS-ON AND PRODUCTION REMAIN BLOCKED.** Rob approved this narrow scope after independent review of shared dc2f5d3, private b76b61a and [recovery evidence](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/566b1a1cacc165d5224c8b6ba6d33abde00fed25/docs/reviews/CRM221-20261228-B11-EXCEL-RECOVERY/README.md).
