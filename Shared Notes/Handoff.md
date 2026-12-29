@@ -1,3 +1,22 @@
+# December 28, 2026 — CRM221-20261228-B11-HARNESS-FOLLOWUP
+
+**AUTHORIZED FOR ONE FRESH MANUAL CODEX LAUNCH — fictional diagnostic only. Hands-on and production remain BLOCKED.**
+
+Rob approved continuation with dependency-aware gates. Prior shared 54090c0, private 2fa4057 and [findings](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/7718d70f08c24920e5a5d3e721b0d3bbe9c42237/docs/reviews/CRM221-20261228-B11-HARNESS-CORRECTION/README.md) control the baseline.
+
+- Preflight: confirm assignment identity, clean isolated candidate, zero Excel processes, fictional-only inputs and safe process containment. If a global safety prerequisite fails, stop all affected execution.
+- Before execution list cases and actual prerequisite dependencies. A failed case blocks only its dependent cases; continue every independent safe case, even if later in sequence. Record PASS/FAIL/BLOCKED/NOT RUN with evidence and exact dependency. Never bypass a safety gate or infer a pass.
+- Capture sanitized full top-level exception chain, source location, exit codes and bounded stream output before returning. Retain the creation process handle for identity and exit observation; do not reopen by PID alone. Verify normal exit or safe stop, never intervene on unverified identity.
+- Test controlled parent pipe inheritance directly using identifiable markers, not merely populated standard handle slots. Independently exercise missing image refusal, owned cleanup, injected output failure, pending and broken stream handling wherever prerequisites permit. Record bounded timeouts and zero residual fixture processes; stop affected execution if containment is uncertain.
+- Limit to one diagnostic correction pass and one execution per case, no automatic retries or expanding scope. Preserve partial evidence and continue independent cases. If unresolved, report a simpler alternative and stop for decision. No native Excel/CRM launch, H02/H03/T1 execution, protected database access, external transactions, CRM code changes, ZIP, merge or deployment. Native qualification requires separate authorization; original 12-second limit unchanged.
+- Preserve 18/18 accepted functional results, original T1 failure and blank control pass, six closed R5 findings, 144 undated holds and all deferred work. Publish sanitized case evidence and dependency matrix, review through continuous loop, update both handoffs with exact private links and verify. Stop for Priya review and Rob decision.
+
+Review passes: scope/dependencies (global versus case-local gates); evidence and containment (identity, direct pipe test, bounded execution); final consistency (no native authority, no retries, prior evidence preserved). No further justified changes identified in this text review.
+
+[Exact controlling private handoff](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/4038a85b37c1567962f4c6dc6b6a95efb6619151/HANDOFF.md)
+
+---
+
 # December 28, 2026 — CRM 22.1 · CRM221-20261228-B11-HARNESS-CORRECTION · STOP for Priya and Rob
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** The fictional startup check failed. No new Excel session or automatic retry. Hands-on and production remain blocked.
