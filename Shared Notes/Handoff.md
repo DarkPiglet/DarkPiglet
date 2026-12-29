@@ -7,11 +7,13 @@
 3. Verify failure paths using fictional data before native observation. If safe, repeat unresolved H02-to-H03 sequence with independent observation. Separately run original T1 protocol (six opens across five files, one final Quit, unchanged 12-second shutdown limit) only after H02/H03 complete and containment is verified. Stop on unexpected failure, uncertain ownership, residual process or permission blocker; no automatic retry. Record exact results and limitations, including native versus local evidence.
 4. Preserve original T1 FAIL, blank PASS, 18/18 accepted functional passes, six closed R5 findings, 144 undated holds and deferred work. No retroactive credit or claim of full normal Form1 qualification. Run continuous review until no further justified improvements; publish sanitized evidence and direct links in both handoffs, verify accessibility and consistency, and STOP for Priya and Rob.
 
+**Pre-launch review closure (Priya).** Review passes covered evidence traceability, scope, failure containment and executable acceptance criteria. Clarifications: establish a fresh baseline of Excel processes and preserve unrelated sessions; do not start native work if isolation cannot be established. Demonstrate the corrected startup failure path produces a durable receipt and either normal verified owned-process exit or an explicit safe stop, including when module lookup or redirected output fails. H02/H03 must show the native edit, approval/cancel outcomes and expected fictional database/file effects, not merely a successful launch. T1 must record the final Quit invocation, independent process-exit timing, reference release and modal observations; missing evidence is BLOCKED, not PASS. Keep each result separate and stop on any unexpected failure. Publish candidate/probe identity, case-level evidence and remaining manual work. No additional user action is required for this review; Codex launch remains Rob's decision.
+
 No CRM application changes, timeout relaxation, protected database access, real external transactions, work ZIP, merge, certification or deployment. No automatic launch. This assignment supersedes the recovery stop only within the stated scope.
 
 ---
 
-[Private controlling assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/7045db7e7ec925e2d44d724ec70f24a2610b0395/HANDOFF.md)
+[Private controlling assignment](https://github.com/DarkPiglet/Weekly-Logger-Search-Application/blob/12f54c5f8aec74b1292a0b9de0ca7076760a8fc7/HANDOFF.md)
 
 # December 28, 2026 — CRM 22.1 · CRM221-20261228-B11-EXCEL-RECOVERY · STOP for Priya and Rob
 
