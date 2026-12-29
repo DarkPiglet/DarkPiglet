@@ -1,3 +1,18 @@
+# December 28, 2026 — CRM 22.1 · CRM221-20261228-B11-EXCEL-RECOVERY
+
+**AUTHORIZED FOR ONE MANUAL CODEX LAUNCH — DIAGNOSTIC RECOVERY ONLY. HANDS-ON AND PRODUCTION REMAIN BLOCKED.** Rob is ready for the next diagnostic step. Prior shared commit 59d8f1b and private controlling handoff bd4b97e remain the evidence baseline.
+
+Rob reports a responsive Excel window titled Book1 in Safe Mode, three apparently blank default worksheets and no visible dialogs. Ownership is not established. Rob has been asked to leave it open.
+
+1. Verify matching current handoffs and preserve existing evidence. Record process ID, start time, window state and ownership evidence; compare with existing logs, buffered diagnostics and incomplete receipts.
+2. Only if ownership is positively established and no unrelated work is at risk, close the identified session normally without saving test changes. Preserve any unexpected prompt and stop if uncertain. Record whether the process exits. No forced termination.
+3. Investigate the incomplete native test using existing evidence only; distinguish confirmed findings from hypotheses and recommend corrective actions and qualification steps. Preserve original T1 FAIL, blank PASS, and all prior qualification evidence.
+4. Run continuous review until no further justified improvements. Publish sanitized findings and direct evidence links in both handoffs, verify publication and stop for Priya's independent review and Rob's decision.
+
+No new Excel sessions, application tests, code changes, timeout changes, protected database access, ZIP creation, deployment or automatic retry. If ownership cannot be established, leave the session intact and report the blocker. No platform approval bypass.
+
+---
+
 # December 28, 2026 — CRM 22.1 · CRM221-20261228-B11-TESTMODE · Native Excel STOP
 
 **BLOCKED — NOT READY FOR HANDS-ON TESTING.** Rob’s fresh direct launch superseded the earlier documentation-only restriction for the isolated candidate, build and qualification. Platform review allowed this work. The prior permission hold is resolved. A separate technical stop now controls.
